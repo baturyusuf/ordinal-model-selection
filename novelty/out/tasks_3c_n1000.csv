@@ -1,0 +1,10 @@
+task,role,source
+acs_eng_n1000,primary,acs_eng
+afro_econ_n1000,primary,afro_econ
+ces_econ_n1000,primary,ces_econ
+meps_mh_n1000,primary,meps_mh
+nhamcs_triage_n1000,primary,nhamcs_triage
+nsch_health_n1000,primary,nsch_health
+recs_hardship_n1000,primary,recs_hardship
+so_jobsat_n1000,primary,so_jobsat
+stats19_sev_n1000,primary,stats19_sev

@@ -1,0 +1,20 @@
+{
+ "created_utc": "2026-12-08T20:32:23.220575+00:00",
+ "scope": "Decoupled certified shift: rule, development results and evaluation plan, sealed before evaluations A and B",
+ "files": {
+  "novelty/DECOUPLED_SHIFT.md": "63e19daae24d0845d064dd96ec706e43c432a64b2c4ade01966b00031fd222c7",
+  "novelty/decoupled_shift.py": "8b55b1d967fc644566275ff75389c11a19f014ae13a896f1bac2fe2a2bf20af7",
+  "novelty/check_dcs.py": "0a7f0719ab9ea4f37bbecc99e7cf1b9648b81a368829e6ae7d4884436f3d4b4c",
+  "novelty/dcs_eval.py": "8628751bdf97368758c10623cd1b9e7cf6103ef8661e8a3f8ee156a89918f16a",
+  "novelty/dcs_confirm.py": "6d97a3e227ba612ffde03b1b0cdc0c3265f5fd91eb1e0769ade375e48f30f680",
+  "novelty/fixedcal_dcs.py": "71bc05e0551460e40a2c868a3bb37ce2737a522c273f12ff0d4b1f31d9e7def7",
+  "novelty/sim_dcs.py": "f0b68082516fa8750566ef68aa9d8479ef24f3064ce4ff983c5cae699c351ae3",
+  "novelty/out/dcs_dev_3a.csv": "501a5c8ac830a04d9e5f26c45bafde2c794bf837a5f91017c76050117f5e52f6",
+  "novelty/out/check_dcs.txt": "4a4e43838bdef69a1f9c03e577b964c4b7bc6a19a3cff8a33a7d70f3fc04d453",
+  "stage3c/shift_rule.py": "7dc3b94cabb5340d39b904c68978adbad6cbbcea99e100c569c2d7130769f87f",
+  "stage3/ecs.py": "c0f9d80a417e0702a3a9d7d9e26a3d3b863ba28a1879741ed99a9f801ea541bd",
+  "novelty/compare_baselines.py": "0ffbfd674630892f32967a596036e8a383d930a2155c2c1b4bc3b1ff2c3b6aa9",
+  "novelty/fixed_calibration.py": "9c4b15d25cdde550f9a18ee01bea6e888240f8b3f9b62139e9e7af3a997e5d13",
+  "novelty/FIXEDCAL_FREEZE.json": "33cbdfd1fca1c07f0f6639425a6d85202a3b786799ef647cf08e61abb5172bdc"
+ }
+}

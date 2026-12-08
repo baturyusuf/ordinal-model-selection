@@ -1,10 +1,11 @@
 """Check the files of this repository against the SHA-256 records of the sealed protocols.
 
-Records: stage3/FREEZE_3AB.json, stage3c/FREEZE_3C.json and novelty/FIXEDCAL_FREEZE.json. A path in a
+Records: stage3/FREEZE_3AB.json, stage3c/FREEZE_3C.json, novelty/FIXEDCAL_FREEZE.json and novelty/DCS_FREEZE.json. A path in a
 record is relative to this repository (prefix "repo:" or no prefix), to research/ordinal_selection_y1 of
 the original study (prefix "y1:") or to its validation_m5 folder (prefix "m5:"). Files under local/ are
 data tables, splits and stored predictions; they are not distributed here and are counted as absent
-unless they have been regenerated in place.
+unless they have been regenerated in place. A text file that was hashed with Windows line endings (CRLF) and is
+checked out with LF is reported as matching after the conversion.
 
 Usage: python tools/verify_freeze.py [--y1 DIR] [--m5 DIR]
 """
@@ -21,10 +22,17 @@ def sha256(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def crlf_digest(path):
+    data = path.read_bytes()
+    if b'\0' in data:
+        return None
+    return hashlib.sha256(data.replace(b'\r\n', b'\n').replace(b'\n', b'\r\n')).hexdigest()
+
+
 def records():
     rec = json.loads((ROOT / 'stage3/FREEZE_3AB.json').read_text(encoding='utf-8-sig'))
     yield 'stage3/FREEZE_3AB.json', {rec['file']: rec['sha256']}
-    for name in ('stage3c/FREEZE_3C.json', 'novelty/FIXEDCAL_FREEZE.json'):
+    for name in ('stage3c/FREEZE_3C.json', 'novelty/FIXEDCAL_FREEZE.json', 'novelty/DCS_FREEZE.json'):
         yield name, json.loads((ROOT / name).read_text(encoding='utf-8-sig'))['files']
 
 
@@ -38,7 +46,7 @@ def main():
              'm5': Path(args.m5) if args.m5 else None}
     mismatches = 0
     for name, files in records():
-        n = {'match': 0, 'mismatch': 0, 'absent (local data)': 0, 'absent': 0, 'not checked': 0}
+        n = {'match': 0, 'match (CRLF)': 0, 'mismatch': 0, 'absent (local data)': 0, 'absent': 0, 'not checked': 0}
         for key, digest in files.items():
             prefix, rel = key.split(':', 1) if ':' in key else ('repo', key)
             base = bases[prefix]
@@ -55,6 +63,8 @@ def main():
                 continue
             if sha256(path) == digest:
                 n['match'] += 1
+            elif crlf_digest(path) == digest:
+                n['match (CRLF)'] += 1
             else:
                 n['mismatch'] += 1
                 print(f'  MISMATCH: {key}')
