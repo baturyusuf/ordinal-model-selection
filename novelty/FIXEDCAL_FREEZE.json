@@ -1,0 +1,24 @@
+{
+ "created_utc": "2026-12-08T15:21:19.919609+00:00",
+ "scope": "Fixed-calibration analysis: sealed before any model was fitted",
+ "files": {
+  "novelty/FIXED_CALIBRATION.md": "964edec1163a7426e03d86995eac14abcaf26e431207e964cf9adcdedf286ace",
+  "novelty/fixed_calibration.py": "9c4b15d25cdde550f9a18ee01bea6e888240f8b3f9b62139e9e7af3a997e5d13",
+  "novelty/fixedcal_build.py": "62ab9f715d34cee09982ac7c60c64228007794324b3af6d0288fb1be62d20e7c",
+  "novelty/compare_baselines.py": "0ffbfd674630892f32967a596036e8a383d930a2155c2c1b4bc3b1ff2c3b6aa9",
+  "novelty/out/fixedcal_population.json": "6cb311e51a07c7de0a507fc2b627cf60a54859f1a5b915e213080532f048c0e9",
+  "local/fixedcal/splits.json": "dfe8ddc065d1dca2b73e81a10ff0102e3577610c5b1075d3758fd100ae47a235",
+  "stage3/ecs.py": "c0f9d80a417e0702a3a9d7d9e26a3d3b863ba28a1879741ed99a9f801ea541bd",
+  "stage3c/shift_rule.py": "7dc3b94cabb5340d39b904c68978adbad6cbbcea99e100c569c2d7130769f87f",
+  "stage3c/data_3c.py": "68de2585e608ee73418896dbfc313adfb58151923c16af26bf1822bd0fbb32ab",
+  "local/fixedcal/tables/stats19_sev.csv": "16caa97cdcfbde0c3be79512fa322e37375e9ada47a9f9dd8fff98388140a0da",
+  "local/fixedcal/tables/acs_eng.csv": "c7a38d935c3104b17a0e178d118be0d8c84ed2618915c90c2d8e0d60295f9e34",
+  "local/fixedcal/tables/meps_mh.csv": "9a1a36fa9d56e9d113c9ecc0f9c87c331d7599869d550bc21173ace2c7d28453",
+  "local/fixedcal/tables/ces_econ.csv": "a545de5f6a723e5cf7960994b15e80df446c5c553d0c9aa41194d8300bf05e12",
+  "local/fixedcal/tables/so_jobsat.csv": "07d41fe95b759805c601f69246c28e5bf2021eca16c86c931989aaa8a4c2db41",
+  "local/fixedcal/tables/afro_econ.csv": "4f66ace2124acb2090b58ee6c9b46b0c6db133a9b1fbe63fa3486aee25406ec1",
+  "local/fixedcal/tables/nhamcs_triage.csv": "020f894354ac9f55ace252b29163c432950729f98599593478c57cbb095f7a8c",
+  "local/fixedcal/tables/nsch_health.csv": "06cd5edc794e4c1c650750722af6057555686a746ac6a1a0318c7012de2e099d",
+  "local/fixedcal/tables/recs_hardship.csv": "51ad505120f8eff830931e50b0cc8cec1797742cd364da70ecb36f27036fd247"
+ }
+}

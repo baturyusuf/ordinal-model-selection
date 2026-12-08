@@ -1,0 +1,1142 @@
+{
+ "primary": {
+  "R10_shift_cert_vs_R3_floor_maxmin": {
+   "claims": {
+    "R10_shift_cert": 272,
+    "R3_floor_maxmin": 254
+   },
+   "violations": {
+    "R10_shift_cert": 13,
+    "R3_floor_maxmin": 30
+   },
+   "V": {
+    "R10_shift_cert": 0.04779411764705882,
+    "R3_floor_maxmin": 0.11811023622047244
+   },
+   "by_source": {
+    "cirrhosis": {
+     "claims_a": 13,
+     "viol_a": 1,
+     "claims_b": 15,
+     "viol_b": 5
+    },
+    "ctg": {
+     "claims_a": 24,
+     "viol_a": 0,
+     "claims_b": 24,
+     "viol_b": 0
+    },
+    "hcv": {
+     "claims_a": 24,
+     "viol_a": 0,
+     "claims_b": 24,
+     "viol_b": 0
+    },
+    "movielens": {
+     "claims_a": 24,
+     "viol_a": 4,
+     "claims_b": 20,
+     "viol_b": 4
+    },
+    "nhanes_2017": {
+     "claims_a": 24,
+     "viol_a": 0,
+     "claims_b": 14,
+     "viol_b": 2
+    },
+    "nhis_2019": {
+     "claims_a": 24,
+     "viol_a": 0,
+     "claims_b": 24,
+     "viol_b": 0
+    },
+    "restaurant": {
+     "claims_a": 22,
+     "viol_a": 3,
+     "claims_b": 24,
+     "viol_b": 3
+    },
+    "skillcraft": {
+     "claims_a": 22,
+     "viol_a": 0,
+     "claims_b": 14,
+     "viol_b": 4
+    },
+    "support2": {
+     "claims_a": 24,
+     "viol_a": 0,
+     "claims_b": 24,
+     "viol_b": 0
+    },
+    "sushi": {
+     "claims_a": 24,
+     "viol_a": 0,
+     "claims_b": 24,
+     "viol_b": 0
+    },
+    "uci_373": {
+     "claims_a": 9,
+     "viol_a": 2,
+     "claims_b": 10,
+     "viol_b": 5
+    },
+    "uci_582": {
+     "claims_a": 24,
+     "viol_a": 0,
+     "claims_b": 24,
+     "viol_b": 1
+    },
+    "wine": {
+     "claims_a": 14,
+     "viol_a": 3,
+     "claims_b": 13,
+     "viol_b": 6
+    }
+   },
+   "C1": {
+    "status": "supported",
+    "estimate": -0.07031611857341362,
+    "ci95": [
+     -0.1385115842086864,
+     -0.025432533190045625
+    ],
+    "resamples_used": 2000
+   },
+   "C2": {
+    "status": "supported",
+    "estimate": 0.05866357593952849,
+    "ci95": [
+     0.030938992600192,
+     0.09332710329117734
+    ],
+    "by_source": {
+     "cirrhosis": 0.10714285714285715,
+     "ctg": 0.0,
+     "hcv": 0.00833333333333336,
+     "movielens": 0.040560203710440154,
+     "nhanes_2017": 0.12734374999999998,
+     "nhis_2019": 0.039021164021164026,
+     "restaurant": 0.052165354330708666,
+     "skillcraft": 0.2,
+     "support2": 0.0,
+     "sushi": 0.005313351498637611,
+     "uci_373": 0.08758008153756551,
+     "uci_582": 0.011138613861386149,
+     "wine": 0.08402777777777778
+    }
+   },
+   "C3": {
+    "status": "not supported",
+    "median": 0.0,
+    "max": 0.12421230659985538,
+    "worst_cell": "('wine_red', 'rf')"
+   },
+   "decision": "not confirmed"
+  },
+  "R10_shift_cert_vs_R7_cert_grp": {
+   "claims": {
+    "R10_shift_cert": 272,
+    "R7_cert_grp": 195
+   },
+   "violations": {
+    "R10_shift_cert": 13,
+    "R7_cert_grp": 5
+   },
+   "V": {
+    "R10_shift_cert": 0.04779411764705882,
+    "R7_cert_grp": 0.02564102564102564
+   },
+   "by_source": {
+    "cirrhosis": {
+     "claims_a": 13,
+     "viol_a": 1,
+     "claims_b": 2,
+     "viol_b": 0
+    },
+    "ctg": {
+     "claims_a": 24,
+     "viol_a": 0,
+     "claims_b": 24,
+     "viol_b": 0
+    },
+    "hcv": {
+     "claims_a": 24,
+     "viol_a": 0,
+     "claims_b": 24,
+     "viol_b": 0
+    },
+    "movielens": {
+     "claims_a": 24,
+     "viol_a": 4,
+     "claims_b": 19,
+     "viol_b": 4
+    },
+    "nhanes_2017": {
+     "claims_a": 24,
+     "viol_a": 0,
+     "claims_b": 12,
+     "viol_b": 0
+    },
+    "nhis_2019": {
+     "claims_a": 24,
+     "viol_a": 0,
+     "claims_b": 20,
+     "viol_b": 0
+    },
+    "restaurant": {
+     "claims_a": 22,
+     "viol_a": 3,
+     "claims_b": 9,
+     "viol_b": 1
+    },
+    "skillcraft": {
+     "claims_a": 22,
+     "viol_a": 0,
+     "claims_b": 12,
+     "viol_b": 0
+    },
+    "support2": {
+     "claims_a": 24,
+     "viol_a": 0,
+     "claims_b": 24,
+     "viol_b": 0
+    },
+    "sushi": {
+     "claims_a": 24,
+     "viol_a": 0,
+     "claims_b": 24,
+     "viol_b": 0
+    },
+    "uci_373": {
+     "claims_a": 9,
+     "viol_a": 2,
+     "claims_b": 1,
+     "viol_b": 0
+    },
+    "uci_582": {
+     "claims_a": 24,
+     "viol_a": 0,
+     "claims_b": 24,
+     "viol_b": 0
+    },
+    "wine": {
+     "claims_a": 14,
+     "viol_a": 3,
+     "claims_b": 0,
+     "viol_b": 0
+    }
+   },
+   "C1": {
+    "status": "not testable",
+    "reason": "violations of R7_cert_grp = 5 (< 10) or claims of R10_shift_cert = 272 (< 20)"
+   },
+   "C2": {
+    "status": "supported",
+    "estimate": 0.04707498547768804,
+    "ci95": [
+     0.020320738455825955,
+     0.07732181496702834
+    ],
+    "by_source": {
+     "cirrhosis": 0.10714285714285715,
+     "ctg": 0.0,
+     "hcv": 0.00833333333333336,
+     "movielens": 0.035558384867224443,
+     "nhanes_2017": 0.11171874999999999,
+     "nhis_2019": 0.012566137566137572,
+     "restaurant": 0.045275590551181105,
+     "skillcraft": 0.14431137724550896,
+     "support2": 0.0,
+     "sushi": 0.004427792915531345,
+     "uci_373": 0.0942632498543972,
+     "uci_582": -0.03217821782178215,
+     "wine": 0.08055555555555555
+    }
+   },
+   "C3": {
+    "status": "not supported",
+    "median": 0.0,
+    "max": 0.12421230659985538,
+    "worst_cell": "('wine_red', 'rf')"
+   },
+   "decision": "not confirmed; reliability untested on the new sources"
+  },
+  "R7_cert_grp_vs_R3_floor_maxmin": {
+   "claims": {
+    "R7_cert_grp": 195,
+    "R3_floor_maxmin": 254
+   },
+   "violations": {
+    "R7_cert_grp": 5,
+    "R3_floor_maxmin": 30
+   },
+   "V": {
+    "R7_cert_grp": 0.02564102564102564,
+    "R3_floor_maxmin": 0.11811023622047244
+   },
+   "by_source": {
+    "cirrhosis": {
+     "claims_a": 2,
+     "viol_a": 0,
+     "claims_b": 15,
+     "viol_b": 5
+    },
+    "ctg": {
+     "claims_a": 24,
+     "viol_a": 0,
+     "claims_b": 24,
+     "viol_b": 0
+    },
+    "hcv": {
+     "claims_a": 24,
+     "viol_a": 0,
+     "claims_b": 24,
+     "viol_b": 0
+    },
+    "movielens": {
+     "claims_a": 19,
+     "viol_a": 4,
+     "claims_b": 20,
+     "viol_b": 4
+    },
+    "nhanes_2017": {
+     "claims_a": 12,
+     "viol_a": 0,
+     "claims_b": 14,
+     "viol_b": 2
+    },
+    "nhis_2019": {
+     "claims_a": 20,
+     "viol_a": 0,
+     "claims_b": 24,
+     "viol_b": 0
+    },
+    "restaurant": {
+     "claims_a": 9,
+     "viol_a": 1,
+     "claims_b": 24,
+     "viol_b": 3
+    },
+    "skillcraft": {
+     "claims_a": 12,
+     "viol_a": 0,
+     "claims_b": 14,
+     "viol_b": 4
+    },
+    "support2": {
+     "claims_a": 24,
+     "viol_a": 0,
+     "claims_b": 24,
+     "viol_b": 0
+    },
+    "sushi": {
+     "claims_a": 24,
+     "viol_a": 0,
+     "claims_b": 24,
+     "viol_b": 0
+    },
+    "uci_373": {
+     "claims_a": 1,
+     "viol_a": 0,
+     "claims_b": 10,
+     "viol_b": 5
+    },
+    "uci_582": {
+     "claims_a": 24,
+     "viol_a": 0,
+     "claims_b": 24,
+     "viol_b": 1
+    },
+    "wine": {
+     "claims_a": 0,
+     "viol_a": 0,
+     "claims_b": 13,
+     "viol_b": 6
+    }
+   },
+   "C1": {
+    "status": "supported",
+    "estimate": -0.09246921057944679,
+    "ci95": [
+     -0.18144454493990375,
+     -0.033834678397257394
+    ],
+    "resamples_used": 2000
+   },
+   "C2": {
+    "status": "supported",
+    "estimate": 0.011588590461840452,
+    "ci95": [
+     0.0025488123721986414,
+     0.02250940548475198
+    ],
+    "by_source": {
+     "cirrhosis": -6.938893903907228e-18,
+     "ctg": 0.0,
+     "hcv": 0.0,
+     "movielens": 0.005001818843215711,
+     "nhanes_2017": 0.015625,
+     "nhis_2019": 0.026455026455026454,
+     "restaurant": 0.006889763779527561,
+     "skillcraft": 0.05568862275449103,
+     "support2": 0.0,
+     "sushi": 0.0008855585831062662,
+     "uci_373": -0.006683168316831689,
+     "uci_582": 0.0433168316831683,
+     "wine": 0.0034722222222222376
+    }
+   },
+   "C3": {
+    "status": "supported",
+    "median": 0.0,
+    "max": 0.024753267397751855,
+    "worst_cell": "('skillcraft_survey', 'rf')"
+   },
+   "decision": "confirmed"
+  },
+  "R11_shift_plugin_vs_R3_floor_maxmin": {
+   "claims": {
+    "R11_shift_plugin": 302,
+    "R3_floor_maxmin": 254
+   },
+   "violations": {
+    "R11_shift_plugin": 48,
+    "R3_floor_maxmin": 30
+   },
+   "V": {
+    "R11_shift_plugin": 0.15894039735099338,
+    "R3_floor_maxmin": 0.11811023622047244
+   },
+   "by_source": {
+    "cirrhosis": {
+     "claims_a": 23,
+     "viol_a": 5,
+     "claims_b": 15,
+     "viol_b": 5
+    },
+    "ctg": {
+     "claims_a": 24,
+     "viol_a": 0,
+     "claims_b": 24,
+     "viol_b": 0
+    },
+    "hcv": {
+     "claims_a": 24,
+     "viol_a": 0,
+     "claims_b": 24,
+     "viol_b": 0
+    },
+    "movielens": {
+     "claims_a": 24,
+     "viol_a": 4,
+     "claims_b": 20,
+     "viol_b": 4
+    },
+    "nhanes_2017": {
+     "claims_a": 24,
+     "viol_a": 3,
+     "claims_b": 14,
+     "viol_b": 2
+    },
+    "nhis_2019": {
+     "claims_a": 24,
+     "viol_a": 0,
+     "claims_b": 24,
+     "viol_b": 0
+    },
+    "restaurant": {
+     "claims_a": 24,
+     "viol_a": 9,
+     "claims_b": 24,
+     "viol_b": 3
+    },
+    "skillcraft": {
+     "claims_a": 24,
+     "viol_a": 8,
+     "claims_b": 14,
+     "viol_b": 4
+    },
+    "support2": {
+     "claims_a": 24,
+     "viol_a": 0,
+     "claims_b": 24,
+     "viol_b": 0
+    },
+    "sushi": {
+     "claims_a": 24,
+     "viol_a": 0,
+     "claims_b": 24,
+     "viol_b": 0
+    },
+    "uci_373": {
+     "claims_a": 16,
+     "viol_a": 6,
+     "claims_b": 10,
+     "viol_b": 5
+    },
+    "uci_582": {
+     "claims_a": 24,
+     "viol_a": 1,
+     "claims_b": 24,
+     "viol_b": 1
+    },
+    "wine": {
+     "claims_a": 23,
+     "viol_a": 12,
+     "claims_b": 13,
+     "viol_b": 6
+    }
+   },
+   "C1": {
+    "status": "not supported",
+    "estimate": 0.040830161130520945,
+    "ci95": [
+     -0.002558168258973103,
+     0.08694077910006802
+    ],
+    "resamples_used": 2000
+   },
+   "C2": {
+    "status": "supported",
+    "estimate": 0.010132448493640384,
+    "ci95": [
+     -0.008680243435450805,
+     0.028170311627139885
+    ],
+    "by_source": {
+     "cirrhosis": 0.04761904761904761,
+     "ctg": 0.0,
+     "hcv": 0.0,
+     "movielens": 0.02496362313568569,
+     "nhanes_2017": 0.0546875,
+     "nhis_2019": 0.0,
+     "restaurant": -0.06988188976377953,
+     "skillcraft": -0.0035714285714285726,
+     "support2": 0.0,
+     "sushi": 0.0,
+     "uci_373": 0.058168316831683164,
+     "uci_582": -0.02227722772277227,
+     "wine": 0.0420138888888889
+    }
+   },
+   "C3": {
+    "status": "not supported",
+    "median": 0.0,
+    "max": 0.23730611555966358,
+    "worst_cell": "('wine_white', 'rf')"
+   },
+   "decision": "not confirmed"
+  },
+  "rules": {
+   "R10_shift_cert": {
+    "qwk": 0.42198917706531464,
+    "r_min": 0.4413078528990853,
+    "r_end": 0.5291101284409105,
+    "n_mae": 0.23741667192713187,
+    "n_mmae": 0.3691374394720887,
+    "claim_rate": 0.8095238095238095,
+    "claims": 272,
+    "violations": 13,
+    "V": 0.04779411764705882,
+    "qwk_loss_vs_R1_median": 0.0,
+    "qwk_loss_vs_R1_max": 0.18228794264522497,
+    "d_r_min_vs_R1_mean": 0.10256563334206399,
+    "mean_shift": 0.34672619047619047
+   },
+   "R11_shift_plugin": {
+    "qwk": 0.4314200619854295,
+    "r_min": 0.39324224249298284,
+    "r_end": 0.49697166060709985,
+    "n_mae": 0.22464241591475018,
+    "n_mmae": 0.366553576694896,
+    "claim_rate": 0.8988095238095238,
+    "claims": 302,
+    "violations": 48,
+    "V": 0.15894039735099338,
+    "qwk_loss_vs_R1_median": 0.0,
+    "qwk_loss_vs_R1_max": 0.23730611555966358,
+    "d_r_min_vs_R1_mean": 0.05450002293596152,
+    "mean_shift": 0.30505952380952384
+   },
+   "R1_qwk": {
+    "qwk": 0.4415129618213013,
+    "r_min": 0.3387422195570213,
+    "r_end": 0.43058544455801057,
+    "n_mae": 0.21033966375583688,
+    "n_mmae": 0.372184571957827,
+    "claim_rate": 0.0,
+    "claims": 0,
+    "violations": 0,
+    "V": null,
+    "qwk_loss_vs_R1_median": 0.0,
+    "qwk_loss_vs_R1_max": 0.0,
+    "d_r_min_vs_R1_mean": 0.0,
+    "mean_shift": 0.0
+   },
+   "R2_floor_amae": {
+    "qwk": 0.43605595688226206,
+    "r_min": 0.37587265911594947,
+    "r_end": 0.4583224651392807,
+    "n_mae": 0.22035394697872798,
+    "n_mmae": 0.35610505531950604,
+    "claim_rate": 0.7559523809523809,
+    "claims": 254,
+    "violations": 30,
+    "V": 0.11811023622047244,
+    "qwk_loss_vs_R1_median": 0.0,
+    "qwk_loss_vs_R1_max": 0.06706747606548974,
+    "d_r_min_vs_R1_mean": 0.03713043955892818,
+    "mean_shift": 0.0
+   },
+   "R3_floor_maxmin": {
+    "qwk": 0.43751379261003676,
+    "r_min": 0.3808325482568247,
+    "r_end": 0.46423254006361664,
+    "n_mae": 0.22132810160266667,
+    "n_mmae": 0.353988229593524,
+    "claim_rate": 0.7559523809523809,
+    "claims": 254,
+    "violations": 30,
+    "V": 0.11811023622047244,
+    "qwk_loss_vs_R1_median": 0.0,
+    "qwk_loss_vs_R1_max": 0.05807563604536958,
+    "d_r_min_vs_R1_mean": 0.0420903286998034,
+    "mean_shift": 0.0
+   },
+   "R4_floor_maxmin_aug": {
+    "qwk": 0.433047557498866,
+    "r_min": 0.39718902289341135,
+    "r_end": 0.4779294123673905,
+    "n_mae": 0.22625434666346028,
+    "n_mmae": 0.3431328747733767,
+    "claim_rate": 0.8392857142857143,
+    "claims": 282,
+    "violations": 37,
+    "V": 0.13120567375886524,
+    "qwk_loss_vs_R1_median": 0.00039970931743160687,
+    "qwk_loss_vs_R1_max": 0.18066057910490874,
+    "d_r_min_vs_R1_mean": 0.05844680333639012,
+    "mean_shift": 0.0
+   },
+   "R5_adaptive": {
+    "qwk": 0.43167165273160674,
+    "r_min": 0.4078683661843313,
+    "r_end": 0.48180675770755504,
+    "n_mae": 0.22657876845873065,
+    "n_mmae": 0.35663710148323424,
+    "claim_rate": 0.0,
+    "claims": 0,
+    "violations": 0,
+    "V": null,
+    "qwk_loss_vs_R1_median": 0.0,
+    "qwk_loss_vs_R1_max": 0.08207832088889483,
+    "d_r_min_vs_R1_mean": 0.06912614662731,
+    "mean_shift": 0.0
+   },
+   "R6_soft": {
+    "qwk": 0.43630858547958284,
+    "r_min": 0.37941138882395625,
+    "r_end": 0.466342193702117,
+    "n_mae": 0.2212132292355832,
+    "n_mmae": 0.3582398739124305,
+    "claim_rate": 0.0,
+    "claims": 0,
+    "violations": 0,
+    "V": null,
+    "qwk_loss_vs_R1_median": 0.0,
+    "qwk_loss_vs_R1_max": 0.08704322533184794,
+    "d_r_min_vs_R1_mean": 0.040669169266934924,
+    "mean_shift": 0.0
+   },
+   "R7_cert_grp": {
+    "qwk": 0.4368006791937629,
+    "r_min": 0.3918413981301209,
+    "r_end": 0.4704039881995552,
+    "n_mae": 0.22298668636554891,
+    "n_mmae": 0.35420128313966454,
+    "claim_rate": 0.5803571428571429,
+    "claims": 195,
+    "violations": 5,
+    "V": 0.02564102564102564,
+    "qwk_loss_vs_R1_median": 0.0,
+    "qwk_loss_vs_R1_max": 0.05824107262981926,
+    "d_r_min_vs_R1_mean": 0.053099178573099697,
+    "mean_shift": 0.0
+   },
+   "R8_cert_cp_aug": {
+    "qwk": 0.4309166270184964,
+    "r_min": 0.4136148658451715,
+    "r_end": 0.4891933027132703,
+    "n_mae": 0.22982564862162858,
+    "n_mmae": 0.34194608562454004,
+    "claim_rate": 0.6517857142857143,
+    "claims": 219,
+    "violations": 6,
+    "V": 0.0273972602739726,
+    "qwk_loss_vs_R1_median": 0.0008271871789188312,
+    "qwk_loss_vs_R1_max": 0.18608890943776635,
+    "d_r_min_vs_R1_mean": 0.07487264628815019,
+    "mean_shift": 0.0
+   },
+   "R9_ECS": {
+    "qwk": 0.43091969362013177,
+    "r_min": 0.41304370877496727,
+    "r_end": 0.4888497392113093,
+    "n_mae": 0.22969074833094044,
+    "n_mmae": 0.3415492337966716,
+    "claim_rate": 0.6220238095238095,
+    "claims": 209,
+    "violations": 4,
+    "V": 0.019138755980861243,
+    "qwk_loss_vs_R1_median": 2.6956078257311944e-05,
+    "qwk_loss_vs_R1_max": 0.19634895108477196,
+    "d_r_min_vs_R1_mean": 0.07430148921794597,
+    "mean_shift": 0.0
+   }
+  }
+ },
+ "control": {
+  "R10_shift_cert_vs_R3_floor_maxmin": {
+   "claims": {
+    "R10_shift_cert": 80,
+    "R3_floor_maxmin": 88
+   },
+   "violations": {
+    "R10_shift_cert": 7,
+    "R3_floor_maxmin": 13
+   },
+   "V": {
+    "R10_shift_cert": 0.0875,
+    "R3_floor_maxmin": 0.14772727272727273
+   },
+   "by_source": {
+    "diabetes130": {
+     "claims_a": 24,
+     "viol_a": 0,
+     "claims_b": 24,
+     "viol_b": 0
+    },
+    "npha": {
+     "claims_a": 24,
+     "viol_a": 3,
+     "claims_b": 24,
+     "viol_b": 2
+    },
+    "student": {
+     "claims_a": 24,
+     "viol_a": 2,
+     "claims_b": 21,
+     "viol_b": 4
+    },
+    "tae": {
+     "claims_a": 8,
+     "viol_a": 2,
+     "claims_b": 19,
+     "viol_b": 7
+    }
+   },
+   "C1": {
+    "status": "not supported",
+    "estimate": -0.06022727272727274,
+    "ci95": [
+     -0.15000000000000002,
+     0.020833333333333336
+    ],
+    "resamples_used": 2000
+   },
+   "C2": {
+    "status": "supported",
+    "estimate": 0.03552753197189136,
+    "ci95": [
+     0.0036594260450960453,
+     0.06739563789868667
+    ],
+    "by_source": {
+     "diabetes130": 0.0035156249999999944,
+     "npha": 0.003803227090192096,
+     "student": 0.0746951219512195,
+     "tae": 0.060096153846153855
+    }
+   },
+   "C3": {
+    "status": "supported",
+    "median": 0.0,
+    "max": 0.03358844251047366,
+    "worst_cell": "('npha', 'hgb')"
+   },
+   "decision": "not confirmed"
+  },
+  "R10_shift_cert_vs_R7_cert_grp": {
+   "claims": {
+    "R10_shift_cert": 80,
+    "R7_cert_grp": 58
+   },
+   "violations": {
+    "R10_shift_cert": 7,
+    "R7_cert_grp": 6
+   },
+   "V": {
+    "R10_shift_cert": 0.0875,
+    "R7_cert_grp": 0.10344827586206896
+   },
+   "by_source": {
+    "diabetes130": {
+     "claims_a": 24,
+     "viol_a": 0,
+     "claims_b": 24,
+     "viol_b": 0
+    },
+    "npha": {
+     "claims_a": 24,
+     "viol_a": 3,
+     "claims_b": 16,
+     "viol_b": 2
+    },
+    "student": {
+     "claims_a": 24,
+     "viol_a": 2,
+     "claims_b": 14,
+     "viol_b": 2
+    },
+    "tae": {
+     "claims_a": 8,
+     "viol_a": 2,
+     "claims_b": 4,
+     "viol_b": 2
+    }
+   },
+   "C1": {
+    "status": "not testable",
+    "reason": "violations of R7_cert_grp = 6 (< 10) or claims of R10_shift_cert = 80 (< 20)"
+   },
+   "C2": {
+    "status": "supported",
+    "estimate": 0.025596935415093558,
+    "ci95": [
+     -0.0013389621904507862,
+     0.05789705602134146
+    ],
+    "by_source": {
+     "diabetes130": 0.0029296875,
+     "npha": -0.005607611880901572,
+     "student": 0.07621951219512195,
+     "tae": 0.028846153846153855
+    }
+   },
+   "C3": {
+    "status": "supported",
+    "median": 0.0,
+    "max": 0.03505086003706254,
+    "worst_cell": "('npha', 'hgb')"
+   },
+   "decision": "not confirmed; reliability untested on the new sources"
+  },
+  "R7_cert_grp_vs_R3_floor_maxmin": {
+   "claims": {
+    "R7_cert_grp": 58,
+    "R3_floor_maxmin": 88
+   },
+   "violations": {
+    "R7_cert_grp": 6,
+    "R3_floor_maxmin": 13
+   },
+   "V": {
+    "R7_cert_grp": 0.10344827586206896,
+    "R3_floor_maxmin": 0.14772727272727273
+   },
+   "by_source": {
+    "diabetes130": {
+     "claims_a": 24,
+     "viol_a": 0,
+     "claims_b": 24,
+     "viol_b": 0
+    },
+    "npha": {
+     "claims_a": 16,
+     "viol_a": 2,
+     "claims_b": 24,
+     "viol_b": 2
+    },
+    "student": {
+     "claims_a": 14,
+     "viol_a": 2,
+     "claims_b": 21,
+     "viol_b": 4
+    },
+    "tae": {
+     "claims_a": 4,
+     "viol_a": 2,
+     "claims_b": 19,
+     "viol_b": 7
+    }
+   },
+   "C1": {
+    "status": "not supported",
+    "estimate": -0.04427899686520377,
+    "ci95": [
+     -0.09136212624584719,
+     0.02083333333333333
+    ],
+    "resamples_used": 2000
+   },
+   "C2": {
+    "status": "supported",
+    "estimate": 0.009930596556797804,
+    "ci95": [
+     -0.00046922637195122643,
+     0.023583984375
+    ],
+    "by_source": {
+     "diabetes130": 0.0005859374999999944,
+     "npha": 0.009410838971093669,
+     "student": -0.0015243902439024473,
+     "tae": 0.03125
+    }
+   },
+   "C3": {
+    "status": "supported",
+    "median": -0.0007194095015609359,
+    "max": 0.004104002572760779,
+    "worst_cell": "('student_por', 'rf')"
+   },
+   "decision": "not confirmed"
+  },
+  "R11_shift_plugin_vs_R3_floor_maxmin": {
+   "claims": {
+    "R11_shift_plugin": 94,
+    "R3_floor_maxmin": 88
+   },
+   "violations": {
+    "R11_shift_plugin": 14,
+    "R3_floor_maxmin": 13
+   },
+   "V": {
+    "R11_shift_plugin": 0.14893617021276595,
+    "R3_floor_maxmin": 0.14772727272727273
+   },
+   "by_source": {
+    "diabetes130": {
+     "claims_a": 24,
+     "viol_a": 0,
+     "claims_b": 24,
+     "viol_b": 0
+    },
+    "npha": {
+     "claims_a": 24,
+     "viol_a": 3,
+     "claims_b": 24,
+     "viol_b": 2
+    },
+    "student": {
+     "claims_a": 24,
+     "viol_a": 5,
+     "claims_b": 21,
+     "viol_b": 4
+    },
+    "tae": {
+     "claims_a": 22,
+     "viol_a": 6,
+     "claims_b": 19,
+     "viol_b": 7
+    }
+   },
+   "C1": {
+    "status": "not supported",
+    "estimate": 0.0012088974854932155,
+    "ci95": [
+     -0.059259259259259234,
+     0.033333333333333326
+    ],
+    "resamples_used": 2000
+   },
+   "C2": {
+    "status": "not supported",
+    "estimate": -9.703885836489026e-05,
+    "ci95": [
+     -0.021662792590716694,
+     0.022896066259524464
+    ],
+    "by_source": {
+     "diabetes130": 0.0,
+     "npha": -0.028883723454288926,
+     "student": -0.0030487804878048808,
+     "tae": 0.031544348508634246
+    }
+   },
+   "C3": {
+    "status": "supported",
+    "median": 0.0,
+    "max": 0.03265645566307818,
+    "worst_cell": "('npha', 'rf')"
+   },
+   "decision": "not confirmed"
+  },
+  "rules": {
+   "R10_shift_cert": {
+    "qwk": 0.22130776859663404,
+    "r_min": 0.37116371117723046,
+    "r_end": 0.45296292809168015,
+    "n_mae": 0.35234157897105106,
+    "n_mmae": 0.4469981717916812,
+    "claim_rate": 0.8333333333333334,
+    "claims": 80,
+    "violations": 7,
+    "V": 0.0875,
+    "qwk_loss_vs_R1_median": -0.0019700039062517383,
+    "qwk_loss_vs_R1_max": 0.03639899676949748,
+    "d_r_min_vs_R1_mean": 0.06592170314057233,
+    "mean_shift": 0.24479166666666666
+   },
+   "R11_shift_plugin": {
+    "qwk": 0.2228429366808986,
+    "r_min": 0.33553914034697424,
+    "r_end": 0.42230869958874534,
+    "n_mae": 0.34603176307537425,
+    "n_mmae": 0.4504128893771508,
+    "claim_rate": 0.9791666666666666,
+    "claims": 94,
+    "violations": 14,
+    "V": 0.14893617021276595,
+    "qwk_loss_vs_R1_median": -0.002127717586877853,
+    "qwk_loss_vs_R1_max": 0.021338880165708396,
+    "d_r_min_vs_R1_mean": 0.030297132310316083,
+    "mean_shift": 0.08854166666666667
+   },
+   "R1_qwk": {
+    "qwk": 0.21775628758624468,
+    "r_min": 0.30524200803665813,
+    "r_end": 0.3919921424978592,
+    "n_mae": 0.33619736103740827,
+    "n_mmae": 0.4553423791889328,
+    "claim_rate": 0.0,
+    "claims": 0,
+    "violations": 0,
+    "V": null,
+    "qwk_loss_vs_R1_median": 0.0,
+    "qwk_loss_vs_R1_max": 0.0,
+    "d_r_min_vs_R1_mean": 0.0,
+    "mean_shift": 0.0
+   },
+   "R2_floor_amae": {
+    "qwk": 0.21827661611868285,
+    "r_min": 0.33513064162445316,
+    "r_end": 0.40888956296996004,
+    "n_mae": 0.3443949336122142,
+    "n_mmae": 0.44120229221431584,
+    "claim_rate": 0.9166666666666666,
+    "claims": 88,
+    "violations": 13,
+    "V": 0.14772727272727273,
+    "qwk_loss_vs_R1_median": -0.0009057060098467129,
+    "qwk_loss_vs_R1_max": 0.03368078135395147,
+    "d_r_min_vs_R1_mean": 0.029888633587794963,
+    "mean_shift": 0.0
+   },
+   "R3_floor_maxmin": {
+    "qwk": 0.22227699513248828,
+    "r_min": 0.33563617920533917,
+    "r_end": 0.41248367791424917,
+    "n_mae": 0.3435286939056865,
+    "n_mmae": 0.44110043686148054,
+    "claim_rate": 0.9166666666666666,
+    "claims": 88,
+    "violations": 13,
+    "V": 0.14772727272727273,
+    "qwk_loss_vs_R1_median": -0.002186274513131803,
+    "qwk_loss_vs_R1_max": 0.009909819608658554,
+    "d_r_min_vs_R1_mean": 0.030394171168680977,
+    "mean_shift": 0.0
+   },
+   "R4_floor_maxmin_aug": {
+    "qwk": 0.22080618307097005,
+    "r_min": 0.34113805786829643,
+    "r_end": 0.4200174476899383,
+    "n_mae": 0.3463460226013282,
+    "n_mmae": 0.44153790110184055,
+    "claim_rate": 0.9270833333333334,
+    "claims": 89,
+    "violations": 13,
+    "V": 0.14606741573033707,
+    "qwk_loss_vs_R1_median": -0.005070995721649152,
+    "qwk_loss_vs_R1_max": 0.041770983978779375,
+    "d_r_min_vs_R1_mean": 0.03589604983163822,
+    "mean_shift": 0.0
+   },
+   "R5_adaptive": {
+    "qwk": 0.22191504528527373,
+    "r_min": 0.34921270080267974,
+    "r_end": 0.4238579360139033,
+    "n_mae": 0.3471514666269675,
+    "n_mmae": 0.43910744328481344,
+    "claim_rate": 0.0,
+    "claims": 0,
+    "violations": 0,
+    "V": null,
+    "qwk_loss_vs_R1_median": -0.002789906674154574,
+    "qwk_loss_vs_R1_max": 0.030061676369931956,
+    "d_r_min_vs_R1_mean": 0.04397069276602159,
+    "mean_shift": 0.0
+   },
+   "R6_soft": {
+    "qwk": 0.2222688468203543,
+    "r_min": 0.33563617920533917,
+    "r_end": 0.41248367791424917,
+    "n_mae": 0.3435286939056865,
+    "n_mmae": 0.44110043686148054,
+    "claim_rate": 0.0,
+    "claims": 0,
+    "violations": 0,
+    "V": null,
+    "qwk_loss_vs_R1_median": -0.002186274513131803,
+    "qwk_loss_vs_R1_max": 0.009909819608658554,
+    "d_r_min_vs_R1_mean": 0.030394171168680977,
+    "mean_shift": 0.0
+   },
+   "R7_cert_grp": {
+    "qwk": 0.22775274423301423,
+    "r_min": 0.3455667757621369,
+    "r_end": 0.422935826782891,
+    "n_mae": 0.3433116212398004,
+    "n_mmae": 0.43719390596085117,
+    "claim_rate": 0.6041666666666666,
+    "claims": 58,
+    "violations": 6,
+    "V": 0.10344827586206896,
+    "qwk_loss_vs_R1_median": -0.008219030571424563,
+    "qwk_loss_vs_R1_max": 0.009909819608658554,
+    "d_r_min_vs_R1_mean": 0.04032476772547878,
+    "mean_shift": 0.0
+   },
+   "R8_cert_cp_aug": {
+    "qwk": 0.22595415109206354,
+    "r_min": 0.3561662204829522,
+    "r_end": 0.43409437299588877,
+    "n_mae": 0.3466211109716849,
+    "n_mmae": 0.4353696847560057,
+    "claim_rate": 0.71875,
+    "claims": 69,
+    "violations": 8,
+    "V": 0.11594202898550725,
+    "qwk_loss_vs_R1_median": -0.006553179462617631,
+    "qwk_loss_vs_R1_max": 0.013377576332361474,
+    "d_r_min_vs_R1_mean": 0.05092421244629405,
+    "mean_shift": 0.0
+   },
+   "R9_ECS": {
+    "qwk": 0.22817454758732875,
+    "r_min": 0.3570057316397343,
+    "r_end": 0.4351518836763206,
+    "n_mae": 0.34621314563323163,
+    "n_mmae": 0.4342480227982952,
+    "claim_rate": 0.6770833333333334,
+    "claims": 65,
+    "violations": 7,
+    "V": 0.1076923076923077,
+    "qwk_loss_vs_R1_median": -0.008289229340853382,
+    "qwk_loss_vs_R1_max": 0.013377576332361474,
+    "d_r_min_vs_R1_mean": 0.05176372360307619,
+    "mean_shift": 0.0
+   }
+  }
+ }
+}

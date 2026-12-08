@@ -1,0 +1,124 @@
+{
+ "seed": 20261211,
+ "tasks": {
+  "stats19_sev": {
+   "rows_labelled": 127883,
+   "groups": 101525,
+   "rows_one_per_group": 101525,
+   "class_counts": [
+    77325,
+    23020,
+    1180
+   ],
+   "table_sha256": "16caa97cdcfbde0c3be79512fa322e37375e9ada47a9f9dd8fff98388140a0da"
+  },
+  "acs_eng": {
+   "rows_labelled": 136778,
+   "groups": 62944,
+   "rows_one_per_group": 62944,
+   "class_counts": [
+    39444,
+    12487,
+    7880,
+    3133
+   ],
+   "table_sha256": "c7a38d935c3104b17a0e178d118be0d8c84ed2618915c90c2d8e0d60295f9e34"
+  },
+  "meps_mh": {
+   "rows_labelled": 22064,
+   "groups": 10559,
+   "rows_one_per_group": 10559,
+   "class_counts": [
+    2870,
+    3306,
+    3149,
+    1022,
+    212
+   ],
+   "table_sha256": "9a1a36fa9d56e9d113c9ecc0f9c87c331d7599869d550bc21173ace2c7d28453"
+  },
+  "ces_econ": {
+   "rows_labelled": 58076,
+   "groups": 58076,
+   "rows_one_per_group": 58076,
+   "class_counts": [
+    2156,
+    6764,
+    7152,
+    16940,
+    25064
+   ],
+   "table_sha256": "a545de5f6a723e5cf7960994b15e80df446c5c553d0c9aa41194d8300bf05e12"
+  },
+  "so_jobsat": {
+   "rows_labelled": 29126,
+   "groups": 29126,
+   "rows_one_per_group": 29126,
+   "class_counts": [
+    311,
+    276,
+    772,
+    1165,
+    1130,
+    1956,
+    3751,
+    6379,
+    7509,
+    3626,
+    2251
+   ],
+   "table_sha256": "07d41fe95b759805c601f69246c28e5bf2021eca16c86c931989aaa8a4c2db41"
+  },
+  "afro_econ": {
+   "rows_labelled": 50442,
+   "groups": 50442,
+   "rows_one_per_group": 50442,
+   "class_counts": [
+    16592,
+    13380,
+    6035,
+    10646,
+    3789
+   ],
+   "table_sha256": "4f66ace2124acb2090b58ee6c9b46b0c6db133a9b1fbe63fa3486aee25406ec1"
+  },
+  "nhamcs_triage": {
+   "rows_labelled": 10207,
+   "groups": 10202,
+   "rows_one_per_group": 10202,
+   "class_counts": [
+    139,
+    1595,
+    5336,
+    2825,
+    307
+   ],
+   "table_sha256": "020f894354ac9f55ace252b29163c432950729f98599593478c57cbb095f7a8c"
+  },
+  "nsch_health": {
+   "rows_labelled": 53591,
+   "groups": 53591,
+   "rows_one_per_group": 53591,
+   "class_counts": [
+    28043,
+    16344,
+    7057,
+    1791,
+    356
+   ],
+   "table_sha256": "06cd5edc794e4c1c650750722af6057555686a746ac6a1a0318c7012de2e099d"
+  },
+  "recs_hardship": {
+   "rows_labelled": 18167,
+   "groups": 18167,
+   "rows_one_per_group": 18167,
+   "class_counts": [
+    15026,
+    930,
+    1381,
+    830
+   ],
+   "table_sha256": "51ad505120f8eff830931e50b0cc8cec1797742cd364da70ecb36f27036fd247"
+  }
+ }
+}

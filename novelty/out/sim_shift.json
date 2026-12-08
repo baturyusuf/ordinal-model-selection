@@ -1,0 +1,146 @@
+{
+ "strong": {
+  "true_min_recall_unshifted": {
+   "(0.7, 0.0)": 0.289,
+   "(0.7, 0.8)": 0.125,
+   "(1.0, 0.0)": 0.101,
+   "(1.0, 0.8)": 0.017,
+   "(1.5, 0.0)": 0.007,
+   "(1.5, 0.8)": 0.0,
+   "(2.5, 0.0)": 0.0,
+   "(2.5, 0.8)": 0.0
+  },
+  "200": {
+   "samples": 2000,
+   "R10": {
+    "claims": 1988,
+    "violations": 0,
+    "P_claim_and_violation": 0.0,
+    "V_conditional": 0.0
+   },
+   "R11": {
+    "claims": 2000,
+    "violations": 19,
+    "P_claim_and_violation": 0.0095,
+    "V_conditional": 0.0095
+   }
+  },
+  "500": {
+   "samples": 2000,
+   "R10": {
+    "claims": 2000,
+    "violations": 0,
+    "P_claim_and_violation": 0.0,
+    "V_conditional": 0.0
+   },
+   "R11": {
+    "claims": 2000,
+    "violations": 4,
+    "P_claim_and_violation": 0.002,
+    "V_conditional": 0.002
+   }
+  },
+  "1000": {
+   "samples": 2000,
+   "R10": {
+    "claims": 2000,
+    "violations": 0,
+    "P_claim_and_violation": 0.0,
+    "V_conditional": 0.0
+   },
+   "R11": {
+    "claims": 2000,
+    "violations": 0,
+    "P_claim_and_violation": 0.0,
+    "V_conditional": 0.0
+   }
+  },
+  "3000": {
+   "samples": 2000,
+   "R10": {
+    "claims": 2000,
+    "violations": 0,
+    "P_claim_and_violation": 0.0,
+    "V_conditional": 0.0
+   },
+   "R11": {
+    "claims": 2000,
+    "violations": 0,
+    "P_claim_and_violation": 0.0,
+    "V_conditional": 0.0
+   }
+  }
+ },
+ "weak": {
+  "true_min_recall_unshifted": {
+   "(0.7, 0.0)": 0.0,
+   "(0.7, 0.8)": 0.0,
+   "(1.0, 0.0)": 0.0,
+   "(1.0, 0.8)": 0.0,
+   "(1.5, 0.0)": 0.0,
+   "(1.5, 0.8)": 0.0,
+   "(2.5, 0.0)": 0.0,
+   "(2.5, 0.8)": 0.0
+  },
+  "200": {
+   "samples": 2000,
+   "R10": {
+    "claims": 1031,
+    "violations": 0,
+    "P_claim_and_violation": 0.0,
+    "V_conditional": 0.0
+   },
+   "R11": {
+    "claims": 1995,
+    "violations": 90,
+    "P_claim_and_violation": 0.045,
+    "V_conditional": 0.045112781954887216
+   }
+  },
+  "500": {
+   "samples": 2000,
+   "R10": {
+    "claims": 1975,
+    "violations": 0,
+    "P_claim_and_violation": 0.0,
+    "V_conditional": 0.0
+   },
+   "R11": {
+    "claims": 2000,
+    "violations": 20,
+    "P_claim_and_violation": 0.01,
+    "V_conditional": 0.01
+   }
+  },
+  "1000": {
+   "samples": 2000,
+   "R10": {
+    "claims": 2000,
+    "violations": 0,
+    "P_claim_and_violation": 0.0,
+    "V_conditional": 0.0
+   },
+   "R11": {
+    "claims": 2000,
+    "violations": 12,
+    "P_claim_and_violation": 0.006,
+    "V_conditional": 0.006
+   }
+  },
+  "3000": {
+   "samples": 2000,
+   "R10": {
+    "claims": 2000,
+    "violations": 0,
+    "P_claim_and_violation": 0.0,
+    "V_conditional": 0.0
+   },
+   "R11": {
+    "claims": 2000,
+    "violations": 0,
+    "P_claim_and_violation": 0.0,
+    "V_conditional": 0.0
+   }
+  }
+ }
+}

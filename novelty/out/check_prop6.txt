@@ -1,0 +1,1 @@
+﻿instances 20000: (a) recall decreases 0, endpoint cases leaving their endpoint 0; (c) certified by the floor 4772, of which without certified shift 0: 0

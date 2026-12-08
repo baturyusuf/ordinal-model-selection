@@ -1,0 +1,1993 @@
+{
+ "design": {
+  "repeats": 20,
+  "n_train": 2500,
+  "cal_sizes": {
+   "2500": 2500,
+   "1000": 1000
+  },
+  "delta": 0.1,
+  "m": 8
+ },
+ "summary": {
+  "cal1000__0.2": {
+   "NP": {
+    "decisions": 720,
+    "claims": 720,
+    "claim_rate": 1.0,
+    "failures": 9,
+    "clear_failures": 2,
+    "V": 0.0125,
+    "V_clear": 0.002777777777777778,
+    "qwk": 0.2844991914101939,
+    "r_min": 0.3838189079889707,
+    "prec_mean": 0.3302872369666825,
+    "f1_mean": 0.3436891531523607,
+    "fa_mean": 0.24321862096104852,
+    "V_ci95": [
+     0.0,
+     0.029166666666666667
+    ],
+    "V_clear_ci95": [
+     0.0,
+     0.006944444444444444
+    ],
+    "V_max_task": 0.0625
+   },
+   "R1": {
+    "decisions": 720,
+    "claims": 0,
+    "claim_rate": 0.0,
+    "failures": 0,
+    "clear_failures": 0,
+    "V": null,
+    "V_clear": null,
+    "qwk": 0.32233906428309367,
+    "r_min": 0.17121762227658655,
+    "prec_mean": 0.35382601019435483,
+    "f1_mean": 0.33256574574881104,
+    "fa_mean": 0.15746058872597582
+   },
+   "R10": {
+    "decisions": 720,
+    "claims": 545,
+    "claim_rate": 0.7569444444444444,
+    "failures": 0,
+    "clear_failures": 0,
+    "V": 0.0,
+    "V_clear": 0.0,
+    "qwk": 0.2971791480519198,
+    "r_min": 0.3617133066978894,
+    "prec_mean": 0.32527917453691974,
+    "f1_mean": 0.34484261060045857,
+    "fa_mean": 0.2515018253183006,
+    "V_ci95": [
+     0.0,
+     0.0
+    ],
+    "V_clear_ci95": [
+     0.0,
+     0.0
+    ],
+    "V_max_task": 0.0
+   },
+   "R11": {
+    "decisions": 720,
+    "claims": 682,
+    "claim_rate": 0.9472222222222222,
+    "failures": 185,
+    "clear_failures": 125,
+    "V": 0.27126099706744866,
+    "V_clear": 0.18328445747800587,
+    "qwk": 0.3091946916997516,
+    "r_min": 0.267277909650645,
+    "prec_mean": 0.3330931280796326,
+    "f1_mean": 0.34634508217561844,
+    "fa_mean": 0.20828176904524678,
+    "V_ci95": [
+     0.18333333333333332,
+     0.37434275407453504
+    ],
+    "V_clear_ci95": [
+     0.09815078236130868,
+     0.28865221543715447
+    ],
+    "V_max_task": 0.5352112676056338
+   },
+   "R3": {
+    "decisions": 720,
+    "claims": 502,
+    "claim_rate": 0.6972222222222222,
+    "failures": 103,
+    "clear_failures": 75,
+    "V": 0.2051792828685259,
+    "V_clear": 0.14940239043824702,
+    "qwk": 0.31576277851805185,
+    "r_min": 0.24221637896214546,
+    "prec_mean": 0.3432534625635032,
+    "f1_mean": 0.33733325427440974,
+    "fa_mean": 0.16014041772763482,
+    "V_ci95": [
+     0.1306715063520871,
+     0.3287170693420693
+    ],
+    "V_clear_ci95": [
+     0.07917234035599904,
+     0.25942350332594233
+    ],
+    "V_max_task": 0.6571428571428571
+   },
+   "R7": {
+    "decisions": 720,
+    "claims": 228,
+    "claim_rate": 0.31666666666666665,
+    "failures": 0,
+    "clear_failures": 0,
+    "V": 0.0,
+    "V_clear": 0.0,
+    "qwk": 0.31237271542847045,
+    "r_min": 0.26667967804601245,
+    "prec_mean": 0.3417575789418067,
+    "f1_mean": 0.3363909045402959,
+    "fa_mean": 0.16018409101966363,
+    "V_ci95": [
+     0.0,
+     0.0
+    ],
+    "V_clear_ci95": [
+     0.0,
+     0.0
+    ],
+    "V_max_task": 0.0
+   }
+  },
+  "cal1000__1/K": {
+   "NP": {
+    "decisions": 720,
+    "claims": 720,
+    "claim_rate": 1.0,
+    "failures": 10,
+    "clear_failures": 2,
+    "V": 0.013888888888888888,
+    "V_clear": 0.002777777777777778,
+    "qwk": 0.2831210933326082,
+    "r_min": 0.38775661758488045,
+    "prec_mean": 0.33086180036924384,
+    "f1_mean": 0.34124208889409796,
+    "fa_mean": 0.23792610966981576,
+    "V_ci95": [
+     0.004166666666666667,
+     0.027777777777777776
+    ],
+    "V_clear_ci95": [
+     0.0,
+     0.006944444444444444
+    ],
+    "V_max_task": 0.0625
+   },
+   "R1": {
+    "decisions": 720,
+    "claims": 0,
+    "claim_rate": 0.0,
+    "failures": 0,
+    "clear_failures": 0,
+    "V": null,
+    "V_clear": null,
+    "qwk": 0.32233906428309367,
+    "r_min": 0.17121762227658655,
+    "prec_mean": 0.35382601019435483,
+    "f1_mean": 0.33256574574881104,
+    "fa_mean": 0.15746058872597582
+   },
+   "R10": {
+    "decisions": 720,
+    "claims": 540,
+    "claim_rate": 0.75,
+    "failures": 1,
+    "clear_failures": 0,
+    "V": 0.001851851851851852,
+    "V_clear": 0.0,
+    "qwk": 0.2969981065612965,
+    "r_min": 0.36566000699314183,
+    "prec_mean": 0.3244100078798715,
+    "f1_mean": 0.3451325475863871,
+    "fa_mean": 0.2517983775386038,
+    "V_ci95": [
+     0.0,
+     0.006148811136702337
+    ],
+    "V_clear_ci95": [
+     0.0,
+     0.0
+    ],
+    "V_max_task": 0.018518518518518517
+   },
+   "R11": {
+    "decisions": 720,
+    "claims": 679,
+    "claim_rate": 0.9430555555555555,
+    "failures": 182,
+    "clear_failures": 108,
+    "V": 0.26804123711340205,
+    "V_clear": 0.15905743740795286,
+    "qwk": 0.3090652394661217,
+    "r_min": 0.27483449649327085,
+    "prec_mean": 0.33289783380620136,
+    "f1_mean": 0.3474397690782935,
+    "fa_mean": 0.20544864481098915,
+    "V_ci95": [
+     0.19769559853549823,
+     0.35151539471764187
+    ],
+    "V_clear_ci95": [
+     0.09305555555555556,
+     0.24518112537843187
+    ],
+    "V_max_task": 0.4482758620689655
+   },
+   "R3": {
+    "decisions": 720,
+    "claims": 494,
+    "claim_rate": 0.6861111111111111,
+    "failures": 109,
+    "clear_failures": 63,
+    "V": 0.22064777327935223,
+    "V_clear": 0.12753036437246965,
+    "qwk": 0.3153674792881438,
+    "r_min": 0.24961377344125799,
+    "prec_mean": 0.3429132039426589,
+    "f1_mean": 0.33728629039277763,
+    "fa_mean": 0.1574744937336681,
+    "V_ci95": [
+     0.15356175580124393,
+     0.3155605937936392
+    ],
+    "V_clear_ci95": [
+     0.07238636363636364,
+     0.2066179485677461
+    ],
+    "V_max_task": 0.4444444444444444
+   },
+   "R7": {
+    "decisions": 720,
+    "claims": 210,
+    "claim_rate": 0.2916666666666667,
+    "failures": 1,
+    "clear_failures": 0,
+    "V": 0.004761904761904762,
+    "V_clear": 0.0,
+    "qwk": 0.3115887957724906,
+    "r_min": 0.271923028909693,
+    "prec_mean": 0.34138765432684104,
+    "f1_mean": 0.3361003661733226,
+    "fa_mean": 0.15885552751348733,
+    "V_ci95": [
+     0.0,
+     0.00949367088607595
+    ],
+    "V_clear_ci95": [
+     0.0,
+     0.0
+    ],
+    "V_max_task": 0.0125
+   }
+  },
+  "cal2500__0.2": {
+   "NP": {
+    "decisions": 720,
+    "claims": 720,
+    "claim_rate": 1.0,
+    "failures": 11,
+    "clear_failures": 1,
+    "V": 0.015277777777777777,
+    "V_clear": 0.001388888888888889,
+    "qwk": 0.3015493437167607,
+    "r_min": 0.34180600583887444,
+    "prec_mean": 0.33474819180225834,
+    "f1_mean": 0.34859380534524126,
+    "fa_mean": 0.21179323673593736,
+    "V_ci95": [
+     0.001388888888888889,
+     0.03194444444444444
+    ],
+    "V_clear_ci95": [
+     0.0,
+     0.004166666666666667
+    ],
+    "V_max_task": 0.0625
+   },
+   "R1": {
+    "decisions": 720,
+    "claims": 0,
+    "claim_rate": 0.0,
+    "failures": 0,
+    "clear_failures": 0,
+    "V": null,
+    "V_clear": null,
+    "qwk": 0.3248687761441553,
+    "r_min": 0.17201030679690543,
+    "prec_mean": 0.35532143203265176,
+    "f1_mean": 0.3332060834537155,
+    "fa_mean": 0.1566225683190003
+   },
+   "R10": {
+    "decisions": 720,
+    "claims": 599,
+    "claim_rate": 0.8319444444444445,
+    "failures": 5,
+    "clear_failures": 0,
+    "V": 0.008347245409015025,
+    "V_clear": 0.0,
+    "qwk": 0.3007564109711398,
+    "r_min": 0.3418935077632153,
+    "prec_mean": 0.3260226610195124,
+    "f1_mean": 0.3466118527840955,
+    "fa_mean": 0.24353309236999168,
+    "V_ci95": [
+     0.0018450184501845018,
+     0.015503875968992248
+    ],
+    "V_clear_ci95": [
+     0.0,
+     0.0
+    ],
+    "V_max_task": 0.02631578947368421
+   },
+   "R11": {
+    "decisions": 720,
+    "claims": 690,
+    "claim_rate": 0.9583333333333334,
+    "failures": 154,
+    "clear_failures": 83,
+    "V": 0.22318840579710145,
+    "V_clear": 0.12028985507246377,
+    "qwk": 0.3107668668347497,
+    "r_min": 0.2734602303690065,
+    "prec_mean": 0.33242269780028216,
+    "f1_mean": 0.3466558275127609,
+    "fa_mean": 0.2100206743095515,
+    "V_ci95": [
+     0.14534699216059305,
+     0.3064825661594618
+    ],
+    "V_clear_ci95": [
+     0.06959832702020201,
+     0.1854130850376157
+    ],
+    "V_max_task": 0.38961038961038963
+   },
+   "R3": {
+    "decisions": 720,
+    "claims": 501,
+    "claim_rate": 0.6958333333333333,
+    "failures": 68,
+    "clear_failures": 36,
+    "V": 0.13572854291417166,
+    "V_clear": 0.0718562874251497,
+    "qwk": 0.31665706556035633,
+    "r_min": 0.24947656508422877,
+    "prec_mean": 0.34204314552994464,
+    "f1_mean": 0.33922978658960923,
+    "fa_mean": 0.16081597477547793,
+    "V_ci95": [
+     0.0912608225108225,
+     0.20050191441664847
+    ],
+    "V_clear_ci95": [
+     0.038227840324389084,
+     0.11212814645308924
+    ],
+    "V_max_task": 0.3870967741935484
+   },
+   "R7": {
+    "decisions": 720,
+    "claims": 292,
+    "claim_rate": 0.40555555555555556,
+    "failures": 1,
+    "clear_failures": 0,
+    "V": 0.003424657534246575,
+    "V_clear": 0.0,
+    "qwk": 0.3131700255374571,
+    "r_min": 0.26866128394910355,
+    "prec_mean": 0.3406595195754444,
+    "f1_mean": 0.33779422921255137,
+    "fa_mean": 0.1622642852189964,
+    "V_ci95": [
+     0.0,
+     0.012148853729415546
+    ],
+    "V_clear_ci95": [
+     0.0,
+     0.0
+    ],
+    "V_max_task": 0.027777777777777776
+   }
+  },
+  "cal2500__1/K": {
+   "NP": {
+    "decisions": 720,
+    "claims": 720,
+    "claim_rate": 1.0,
+    "failures": 9,
+    "clear_failures": 0,
+    "V": 0.0125,
+    "V_clear": 0.0,
+    "qwk": 0.3009072869527496,
+    "r_min": 0.35325462107565525,
+    "prec_mean": 0.33466148712429816,
+    "f1_mean": 0.34828870118649885,
+    "fa_mean": 0.21111178149843746,
+    "V_ci95": [
+     0.002777777777777778,
+     0.02638888888888889
+    ],
+    "V_clear_ci95": [
+     0.0,
+     0.0
+    ],
+    "V_max_task": 0.0625
+   },
+   "R1": {
+    "decisions": 720,
+    "claims": 0,
+    "claim_rate": 0.0,
+    "failures": 0,
+    "clear_failures": 0,
+    "V": null,
+    "V_clear": null,
+    "qwk": 0.3248687761441553,
+    "r_min": 0.17201030679690543,
+    "prec_mean": 0.35532143203265176,
+    "f1_mean": 0.3332060834537155,
+    "fa_mean": 0.1566225683190003
+   },
+   "R10": {
+    "decisions": 720,
+    "claims": 608,
+    "claim_rate": 0.8444444444444444,
+    "failures": 4,
+    "clear_failures": 0,
+    "V": 0.006578947368421052,
+    "V_clear": 0.0,
+    "qwk": 0.3006604526803872,
+    "r_min": 0.34743495491600007,
+    "prec_mean": 0.32491788346131206,
+    "f1_mean": 0.3473554765646042,
+    "fa_mean": 0.244397651532697,
+    "V_ci95": [
+     0.0014865053927553928,
+     0.013423948658847981
+    ],
+    "V_clear_ci95": [
+     0.0,
+     0.0
+    ],
+    "V_max_task": 0.02631578947368421
+   },
+   "R11": {
+    "decisions": 720,
+    "claims": 680,
+    "claim_rate": 0.9444444444444444,
+    "failures": 167,
+    "clear_failures": 86,
+    "V": 0.24558823529411763,
+    "V_clear": 0.1264705882352941,
+    "qwk": 0.31191888678276164,
+    "r_min": 0.27346862542480666,
+    "prec_mean": 0.3331813286173096,
+    "f1_mean": 0.3479624962849434,
+    "fa_mean": 0.19922467521979104,
+    "V_ci95": [
+     0.18775425938803897,
+     0.3089117386447723
+    ],
+    "V_clear_ci95": [
+     0.08066759388038942,
+     0.1882755586164677
+    ],
+    "V_max_task": 0.38596491228070173
+   },
+   "R3": {
+    "decisions": 720,
+    "claims": 502,
+    "claim_rate": 0.6972222222222222,
+    "failures": 85,
+    "clear_failures": 40,
+    "V": 0.1693227091633466,
+    "V_clear": 0.0796812749003984,
+    "qwk": 0.3163613563158299,
+    "r_min": 0.25469246440081367,
+    "prec_mean": 0.34200519594380746,
+    "f1_mean": 0.33901498594447593,
+    "fa_mean": 0.1581201799853356,
+    "V_ci95": [
+     0.13445265202855336,
+     0.22475127783862722
+    ],
+    "V_clear_ci95": [
+     0.04969932389788255,
+     0.11236372527970608
+    ],
+    "V_max_task": 0.3392857142857143
+   },
+   "R7": {
+    "decisions": 720,
+    "claims": 278,
+    "claim_rate": 0.3861111111111111,
+    "failures": 1,
+    "clear_failures": 0,
+    "V": 0.0035971223021582736,
+    "V_clear": 0.0,
+    "qwk": 0.3122611286469163,
+    "r_min": 0.2766286822157445,
+    "prec_mean": 0.34027392058420847,
+    "f1_mean": 0.33745553091580566,
+    "fa_mean": 0.15980578521568167,
+    "V_ci95": [
+     0.0,
+     0.01219636635141861
+    ],
+    "V_clear_ci95": [
+     0.0,
+     0.0
+    ],
+    "V_max_task": 0.027777777777777776
+   }
+  }
+ },
+ "by_task": {
+  "cal1000__0.2": {
+   "NP": {
+    "acs_eng": {
+     "claims": 80,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "afro_econ": {
+     "claims": 80,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "ces_econ": {
+     "claims": 80,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "meps_mh": {
+     "claims": 80,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "nhamcs_triage": {
+     "claims": 80,
+     "failures": 5,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "nsch_health": {
+     "claims": 80,
+     "failures": 1,
+     "clear_failures": 1,
+     "claim_rate": 1.0
+    },
+    "recs_hardship": {
+     "claims": 80,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "so_jobsat": {
+     "claims": 80,
+     "failures": 3,
+     "clear_failures": 1,
+     "claim_rate": 1.0
+    },
+    "stats19_sev": {
+     "claims": 80,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    }
+   },
+   "R1": {
+    "acs_eng": {
+     "claims": 0,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0
+    },
+    "afro_econ": {
+     "claims": 0,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0
+    },
+    "ces_econ": {
+     "claims": 0,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0
+    },
+    "meps_mh": {
+     "claims": 0,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0
+    },
+    "nhamcs_triage": {
+     "claims": 0,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0
+    },
+    "nsch_health": {
+     "claims": 0,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0
+    },
+    "recs_hardship": {
+     "claims": 0,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0
+    },
+    "so_jobsat": {
+     "claims": 0,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0
+    },
+    "stats19_sev": {
+     "claims": 0,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0
+    }
+   },
+   "R10": {
+    "acs_eng": {
+     "claims": 80,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "afro_econ": {
+     "claims": 80,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "ces_econ": {
+     "claims": 80,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "meps_mh": {
+     "claims": 66,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.825
+    },
+    "nhamcs_triage": {
+     "claims": 70,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.875
+    },
+    "nsch_health": {
+     "claims": 15,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.1875
+    },
+    "recs_hardship": {
+     "claims": 80,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "so_jobsat": {
+     "claims": 41,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.5125
+    },
+    "stats19_sev": {
+     "claims": 33,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.4125
+    }
+   },
+   "R11": {
+    "acs_eng": {
+     "claims": 80,
+     "failures": 6,
+     "clear_failures": 6,
+     "claim_rate": 1.0
+    },
+    "afro_econ": {
+     "claims": 80,
+     "failures": 16,
+     "clear_failures": 10,
+     "claim_rate": 1.0
+    },
+    "ces_econ": {
+     "claims": 80,
+     "failures": 15,
+     "clear_failures": 13,
+     "claim_rate": 1.0
+    },
+    "meps_mh": {
+     "claims": 80,
+     "failures": 18,
+     "clear_failures": 4,
+     "claim_rate": 1.0
+    },
+    "nhamcs_triage": {
+     "claims": 80,
+     "failures": 27,
+     "clear_failures": 6,
+     "claim_rate": 1.0
+    },
+    "nsch_health": {
+     "claims": 63,
+     "failures": 28,
+     "clear_failures": 27,
+     "claim_rate": 0.7875
+    },
+    "recs_hardship": {
+     "claims": 80,
+     "failures": 7,
+     "clear_failures": 4,
+     "claim_rate": 1.0
+    },
+    "so_jobsat": {
+     "claims": 71,
+     "failures": 38,
+     "clear_failures": 27,
+     "claim_rate": 0.8875
+    },
+    "stats19_sev": {
+     "claims": 68,
+     "failures": 30,
+     "clear_failures": 28,
+     "claim_rate": 0.85
+    }
+   },
+   "R3": {
+    "acs_eng": {
+     "claims": 80,
+     "failures": 6,
+     "clear_failures": 6,
+     "claim_rate": 1.0
+    },
+    "afro_econ": {
+     "claims": 64,
+     "failures": 9,
+     "clear_failures": 5,
+     "claim_rate": 0.8
+    },
+    "ces_econ": {
+     "claims": 62,
+     "failures": 11,
+     "clear_failures": 7,
+     "claim_rate": 0.775
+    },
+    "meps_mh": {
+     "claims": 47,
+     "failures": 10,
+     "clear_failures": 4,
+     "claim_rate": 0.5875
+    },
+    "nhamcs_triage": {
+     "claims": 46,
+     "failures": 5,
+     "clear_failures": 1,
+     "claim_rate": 0.575
+    },
+    "nsch_health": {
+     "claims": 41,
+     "failures": 17,
+     "clear_failures": 17,
+     "claim_rate": 0.5125
+    },
+    "recs_hardship": {
+     "claims": 77,
+     "failures": 6,
+     "clear_failures": 3,
+     "claim_rate": 0.9625
+    },
+    "so_jobsat": {
+     "claims": 35,
+     "failures": 23,
+     "clear_failures": 18,
+     "claim_rate": 0.4375
+    },
+    "stats19_sev": {
+     "claims": 50,
+     "failures": 16,
+     "clear_failures": 14,
+     "claim_rate": 0.625
+    }
+   },
+   "R7": {
+    "acs_eng": {
+     "claims": 80,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "afro_econ": {
+     "claims": 31,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.3875
+    },
+    "ces_econ": {
+     "claims": 23,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.2875
+    },
+    "meps_mh": {
+     "claims": 14,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.175
+    },
+    "nhamcs_triage": {
+     "claims": 19,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.2375
+    },
+    "nsch_health": {
+     "claims": 0,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0
+    },
+    "recs_hardship": {
+     "claims": 42,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.525
+    },
+    "so_jobsat": {
+     "claims": 1,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0125
+    },
+    "stats19_sev": {
+     "claims": 18,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.225
+    }
+   }
+  },
+  "cal1000__1/K": {
+   "NP": {
+    "acs_eng": {
+     "claims": 80,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "afro_econ": {
+     "claims": 80,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "ces_econ": {
+     "claims": 80,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "meps_mh": {
+     "claims": 80,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "nhamcs_triage": {
+     "claims": 80,
+     "failures": 5,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "nsch_health": {
+     "claims": 80,
+     "failures": 1,
+     "clear_failures": 1,
+     "claim_rate": 1.0
+    },
+    "recs_hardship": {
+     "claims": 80,
+     "failures": 1,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "so_jobsat": {
+     "claims": 80,
+     "failures": 1,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "stats19_sev": {
+     "claims": 80,
+     "failures": 2,
+     "clear_failures": 1,
+     "claim_rate": 1.0
+    }
+   },
+   "R1": {
+    "acs_eng": {
+     "claims": 0,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0
+    },
+    "afro_econ": {
+     "claims": 0,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0
+    },
+    "ces_econ": {
+     "claims": 0,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0
+    },
+    "meps_mh": {
+     "claims": 0,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0
+    },
+    "nhamcs_triage": {
+     "claims": 0,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0
+    },
+    "nsch_health": {
+     "claims": 0,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0
+    },
+    "recs_hardship": {
+     "claims": 0,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0
+    },
+    "so_jobsat": {
+     "claims": 0,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0
+    },
+    "stats19_sev": {
+     "claims": 0,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0
+    }
+   },
+   "R10": {
+    "acs_eng": {
+     "claims": 80,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "afro_econ": {
+     "claims": 80,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "ces_econ": {
+     "claims": 80,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "meps_mh": {
+     "claims": 66,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.825
+    },
+    "nhamcs_triage": {
+     "claims": 70,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.875
+    },
+    "nsch_health": {
+     "claims": 15,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.1875
+    },
+    "recs_hardship": {
+     "claims": 80,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "so_jobsat": {
+     "claims": 54,
+     "failures": 1,
+     "clear_failures": 0,
+     "claim_rate": 0.675
+    },
+    "stats19_sev": {
+     "claims": 15,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.1875
+    }
+   },
+   "R11": {
+    "acs_eng": {
+     "claims": 80,
+     "failures": 9,
+     "clear_failures": 5,
+     "claim_rate": 1.0
+    },
+    "afro_econ": {
+     "claims": 80,
+     "failures": 16,
+     "clear_failures": 10,
+     "claim_rate": 1.0
+    },
+    "ces_econ": {
+     "claims": 80,
+     "failures": 15,
+     "clear_failures": 13,
+     "claim_rate": 1.0
+    },
+    "meps_mh": {
+     "claims": 80,
+     "failures": 18,
+     "clear_failures": 4,
+     "claim_rate": 1.0
+    },
+    "nhamcs_triage": {
+     "claims": 80,
+     "failures": 27,
+     "clear_failures": 6,
+     "claim_rate": 1.0
+    },
+    "nsch_health": {
+     "claims": 63,
+     "failures": 28,
+     "clear_failures": 27,
+     "claim_rate": 0.7875
+    },
+    "recs_hardship": {
+     "claims": 80,
+     "failures": 11,
+     "clear_failures": 5,
+     "claim_rate": 1.0
+    },
+    "so_jobsat": {
+     "claims": 78,
+     "failures": 32,
+     "clear_failures": 17,
+     "claim_rate": 0.975
+    },
+    "stats19_sev": {
+     "claims": 58,
+     "failures": 26,
+     "clear_failures": 21,
+     "claim_rate": 0.725
+    }
+   },
+   "R3": {
+    "acs_eng": {
+     "claims": 80,
+     "failures": 9,
+     "clear_failures": 5,
+     "claim_rate": 1.0
+    },
+    "afro_econ": {
+     "claims": 64,
+     "failures": 9,
+     "clear_failures": 5,
+     "claim_rate": 0.8
+    },
+    "ces_econ": {
+     "claims": 62,
+     "failures": 11,
+     "clear_failures": 7,
+     "claim_rate": 0.775
+    },
+    "meps_mh": {
+     "claims": 47,
+     "failures": 10,
+     "clear_failures": 4,
+     "claim_rate": 0.5875
+    },
+    "nhamcs_triage": {
+     "claims": 46,
+     "failures": 5,
+     "clear_failures": 1,
+     "claim_rate": 0.575
+    },
+    "nsch_health": {
+     "claims": 41,
+     "failures": 17,
+     "clear_failures": 17,
+     "claim_rate": 0.5125
+    },
+    "recs_hardship": {
+     "claims": 66,
+     "failures": 9,
+     "clear_failures": 3,
+     "claim_rate": 0.825
+    },
+    "so_jobsat": {
+     "claims": 52,
+     "failures": 23,
+     "clear_failures": 9,
+     "claim_rate": 0.65
+    },
+    "stats19_sev": {
+     "claims": 36,
+     "failures": 16,
+     "clear_failures": 12,
+     "claim_rate": 0.45
+    }
+   },
+   "R7": {
+    "acs_eng": {
+     "claims": 80,
+     "failures": 1,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "afro_econ": {
+     "claims": 31,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.3875
+    },
+    "ces_econ": {
+     "claims": 23,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.2875
+    },
+    "meps_mh": {
+     "claims": 14,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.175
+    },
+    "nhamcs_triage": {
+     "claims": 19,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.2375
+    },
+    "nsch_health": {
+     "claims": 0,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0
+    },
+    "recs_hardship": {
+     "claims": 31,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.3875
+    },
+    "so_jobsat": {
+     "claims": 9,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.1125
+    },
+    "stats19_sev": {
+     "claims": 3,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0375
+    }
+   }
+  },
+  "cal2500__0.2": {
+   "NP": {
+    "acs_eng": {
+     "claims": 80,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "afro_econ": {
+     "claims": 80,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "ces_econ": {
+     "claims": 80,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "meps_mh": {
+     "claims": 80,
+     "failures": 1,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "nhamcs_triage": {
+     "claims": 80,
+     "failures": 5,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "nsch_health": {
+     "claims": 80,
+     "failures": 1,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "recs_hardship": {
+     "claims": 80,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "so_jobsat": {
+     "claims": 80,
+     "failures": 4,
+     "clear_failures": 1,
+     "claim_rate": 1.0
+    },
+    "stats19_sev": {
+     "claims": 80,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    }
+   },
+   "R1": {
+    "acs_eng": {
+     "claims": 0,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0
+    },
+    "afro_econ": {
+     "claims": 0,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0
+    },
+    "ces_econ": {
+     "claims": 0,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0
+    },
+    "meps_mh": {
+     "claims": 0,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0
+    },
+    "nhamcs_triage": {
+     "claims": 0,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0
+    },
+    "nsch_health": {
+     "claims": 0,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0
+    },
+    "recs_hardship": {
+     "claims": 0,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0
+    },
+    "so_jobsat": {
+     "claims": 0,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0
+    },
+    "stats19_sev": {
+     "claims": 0,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0
+    }
+   },
+   "R10": {
+    "acs_eng": {
+     "claims": 80,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "afro_econ": {
+     "claims": 80,
+     "failures": 1,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "ces_econ": {
+     "claims": 80,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "meps_mh": {
+     "claims": 80,
+     "failures": 1,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "nhamcs_triage": {
+     "claims": 76,
+     "failures": 2,
+     "clear_failures": 0,
+     "claim_rate": 0.95
+    },
+    "nsch_health": {
+     "claims": 26,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.325
+    },
+    "recs_hardship": {
+     "claims": 80,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "so_jobsat": {
+     "claims": 52,
+     "failures": 1,
+     "clear_failures": 0,
+     "claim_rate": 0.65
+    },
+    "stats19_sev": {
+     "claims": 45,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.5625
+    }
+   },
+   "R11": {
+    "acs_eng": {
+     "claims": 80,
+     "failures": 2,
+     "clear_failures": 2,
+     "claim_rate": 1.0
+    },
+    "afro_econ": {
+     "claims": 80,
+     "failures": 18,
+     "clear_failures": 10,
+     "claim_rate": 1.0
+    },
+    "ces_econ": {
+     "claims": 80,
+     "failures": 10,
+     "clear_failures": 7,
+     "claim_rate": 1.0
+    },
+    "meps_mh": {
+     "claims": 80,
+     "failures": 18,
+     "clear_failures": 3,
+     "claim_rate": 1.0
+    },
+    "nhamcs_triage": {
+     "claims": 80,
+     "failures": 28,
+     "clear_failures": 7,
+     "claim_rate": 1.0
+    },
+    "nsch_health": {
+     "claims": 64,
+     "failures": 23,
+     "clear_failures": 21,
+     "claim_rate": 0.8
+    },
+    "recs_hardship": {
+     "claims": 80,
+     "failures": 7,
+     "clear_failures": 4,
+     "claim_rate": 1.0
+    },
+    "so_jobsat": {
+     "claims": 77,
+     "failures": 30,
+     "clear_failures": 14,
+     "claim_rate": 0.9625
+    },
+    "stats19_sev": {
+     "claims": 69,
+     "failures": 18,
+     "clear_failures": 15,
+     "claim_rate": 0.8625
+    }
+   },
+   "R3": {
+    "acs_eng": {
+     "claims": 80,
+     "failures": 2,
+     "clear_failures": 2,
+     "claim_rate": 1.0
+    },
+    "afro_econ": {
+     "claims": 73,
+     "failures": 12,
+     "clear_failures": 8,
+     "claim_rate": 0.9125
+    },
+    "ces_econ": {
+     "claims": 71,
+     "failures": 8,
+     "clear_failures": 5,
+     "claim_rate": 0.8875
+    },
+    "meps_mh": {
+     "claims": 44,
+     "failures": 8,
+     "clear_failures": 0,
+     "claim_rate": 0.55
+    },
+    "nhamcs_triage": {
+     "claims": 44,
+     "failures": 5,
+     "clear_failures": 1,
+     "claim_rate": 0.55
+    },
+    "nsch_health": {
+     "claims": 32,
+     "failures": 7,
+     "clear_failures": 6,
+     "claim_rate": 0.4
+    },
+    "recs_hardship": {
+     "claims": 76,
+     "failures": 5,
+     "clear_failures": 2,
+     "claim_rate": 0.95
+    },
+    "so_jobsat": {
+     "claims": 31,
+     "failures": 12,
+     "clear_failures": 4,
+     "claim_rate": 0.3875
+    },
+    "stats19_sev": {
+     "claims": 50,
+     "failures": 9,
+     "clear_failures": 8,
+     "claim_rate": 0.625
+    }
+   },
+   "R7": {
+    "acs_eng": {
+     "claims": 80,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "afro_econ": {
+     "claims": 36,
+     "failures": 1,
+     "clear_failures": 0,
+     "claim_rate": 0.45
+    },
+    "ces_econ": {
+     "claims": 33,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.4125
+    },
+    "meps_mh": {
+     "claims": 25,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.3125
+    },
+    "nhamcs_triage": {
+     "claims": 29,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.3625
+    },
+    "nsch_health": {
+     "claims": 3,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0375
+    },
+    "recs_hardship": {
+     "claims": 56,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.7
+    },
+    "so_jobsat": {
+     "claims": 1,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0125
+    },
+    "stats19_sev": {
+     "claims": 29,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.3625
+    }
+   }
+  },
+  "cal2500__1/K": {
+   "NP": {
+    "acs_eng": {
+     "claims": 80,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "afro_econ": {
+     "claims": 80,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "ces_econ": {
+     "claims": 80,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "meps_mh": {
+     "claims": 80,
+     "failures": 1,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "nhamcs_triage": {
+     "claims": 80,
+     "failures": 5,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "nsch_health": {
+     "claims": 80,
+     "failures": 1,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "recs_hardship": {
+     "claims": 80,
+     "failures": 1,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "so_jobsat": {
+     "claims": 80,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "stats19_sev": {
+     "claims": 80,
+     "failures": 1,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    }
+   },
+   "R1": {
+    "acs_eng": {
+     "claims": 0,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0
+    },
+    "afro_econ": {
+     "claims": 0,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0
+    },
+    "ces_econ": {
+     "claims": 0,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0
+    },
+    "meps_mh": {
+     "claims": 0,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0
+    },
+    "nhamcs_triage": {
+     "claims": 0,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0
+    },
+    "nsch_health": {
+     "claims": 0,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0
+    },
+    "recs_hardship": {
+     "claims": 0,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0
+    },
+    "so_jobsat": {
+     "claims": 0,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0
+    },
+    "stats19_sev": {
+     "claims": 0,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0
+    }
+   },
+   "R10": {
+    "acs_eng": {
+     "claims": 80,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "afro_econ": {
+     "claims": 80,
+     "failures": 1,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "ces_econ": {
+     "claims": 80,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "meps_mh": {
+     "claims": 80,
+     "failures": 1,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "nhamcs_triage": {
+     "claims": 76,
+     "failures": 2,
+     "clear_failures": 0,
+     "claim_rate": 0.95
+    },
+    "nsch_health": {
+     "claims": 26,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.325
+    },
+    "recs_hardship": {
+     "claims": 80,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "so_jobsat": {
+     "claims": 74,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.925
+    },
+    "stats19_sev": {
+     "claims": 32,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.4
+    }
+   },
+   "R11": {
+    "acs_eng": {
+     "claims": 80,
+     "failures": 9,
+     "clear_failures": 6,
+     "claim_rate": 1.0
+    },
+    "afro_econ": {
+     "claims": 80,
+     "failures": 18,
+     "clear_failures": 10,
+     "claim_rate": 1.0
+    },
+    "ces_econ": {
+     "claims": 80,
+     "failures": 10,
+     "clear_failures": 7,
+     "claim_rate": 1.0
+    },
+    "meps_mh": {
+     "claims": 80,
+     "failures": 18,
+     "clear_failures": 3,
+     "claim_rate": 1.0
+    },
+    "nhamcs_triage": {
+     "claims": 80,
+     "failures": 28,
+     "clear_failures": 7,
+     "claim_rate": 1.0
+    },
+    "nsch_health": {
+     "claims": 64,
+     "failures": 23,
+     "clear_failures": 21,
+     "claim_rate": 0.8
+    },
+    "recs_hardship": {
+     "claims": 80,
+     "failures": 13,
+     "clear_failures": 7,
+     "claim_rate": 1.0
+    },
+    "so_jobsat": {
+     "claims": 79,
+     "failures": 26,
+     "clear_failures": 9,
+     "claim_rate": 0.9875
+    },
+    "stats19_sev": {
+     "claims": 57,
+     "failures": 22,
+     "clear_failures": 16,
+     "claim_rate": 0.7125
+    }
+   },
+   "R3": {
+    "acs_eng": {
+     "claims": 80,
+     "failures": 9,
+     "clear_failures": 6,
+     "claim_rate": 1.0
+    },
+    "afro_econ": {
+     "claims": 73,
+     "failures": 12,
+     "clear_failures": 8,
+     "claim_rate": 0.9125
+    },
+    "ces_econ": {
+     "claims": 71,
+     "failures": 8,
+     "clear_failures": 5,
+     "claim_rate": 0.8875
+    },
+    "meps_mh": {
+     "claims": 44,
+     "failures": 8,
+     "clear_failures": 0,
+     "claim_rate": 0.55
+    },
+    "nhamcs_triage": {
+     "claims": 44,
+     "failures": 5,
+     "clear_failures": 1,
+     "claim_rate": 0.55
+    },
+    "nsch_health": {
+     "claims": 32,
+     "failures": 7,
+     "clear_failures": 6,
+     "claim_rate": 0.4
+    },
+    "recs_hardship": {
+     "claims": 67,
+     "failures": 10,
+     "clear_failures": 2,
+     "claim_rate": 0.8375
+    },
+    "so_jobsat": {
+     "claims": 56,
+     "failures": 19,
+     "clear_failures": 8,
+     "claim_rate": 0.7
+    },
+    "stats19_sev": {
+     "claims": 35,
+     "failures": 7,
+     "clear_failures": 4,
+     "claim_rate": 0.4375
+    }
+   },
+   "R7": {
+    "acs_eng": {
+     "claims": 80,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 1.0
+    },
+    "afro_econ": {
+     "claims": 36,
+     "failures": 1,
+     "clear_failures": 0,
+     "claim_rate": 0.45
+    },
+    "ces_econ": {
+     "claims": 33,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.4125
+    },
+    "meps_mh": {
+     "claims": 25,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.3125
+    },
+    "nhamcs_triage": {
+     "claims": 29,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.3625
+    },
+    "nsch_health": {
+     "claims": 3,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.0375
+    },
+    "recs_hardship": {
+     "claims": 43,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.5375
+    },
+    "so_jobsat": {
+     "claims": 21,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.2625
+    },
+    "stats19_sev": {
+     "claims": 8,
+     "failures": 0,
+     "clear_failures": 0,
+     "claim_rate": 0.1
+    }
+   }
+  }
+ },
+ "test_sizes": {
+  "stats19_sev": {
+   "n_test": 96525,
+   "test_endpoint_counts_min": [
+    73458,
+    1110
+   ],
+   "cal_endpoint_counts_median": [
+    1903.5,
+    27.5
+   ]
+  },
+  "acs_eng": {
+   "n_test": 57944,
+   "test_endpoint_counts_min": [
+    36250,
+    2861
+   ],
+   "cal_endpoint_counts_median": [
+    1561.0,
+    124.5
+   ]
+  },
+  "meps_mh": {
+   "n_test": 5559,
+   "test_endpoint_counts_min": [
+    1477,
+    95
+   ],
+   "cal_endpoint_counts_median": [
+    678.5,
+    47.0
+   ]
+  },
+  "ces_econ": {
+   "n_test": 53076,
+   "test_endpoint_counts_min": [
+    1945,
+    22852
+   ],
+   "cal_endpoint_counts_median": [
+    90.0,
+    1076.0
+   ]
+  },
+  "so_jobsat": {
+   "n_test": 24126,
+   "test_endpoint_counts_min": [
+    238,
+    1846
+   ],
+   "cal_endpoint_counts_median": [
+    29.0,
+    190.5
+   ]
+  },
+  "afro_econ": {
+   "n_test": 45442,
+   "test_endpoint_counts_min": [
+    14857,
+    3379
+   ],
+   "cal_endpoint_counts_median": [
+    823.0,
+    194.5
+   ]
+  },
+  "nhamcs_triage": {
+   "n_test": 5202,
+   "test_endpoint_counts_min": [
+    60,
+    142
+   ],
+   "cal_endpoint_counts_median": [
+    33.5,
+    72.5
+   ]
+  },
+  "nsch_health": {
+   "n_test": 48591,
+   "test_endpoint_counts_min": [
+    25326,
+    314
+   ],
+   "cal_endpoint_counts_median": [
+    1315.5,
+    15.5
+   ]
+  },
+  "recs_hardship": {
+   "n_test": 13167,
+   "test_endpoint_counts_min": [
+    10844,
+    575
+   ],
+   "cal_endpoint_counts_median": [
+    2069.0,
+    111.0
+   ]
+  }
+ }
+}
