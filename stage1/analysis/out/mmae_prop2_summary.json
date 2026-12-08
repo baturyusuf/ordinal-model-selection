@@ -1,0 +1,230 @@
+{
+ "decisions_all": 432,
+ "reproduces_runner_choice": 432,
+ "balanced_fraction_all": 0.928,
+ "balanced_fraction_primary": 0.946,
+ "balanced_fraction_by_family_primary": {
+  "fh": 0.94,
+  "hgb": 0.893,
+  "po": 0.952,
+  "rf": 1.0
+ },
+ "worst_class_below_uniform_share": {
+  "decisions": 420,
+  "mmae_selects_balanced": 0.938,
+  "twin_lowers_worst_class_mae": 0.886
+ },
+ "worst_class_at_or_above_uniform_share": {
+  "decisions": 12,
+  "mmae_selects_balanced": 0.583,
+  "twin_lowers_worst_class_mae": 0.417
+ },
+ "worst_class_is_endpoint": 0.877,
+ "worst_class_is_rarest": 0.769,
+ "unweighted_selections_by_task_family": [
+  {
+   "task": "cirrhosis",
+   "family": "hgb",
+   "n": 1
+  },
+  {
+   "task": "ctg",
+   "family": "hgb",
+   "n": 1
+  },
+  {
+   "task": "hcv",
+   "family": "fh",
+   "n": 1
+  },
+  {
+   "task": "hcv",
+   "family": "hgb",
+   "n": 4
+  },
+  {
+   "task": "npha",
+   "family": "hgb",
+   "n": 1
+  },
+  {
+   "task": "npha",
+   "family": "rf",
+   "n": 2
+  },
+  {
+   "task": "restaurant",
+   "family": "fh",
+   "n": 1
+  },
+  {
+   "task": "student_por",
+   "family": "hgb",
+   "n": 1
+  },
+  {
+   "task": "support2",
+   "family": "hgb",
+   "n": 1
+  },
+  {
+   "task": "tae",
+   "family": "fh",
+   "n": 2
+  },
+  {
+   "task": "tae",
+   "family": "hgb",
+   "n": 3
+  },
+  {
+   "task": "tae",
+   "family": "po",
+   "n": 3
+  },
+  {
+   "task": "tae",
+   "family": "rf",
+   "n": 1
+  },
+  {
+   "task": "wine_red",
+   "family": "fh",
+   "n": 2
+  },
+  {
+   "task": "wine_red",
+   "family": "hgb",
+   "n": 1
+  },
+  {
+   "task": "wine_white",
+   "family": "fh",
+   "n": 1
+  },
+  {
+   "task": "wine_white",
+   "family": "hgb",
+   "n": 1
+  },
+  {
+   "task": "wine_white",
+   "family": "po",
+   "n": 4
+  }
+ ],
+ "freeze_sha256_by_task": {
+  "cirrhosis": "033e44148fcd82acd3b0a1f3e88cf5f5b4d4054871b1434f1404acb44a75e915",
+  "ctg": "033e44148fcd82acd3b0a1f3e88cf5f5b4d4054871b1434f1404acb44a75e915",
+  "diabetes130": "033e44148fcd82acd3b0a1f3e88cf5f5b4d4054871b1434f1404acb44a75e915",
+  "drug_alcohol": "033e44148fcd82acd3b0a1f3e88cf5f5b4d4054871b1434f1404acb44a75e915",
+  "entrance_exam": "033e44148fcd82acd3b0a1f3e88cf5f5b4d4054871b1434f1404acb44a75e915",
+  "hcv": "033e44148fcd82acd3b0a1f3e88cf5f5b4d4054871b1434f1404acb44a75e915",
+  "movielens100k": "033e44148fcd82acd3b0a1f3e88cf5f5b4d4054871b1434f1404acb44a75e915",
+  "nhanes_srh": "033e44148fcd82acd3b0a1f3e88cf5f5b4d4054871b1434f1404acb44a75e915",
+  "nhis_srh": "033e44148fcd82acd3b0a1f3e88cf5f5b4d4054871b1434f1404acb44a75e915",
+  "npha": "033e44148fcd82acd3b0a1f3e88cf5f5b4d4054871b1434f1404acb44a75e915",
+  "restaurant": "033e44148fcd82acd3b0a1f3e88cf5f5b4d4054871b1434f1404acb44a75e915",
+  "skillcraft_survey": "033e44148fcd82acd3b0a1f3e88cf5f5b4d4054871b1434f1404acb44a75e915",
+  "student_por": "033e44148fcd82acd3b0a1f3e88cf5f5b4d4054871b1434f1404acb44a75e915",
+  "support2": "033e44148fcd82acd3b0a1f3e88cf5f5b4d4054871b1434f1404acb44a75e915",
+  "sushi": "033e44148fcd82acd3b0a1f3e88cf5f5b4d4054871b1434f1404acb44a75e915",
+  "tae": "033e44148fcd82acd3b0a1f3e88cf5f5b4d4054871b1434f1404acb44a75e915",
+  "wine_red": "033e44148fcd82acd3b0a1f3e88cf5f5b4d4054871b1434f1404acb44a75e915",
+  "wine_white": "033e44148fcd82acd3b0a1f3e88cf5f5b4d4054871b1434f1404acb44a75e915"
+ },
+ "prop2_weighted_training_stage5": {
+  "rarest_comparisons": 256,
+  "rarest_negative": [
+   {
+    "task": "tae",
+    "role": "control",
+    "family": "rf",
+    "h": 2,
+    "endpoint": "low",
+    "delta": -0.0306122448979592
+   },
+   {
+    "task": "tae",
+    "role": "control",
+    "family": "rf",
+    "h": 3,
+    "endpoint": "low",
+    "delta": -0.0408163265306121
+   }
+  ],
+  "rarest_comparisons_new_sources": 64,
+  "rarest_negative_new_sources": 0,
+  "most_frequent_comparisons": 112,
+  "most_frequent_positive": [
+   {
+    "task": "tae",
+    "role": "control",
+    "family": "po",
+    "h": 0,
+    "endpoint": "high",
+    "delta": 0.0576923076923077
+   },
+   {
+    "task": "tae",
+    "role": "control",
+    "family": "rf",
+    "h": 0,
+    "endpoint": "high",
+    "delta": 0.0865384615384615
+   },
+   {
+    "task": "tae",
+    "role": "control",
+    "family": "rf",
+    "h": 1,
+    "endpoint": "high",
+    "delta": 0.0192307692307692
+   },
+   {
+    "task": "tae",
+    "role": "control",
+    "family": "rf",
+    "h": 2,
+    "endpoint": "high",
+    "delta": 0.0480769230769231
+   },
+   {
+    "task": "tae",
+    "role": "control",
+    "family": "rf",
+    "h": 3,
+    "endpoint": "high",
+    "delta": 0.0096153846153845
+   },
+   {
+    "task": "tae",
+    "role": "control",
+    "family": "hgb",
+    "h": 2,
+    "endpoint": "high",
+    "delta": 0.0288461538461538
+   },
+   {
+    "task": "tae",
+    "role": "control",
+    "family": "hgb",
+    "h": 3,
+    "endpoint": "high",
+    "delta": 0.0288461538461538
+   }
+  ]
+ },
+ "prop2_prior_correction_stage123": {
+  "rarest_comparisons": 48,
+  "rarest_negative_prior_corrected": 0,
+  "rarest_negative_weighted": 1,
+  "most_frequent_comparisons": 28,
+  "most_frequent_positive_prior_corrected": 0,
+  "most_frequent_positive_weighted": 2,
+  "roles_covered": [
+   "control",
+   "primary"
+  ]
+ }
+}

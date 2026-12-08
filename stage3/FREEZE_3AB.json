@@ -1,0 +1,6 @@
+﻿{
+ "file": "stage3/PROTOCOL_3AB.md",
+ "sha256": "cfda08a5f77dcd20c4416a436ee426c0127664b2cbb681026908795968651147",
+ "sealed_utc": "2026-12-07T14:32:24Z",
+ "note": "Sealed before any 3A/3B rule was evaluated on data. Local seal only; a commit would add a repository timestamp."
+}
