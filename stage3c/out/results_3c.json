@@ -1,0 +1,867 @@
+{
+ "tasks_full": [
+  "acs_eng",
+  "afro_econ",
+  "ces_econ",
+  "meps_mh",
+  "nhamcs_triage",
+  "nsch_health",
+  "recs_hardship",
+  "so_jobsat",
+  "stats19_sev"
+ ],
+ "tasks_reduced": [
+  "acs_eng_n1000",
+  "afro_econ_n1000",
+  "ces_econ_n1000",
+  "meps_mh_n1000",
+  "nhamcs_triage_n1000",
+  "nsch_health_n1000",
+  "recs_hardship_n1000",
+  "so_jobsat_n1000",
+  "stats19_sev_n1000"
+ ],
+ "primary_R7_vs_R3": {
+  "claims": {
+   "R7_cert_grp": 88,
+   "R3_floor_maxmin": 139
+  },
+  "violations": {
+   "R7_cert_grp": 1,
+   "R3_floor_maxmin": 19
+  },
+  "V": {
+   "R7_cert_grp": 0.011363636363636364,
+   "R3_floor_maxmin": 0.1366906474820144
+  },
+  "by_source": {
+   "acs_eng": {
+    "claims_a": 24,
+    "viol_a": 0,
+    "claims_b": 24,
+    "viol_b": 0
+   },
+   "afro_econ": {
+    "claims_a": 8,
+    "viol_a": 0,
+    "claims_b": 18,
+    "viol_b": 0
+   },
+   "ces_econ": {
+    "claims_a": 15,
+    "viol_a": 0,
+    "claims_b": 23,
+    "viol_b": 5
+   },
+   "meps_mh": {
+    "claims_a": 9,
+    "viol_a": 0,
+    "claims_b": 12,
+    "viol_b": 0
+   },
+   "nhamcs_triage": {
+    "claims_a": 9,
+    "viol_a": 0,
+    "claims_b": 12,
+    "viol_b": 2
+   },
+   "nsch_health": {
+    "claims_a": 0,
+    "viol_a": 0,
+    "claims_b": 8,
+    "viol_b": 4
+   },
+   "recs_hardship": {
+    "claims_a": 14,
+    "viol_a": 1,
+    "claims_b": 21,
+    "viol_b": 5
+   },
+   "so_jobsat": {
+    "claims_a": 1,
+    "viol_a": 0,
+    "claims_b": 10,
+    "viol_b": 2
+   },
+   "stats19_sev": {
+    "claims_a": 8,
+    "viol_a": 0,
+    "claims_b": 11,
+    "viol_b": 1
+   }
+  },
+  "C1": {
+   "status": "supported",
+   "estimate": -0.12532701111837805,
+   "ci95": [
+    -0.20942414174972315,
+    -0.05194564694564696
+   ],
+   "resamples_used": 2000
+  },
+  "C2": {
+   "status": "supported",
+   "estimate": 0.010674516672656549,
+   "ci95": [
+    0.0037376312554072127,
+    0.01811321053385903
+   ],
+   "by_source": {
+    "acs_eng": 0.0,
+    "afro_econ": 0.0016490765171504052,
+    "ces_econ": 0.027423469387755098,
+    "meps_mh": 0.00017507002801120386,
+    "nhamcs_triage": 0.008064516129032265,
+    "nsch_health": 0.0,
+    "recs_hardship": 0.023404255319148914,
+    "so_jobsat": 0.011160714285714279,
+    "stats19_sev": 0.02419354838709678
+   }
+  },
+  "C3": {
+   "status": "supported",
+   "median": 0.0,
+   "max": 0.021254953971229062,
+   "worst_cell": "('recs_hardship', 'rf')"
+  },
+  "decision": "confirmed"
+ },
+ "S1_R9_vs_R3": {
+  "claims": {
+   "R9_ECS": 117,
+   "R3_floor_maxmin": 139
+  },
+  "violations": {
+   "R9_ECS": 1,
+   "R3_floor_maxmin": 19
+  },
+  "V": {
+   "R9_ECS": 0.008547008547008548,
+   "R3_floor_maxmin": 0.1366906474820144
+  },
+  "by_source": {
+   "acs_eng": {
+    "claims_a": 24,
+    "viol_a": 0,
+    "claims_b": 24,
+    "viol_b": 0
+   },
+   "afro_econ": {
+    "claims_a": 12,
+    "viol_a": 0,
+    "claims_b": 18,
+    "viol_b": 0
+   },
+   "ces_econ": {
+    "claims_a": 20,
+    "viol_a": 0,
+    "claims_b": 23,
+    "viol_b": 5
+   },
+   "meps_mh": {
+    "claims_a": 12,
+    "viol_a": 0,
+    "claims_b": 12,
+    "viol_b": 0
+   },
+   "nhamcs_triage": {
+    "claims_a": 12,
+    "viol_a": 0,
+    "claims_b": 12,
+    "viol_b": 2
+   },
+   "nsch_health": {
+    "claims_a": 3,
+    "viol_a": 0,
+    "claims_b": 8,
+    "viol_b": 4
+   },
+   "recs_hardship": {
+    "claims_a": 19,
+    "viol_a": 1,
+    "claims_b": 21,
+    "viol_b": 5
+   },
+   "so_jobsat": {
+    "claims_a": 3,
+    "viol_a": 0,
+    "claims_b": 10,
+    "viol_b": 2
+   },
+   "stats19_sev": {
+    "claims_a": 12,
+    "viol_a": 0,
+    "claims_b": 11,
+    "viol_b": 1
+   }
+  },
+  "C1": {
+   "status": "supported",
+   "estimate": -0.12814363893500585,
+   "ci95": [
+    -0.2137230603448276,
+    -0.05262003030708596
+   ],
+   "resamples_used": 2000
+  },
+  "C2": {
+   "status": "supported",
+   "estimate": 0.048260351079425196,
+   "ci95": [
+    0.024825707024079855,
+    0.07423601341935171
+   ],
+   "by_source": {
+    "acs_eng": 0.0027089783281733504,
+    "afro_econ": 0.005606860158311355,
+    "ces_econ": 0.044642857142857116,
+    "meps_mh": 0.07808832992656525,
+    "nhamcs_triage": 0.06774193548387096,
+    "nsch_health": 0.062499999999999986,
+    "recs_hardship": 0.01595744680851062,
+    "so_jobsat": 0.029017857142857144,
+    "stats19_sev": 0.12807889472368092
+   }
+  },
+  "C3": {
+   "status": "not supported",
+   "median": 0.015881351624353307,
+   "max": 0.06077678115135643,
+   "worst_cell": "('nsch_health', 'rf')"
+  },
+  "decision": "not confirmed"
+ },
+ "S2_R7_violation_rate": {
+  "V": 0.011363636363636364,
+  "delta": 0.1,
+  "status": "supported"
+ },
+ "S3_certification_by_endpoint_count": {
+  "R7_cert_grp": {
+   "<20": {
+    "decisions": 24,
+    "certified": 0.0
+   },
+   "20-39": {
+    "decisions": 24,
+    "certified": 0.041666666666666664
+   },
+   "40-79": {
+    "decisions": 72,
+    "certified": 0.3611111111111111
+   },
+   "80-159": {
+    "decisions": 48,
+    "certified": 0.6041666666666666
+   },
+   ">=160": {
+    "decisions": 48,
+    "certified": 0.6666666666666666
+   }
+  },
+  "R9_ECS": {
+   "<20": {
+    "decisions": 24,
+    "certified": 0.125
+   },
+   "20-39": {
+    "decisions": 24,
+    "certified": 0.125
+   },
+   "40-79": {
+    "decisions": 72,
+    "certified": 0.5
+   },
+   "80-159": {
+    "decisions": 48,
+    "certified": 0.8125
+   },
+   ">=160": {
+    "decisions": 48,
+    "certified": 0.75
+   }
+  }
+ },
+ "certification_rate_by_task": {
+  "R3_floor_maxmin": {
+   "acs_eng": 1.0,
+   "afro_econ": 0.75,
+   "ces_econ": 0.958,
+   "meps_mh": 0.5,
+   "nhamcs_triage": 0.5,
+   "nsch_health": 0.333,
+   "recs_hardship": 0.875,
+   "so_jobsat": 0.417,
+   "stats19_sev": 0.458
+  },
+  "R7_cert_grp": {
+   "acs_eng": 1.0,
+   "afro_econ": 0.333,
+   "ces_econ": 0.625,
+   "meps_mh": 0.375,
+   "nhamcs_triage": 0.375,
+   "nsch_health": 0.0,
+   "recs_hardship": 0.583,
+   "so_jobsat": 0.042,
+   "stats19_sev": 0.333
+  },
+  "R9_ECS": {
+   "acs_eng": 1.0,
+   "afro_econ": 0.5,
+   "ces_econ": 0.833,
+   "meps_mh": 0.5,
+   "nhamcs_triage": 0.5,
+   "nsch_health": 0.125,
+   "recs_hardship": 0.792,
+   "so_jobsat": 0.125,
+   "stats19_sev": 0.5
+  }
+ },
+ "S4_V1": {
+  "balanced_share": {
+   "mae": 0.0,
+   "mmae": 1.0,
+   "rps": 0.0
+  },
+  "status": "supported"
+ },
+ "S4_V2": {
+  "points": 54,
+  "agreement": 0.9444444444444444,
+  "spearman_rho": -0.6771004555830855,
+  "status": "supported"
+ },
+ "S4_V2b": {
+  "comparisons": 128,
+  "negative": 4,
+  "min_difference": -0.013513513513513514,
+  "status": "not supported"
+ },
+ "S4_V4": {
+  "cells": 36,
+  "min": -0.013846558794192665,
+  "cells_below_-0.02": 0,
+  "status": "supported"
+ },
+ "S5_HPC1": {
+  "corrected_share": {
+   "mae": 0.0,
+   "mmae": 1.0,
+   "rps": 0.0
+  },
+  "status": "supported"
+ },
+ "S6_HPC2": {
+  "cells": 36,
+  "min": -0.08620850864890134,
+  "cells_below_-0.02": 1,
+  "status": "not supported"
+ },
+ "S7_HPC3": {
+  "points": 288,
+  "both_nonzero": 277,
+  "agreement": 0.9819494584837545,
+  "status": "supported"
+ },
+ "S8_HMMAE": {
+  "decisions_kpi_below_1": 216,
+  "balanced_share_kpi_below_1": 1.0,
+  "decisions_kpi_at_least_1": 0,
+  "balanced_share_kpi_at_least_1": null,
+  "status": "supported"
+ },
+ "S9_reduced_R7_vs_R3": {
+  "claims": {
+   "R7_cert_grp": 24,
+   "R3_floor_maxmin": 96
+  },
+  "violations": {
+   "R7_cert_grp": 1,
+   "R3_floor_maxmin": 29
+  },
+  "V": {
+   "R7_cert_grp": 0.041666666666666664,
+   "R3_floor_maxmin": 0.3020833333333333
+  },
+  "by_source": {
+   "acs_eng": {
+    "claims_a": 13,
+    "viol_a": 0,
+    "claims_b": 23,
+    "viol_b": 0
+   },
+   "afro_econ": {
+    "claims_a": 3,
+    "viol_a": 0,
+    "claims_b": 11,
+    "viol_b": 0
+   },
+   "ces_econ": {
+    "claims_a": 3,
+    "viol_a": 0,
+    "claims_b": 17,
+    "viol_b": 4
+   },
+   "meps_mh": {
+    "claims_a": 0,
+    "viol_a": 0,
+    "claims_b": 9,
+    "viol_b": 9
+   },
+   "nhamcs_triage": {
+    "claims_a": 0,
+    "viol_a": 0,
+    "claims_b": 3,
+    "viol_b": 2
+   },
+   "nsch_health": {
+    "claims_a": 0,
+    "viol_a": 0,
+    "claims_b": 9,
+    "viol_b": 4
+   },
+   "recs_hardship": {
+    "claims_a": 5,
+    "viol_a": 1,
+    "claims_b": 12,
+    "viol_b": 5
+   },
+   "so_jobsat": {
+    "claims_a": 0,
+    "viol_a": 0,
+    "claims_b": 0,
+    "viol_b": 0
+   },
+   "stats19_sev": {
+    "claims_a": 0,
+    "viol_a": 0,
+    "claims_b": 12,
+    "viol_b": 5
+   }
+  },
+  "C1": {
+   "status": "supported",
+   "estimate": -0.26041666666666663,
+   "ci95": [
+    -0.4881575304540421,
+    -0.11772622391653295
+   ],
+   "resamples_used": 1992
+  },
+  "C2": {
+   "status": "supported",
+   "estimate": 0.00485330385033688,
+   "ci95": [
+    -0.004060209942562882,
+    0.015351186660203691
+   ],
+   "by_source": {
+    "acs_eng": 0.03993055555555561,
+    "afro_econ": 0.006578947368421045,
+    "ces_econ": -0.017045454545454544,
+    "meps_mh": 0.0,
+    "nhamcs_triage": 0.0,
+    "nsch_health": 0.0,
+    "recs_hardship": -0.002450980392156854,
+    "so_jobsat": 0.0,
+    "stats19_sev": 0.016666666666666663
+   }
+  },
+  "C3": {
+   "status": "supported",
+   "median": 0.0,
+   "max": 0.0286099902036413,
+   "worst_cell": "('acs_eng_n1000', 'fh')"
+  },
+  "decision": "confirmed"
+ },
+ "S9_reduced_R9_vs_R3": {
+  "claims": {
+   "R9_ECS": 43,
+   "R3_floor_maxmin": 96
+  },
+  "violations": {
+   "R9_ECS": 2,
+   "R3_floor_maxmin": 29
+  },
+  "V": {
+   "R9_ECS": 0.046511627906976744,
+   "R3_floor_maxmin": 0.3020833333333333
+  },
+  "by_source": {
+   "acs_eng": {
+    "claims_a": 17,
+    "viol_a": 0,
+    "claims_b": 23,
+    "viol_b": 0
+   },
+   "afro_econ": {
+    "claims_a": 5,
+    "viol_a": 1,
+    "claims_b": 11,
+    "viol_b": 0
+   },
+   "ces_econ": {
+    "claims_a": 11,
+    "viol_a": 0,
+    "claims_b": 17,
+    "viol_b": 4
+   },
+   "meps_mh": {
+    "claims_a": 1,
+    "viol_a": 0,
+    "claims_b": 9,
+    "viol_b": 9
+   },
+   "nhamcs_triage": {
+    "claims_a": 0,
+    "viol_a": 0,
+    "claims_b": 3,
+    "viol_b": 2
+   },
+   "nsch_health": {
+    "claims_a": 0,
+    "viol_a": 0,
+    "claims_b": 9,
+    "viol_b": 4
+   },
+   "recs_hardship": {
+    "claims_a": 5,
+    "viol_a": 1,
+    "claims_b": 12,
+    "viol_b": 5
+   },
+   "so_jobsat": {
+    "claims_a": 0,
+    "viol_a": 0,
+    "claims_b": 0,
+    "viol_b": 0
+   },
+   "stats19_sev": {
+    "claims_a": 4,
+    "viol_a": 0,
+    "claims_b": 12,
+    "viol_b": 5
+   }
+  },
+  "C1": {
+   "status": "supported",
+   "estimate": -0.25557170542635654,
+   "ci95": [
+    -0.5066775674125072,
+    -0.0814911636645037
+   ],
+   "resamples_used": 1999
+  },
+  "C2": {
+   "status": "supported",
+   "estimate": 0.06387126266483557,
+   "ci95": [
+    0.041054746230772425,
+    0.08951023008647521
+   ],
+   "by_source": {
+    "acs_eng": 0.0625,
+    "afro_econ": 0.02302631578947366,
+    "ces_econ": 0.06534090909090909,
+    "meps_mh": 0.1362704918032787,
+    "nhamcs_triage": 0.02857142857142856,
+    "nsch_health": 0.020833333333333325,
+    "recs_hardship": 0.05637254901960785,
+    "so_jobsat": 0.08750000000000001,
+    "stats19_sev": 0.09442633637548895
+   }
+  },
+  "C3": {
+   "status": "not supported",
+   "median": 0.0036982180453645486,
+   "max": 0.1066871276772236,
+   "worst_cell": "('nsch_health_n1000', 'rf')"
+  },
+  "decision": "not confirmed"
+ },
+ "S10_shift": {
+  "vs_R3": {
+   "claims": {
+    "R10_shift_cert": 175,
+    "R3_floor_maxmin": 139
+   },
+   "violations": {
+    "R10_shift_cert": 2,
+    "R3_floor_maxmin": 19
+   },
+   "V": {
+    "R10_shift_cert": 0.011428571428571429,
+    "R3_floor_maxmin": 0.1366906474820144
+   },
+   "by_source": {
+    "acs_eng": {
+     "claims_a": 24,
+     "viol_a": 0,
+     "claims_b": 24,
+     "viol_b": 0
+    },
+    "afro_econ": {
+     "claims_a": 24,
+     "viol_a": 0,
+     "claims_b": 18,
+     "viol_b": 0
+    },
+    "ces_econ": {
+     "claims_a": 24,
+     "viol_a": 0,
+     "claims_b": 23,
+     "viol_b": 5
+    },
+    "meps_mh": {
+     "claims_a": 20,
+     "viol_a": 0,
+     "claims_b": 12,
+     "viol_b": 0
+    },
+    "nhamcs_triage": {
+     "claims_a": 24,
+     "viol_a": 0,
+     "claims_b": 12,
+     "viol_b": 2
+    },
+    "nsch_health": {
+     "claims_a": 7,
+     "viol_a": 0,
+     "claims_b": 8,
+     "viol_b": 4
+    },
+    "recs_hardship": {
+     "claims_a": 24,
+     "viol_a": 1,
+     "claims_b": 21,
+     "viol_b": 5
+    },
+    "so_jobsat": {
+     "claims_a": 17,
+     "viol_a": 1,
+     "claims_b": 10,
+     "viol_b": 2
+    },
+    "stats19_sev": {
+     "claims_a": 11,
+     "viol_a": 0,
+     "claims_b": 11,
+     "viol_b": 1
+    }
+   },
+   "C1": {
+    "status": "supported",
+    "estimate": -0.12526207605344297,
+    "ci95": [
+     -0.21087391771601927,
+     -0.04877852234831322
+    ],
+    "resamples_used": 2000
+   },
+   "C2": {
+    "status": "supported",
+    "estimate": 0.11527229766373755,
+    "ci95": [
+     0.06831057570494313,
+     0.1628307697526023
+    ],
+    "by_source": {
+     "acs_eng": 0.0,
+     "afro_econ": 0.11972295514511874,
+     "ces_econ": 0.07142857142857142,
+     "meps_mh": 0.19586550836550837,
+     "nhamcs_triage": 0.24268349696119684,
+     "nsch_health": 0.09374999999999999,
+     "recs_hardship": 0.10691489361702128,
+     "so_jobsat": 0.1607142857142857,
+     "stats19_sev": 0.04637096774193547
+    }
+   },
+   "C3": {
+    "status": "not supported",
+    "median": 0.002852118279097371,
+    "max": 0.14122627260097992,
+    "worst_cell": "('nhamcs_triage', 'hgb')"
+   },
+   "decision": "not confirmed"
+  },
+  "S10a_violation_rate": {
+   "V": 0.011428571428571429,
+   "status": "supported"
+  },
+  "S10b_rmin_vs_R7": {
+   "estimate": 0.10459778099108097,
+   "ci95": [
+    0.05694714357919104,
+    0.15361318675631977
+   ],
+   "status": "supported"
+  },
+  "S10c_claim_rate": {
+   "R10": 0.8101851851851852,
+   "R7": 0.4074074074074074,
+   "status": "supported"
+  },
+  "S10d_qwk_cost_vs_R7": {
+   "median": 0.0,
+   "max": 0.14122627260097992
+  }
+ },
+ "rules_full": {
+  "R10_shift_cert": {
+   "qwk_mean": 0.3126208729656685,
+   "r_min_mean": 0.3918559570761293,
+   "r_end_mean": 0.5346612377267397,
+   "n_mae_mean": 0.2560006801082439,
+   "n_mmae_mean": 0.4052184026954703,
+   "claim_rate": 0.8101851851851852,
+   "claims": 175,
+   "violations": 2,
+   "V": 0.011428571428571429,
+   "qwk_loss_vs_R1_median": 0.012699604032248901,
+   "qwk_loss_vs_R1_max": 0.1507675296192073,
+   "d_r_end_vs_R1_min": -0.04707807386629265
+  },
+  "R11_shift_plugin": {
+   "qwk_mean": 0.32247464935555964,
+   "r_min_mean": 0.3253965168722253,
+   "r_end_mean": 0.4881002963149937,
+   "n_mae_mean": 0.23799331899713275,
+   "n_mmae_mean": 0.4072359016763002,
+   "claim_rate": 0.9120370370370371,
+   "claims": 197,
+   "violations": 28,
+   "V": 0.14213197969543148,
+   "qwk_loss_vs_R1_median": 0.009262985053283213,
+   "qwk_loss_vs_R1_max": 0.07833374021343892,
+   "d_r_end_vs_R1_min": -0.103903693314633
+  },
+  "R1_qwk": {
+   "qwk_mean": 0.33992477341430355,
+   "r_min_mean": 0.1927757642359186,
+   "r_end_mean": 0.38177289798395697,
+   "n_mae_mean": 0.2108845227008365,
+   "n_mmae_mean": 0.45050284522047257,
+   "claim_rate": null,
+   "claims": 0,
+   "violations": 0,
+   "V": null,
+   "qwk_loss_vs_R1_median": 0.0,
+   "qwk_loss_vs_R1_max": 0.0,
+   "d_r_end_vs_R1_min": 0.0
+  },
+  "R2_floor_amae": {
+   "qwk_mean": 0.3317191207860336,
+   "r_min_mean": 0.2680165669797652,
+   "r_end_mean": 0.41545812370679697,
+   "n_mae_mean": 0.2305640134415772,
+   "n_mmae_mean": 0.38949447019398803,
+   "claim_rate": 0.6435185185185185,
+   "claims": 139,
+   "violations": 19,
+   "V": 0.1366906474820144,
+   "qwk_loss_vs_R1_median": 0.0018635505695597243,
+   "qwk_loss_vs_R1_max": 0.06306657503308655,
+   "d_r_end_vs_R1_min": -0.04450357769762503
+  },
+  "R3_floor_maxmin": {
+   "qwk_mean": 0.3302493199900933,
+   "r_min_mean": 0.27658365941239177,
+   "r_end_mean": 0.4225609548560358,
+   "n_mae_mean": 0.23245970788602166,
+   "n_mmae_mean": 0.38746748275344334,
+   "claim_rate": 0.6435185185185185,
+   "claims": 139,
+   "violations": 19,
+   "V": 0.1366906474820144,
+   "qwk_loss_vs_R1_median": 0.0018635505695597243,
+   "qwk_loss_vs_R1_max": 0.06306657503308655,
+   "d_r_end_vs_R1_min": -0.013846558794192665
+  },
+  "R4_floor_maxmin_aug": {
+   "qwk_mean": 0.3287625206343647,
+   "r_min_mean": 0.3041993212838665,
+   "r_end_mean": 0.4389107372227081,
+   "n_mae_mean": 0.24006371899379875,
+   "n_mmae_mean": 0.3718510108614262,
+   "claim_rate": 0.8472222222222222,
+   "claims": 183,
+   "violations": 22,
+   "V": 0.12021857923497267,
+   "qwk_loss_vs_R1_median": 0.00929267246513324,
+   "qwk_loss_vs_R1_max": 0.09781245359122909,
+   "d_r_end_vs_R1_min": -0.08620850864890134
+  },
+  "R5_adaptive": {
+   "qwk_mean": 0.3242594498592565,
+   "r_min_mean": 0.309411314956404,
+   "r_end_mean": 0.4356368840518996,
+   "n_mae_mean": 0.2390960753724819,
+   "n_mmae_mean": 0.3797808745475955,
+   "claim_rate": null,
+   "claims": 0,
+   "violations": 0,
+   "V": null,
+   "qwk_loss_vs_R1_median": 0.006078097803353333,
+   "qwk_loss_vs_R1_max": 0.07553543480158975,
+   "d_r_end_vs_R1_min": -0.013846558794192665
+  },
+  "R6_soft": {
+   "qwk_mean": 0.3307370799136495,
+   "r_min_mean": 0.2718568739795494,
+   "r_end_mean": 0.4198303002898954,
+   "n_mae_mean": 0.23138845788602166,
+   "n_mmae_mean": 0.3895623708687504,
+   "claim_rate": null,
+   "claims": 0,
+   "violations": 0,
+   "V": null,
+   "qwk_loss_vs_R1_median": 0.00162756860386426,
+   "qwk_loss_vs_R1_max": 0.0636587999287278,
+   "d_r_end_vs_R1_min": -0.013846558794192665
+  },
+  "R7_cert_grp": {
+   "qwk_mean": 0.3275302512227732,
+   "r_min_mean": 0.2872581760850483,
+   "r_end_mean": 0.4286239100184606,
+   "n_mae_mean": 0.23557521714528093,
+   "n_mmae_mean": 0.3836656207310571,
+   "claim_rate": 0.4074074074074074,
+   "claims": 88,
+   "violations": 1,
+   "V": 0.011363636363636364,
+   "qwk_loss_vs_R1_median": 0.0019944859783237456,
+   "qwk_loss_vs_R1_max": 0.07553543480158975,
+   "d_r_end_vs_R1_min": -0.013846558794192665
+  },
+  "R8_cert_cp_aug": {
+   "qwk_mean": 0.32223738905232463,
+   "r_min_mean": 0.32456195322446557,
+   "r_end_mean": 0.44617081179398543,
+   "n_mae_mean": 0.2477143671419469,
+   "n_mmae_mean": 0.3610640613849825,
+   "claim_rate": 0.5416666666666666,
+   "claims": 117,
+   "violations": 1,
+   "V": 0.008547008547008548,
+   "qwk_loss_vs_R1_median": 0.0213293885888671,
+   "qwk_loss_vs_R1_max": 0.12284282171560923,
+   "d_r_end_vs_R1_min": -0.08620850864890134
+  },
+  "R9_ECS": {
+   "qwk_mean": 0.32231525402788835,
+   "r_min_mean": 0.32484401049181694,
+   "r_end_mean": 0.4466872158030365,
+   "n_mae_mean": 0.2477935338086136,
+   "n_mmae_mean": 0.36118077473699,
+   "claim_rate": 0.5416666666666666,
+   "claims": 117,
+   "violations": 1,
+   "V": 0.008547008547008548,
+   "qwk_loss_vs_R1_median": 0.019927819028719984,
+   "qwk_loss_vs_R1_max": 0.12284282171560923,
+   "d_r_end_vs_R1_min": -0.08620850864890134
+  }
+ }
+}

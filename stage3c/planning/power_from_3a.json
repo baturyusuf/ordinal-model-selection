@@ -1,0 +1,225 @@
+{
+ "info": {
+  "R7_cert_grp": {
+   "decisions": 336,
+   "flags": {
+    "True": 195,
+    "False": 141
+   },
+   "violations": 5
+  },
+  "R3_floor_maxmin": {
+   "decisions": 336,
+   "flags": {
+    "True": 254,
+    "False": 82
+   },
+   "violations": 30
+  },
+  "R9_ECS": {
+   "decisions": 336,
+   "flags": {
+    "True": 209,
+    "False": 127
+   },
+   "violations": 4
+  }
+ },
+ "n_sources_3a": 13,
+ "R7_vs_R3": {
+  "m=6": {
+   "C1": {
+    "met": 0.634,
+    "not_testable": 0.204
+   },
+   "C2": {
+    "met": 1.0,
+    "not_testable": 0.0
+   },
+   "C3": {
+    "met": 1.0,
+    "not_testable": 0.0
+   },
+   "all": {
+    "met": 0.634,
+    "not_testable": 0.0
+   },
+   "observed_3a": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "all": true
+   },
+   "observed_values": {
+    "V_a": 0.02564102564102564,
+    "V_b": 0.11811023622047244,
+    "violations_b": 30,
+    "mean_drmin_by_source": 0.011588590461840452,
+    "qwk_cost_median": 0.0,
+    "qwk_cost_max": 0.024753267397751855
+   }
+  },
+  "m=8": {
+   "C1": {
+    "met": 0.773,
+    "not_testable": 0.071
+   },
+   "C2": {
+    "met": 1.0,
+    "not_testable": 0.0
+   },
+   "C3": {
+    "met": 1.0,
+    "not_testable": 0.0
+   },
+   "all": {
+    "met": 0.773,
+    "not_testable": 0.0
+   },
+   "observed_3a": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "all": true
+   },
+   "observed_values": {
+    "V_a": 0.02564102564102564,
+    "V_b": 0.11811023622047244,
+    "violations_b": 30,
+    "mean_drmin_by_source": 0.011588590461840452,
+    "qwk_cost_median": 0.0,
+    "qwk_cost_max": 0.024753267397751855
+   }
+  },
+  "m=10": {
+   "C1": {
+    "met": 0.888,
+    "not_testable": 0.018
+   },
+   "C2": {
+    "met": 1.0,
+    "not_testable": 0.0
+   },
+   "C3": {
+    "met": 1.0,
+    "not_testable": 0.0
+   },
+   "all": {
+    "met": 0.888,
+    "not_testable": 0.0
+   },
+   "observed_3a": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "all": true
+   },
+   "observed_values": {
+    "V_a": 0.02564102564102564,
+    "V_b": 0.11811023622047244,
+    "violations_b": 30,
+    "mean_drmin_by_source": 0.011588590461840452,
+    "qwk_cost_median": 0.0,
+    "qwk_cost_max": 0.024753267397751855
+   }
+  },
+  "m=13": {
+   "C1": {
+    "met": 0.976,
+    "not_testable": 0.0
+   },
+   "C2": {
+    "met": 1.0,
+    "not_testable": 0.0
+   },
+   "C3": {
+    "met": 1.0,
+    "not_testable": 0.0
+   },
+   "all": {
+    "met": 0.976,
+    "not_testable": 0.0
+   },
+   "observed_3a": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "all": true
+   },
+   "observed_values": {
+    "V_a": 0.02564102564102564,
+    "V_b": 0.11811023622047244,
+    "violations_b": 30,
+    "mean_drmin_by_source": 0.011588590461840452,
+    "qwk_cost_median": 0.0,
+    "qwk_cost_max": 0.024753267397751855
+   }
+  }
+ },
+ "R9_vs_R3": {
+  "m=8": {
+   "C1": {
+    "met": 0.899,
+    "not_testable": 0.071
+   },
+   "C2": {
+    "met": 1.0,
+    "not_testable": 0.0
+   },
+   "C3": {
+    "met": 0.516,
+    "not_testable": 0.0
+   },
+   "all": {
+    "met": 0.435,
+    "not_testable": 0.0
+   },
+   "observed_3a": {
+    "C1": true,
+    "C2": true,
+    "C3": false,
+    "all": false
+   },
+   "observed_values": {
+    "V_a": 0.019138755980861243,
+    "V_b": 0.11811023622047244,
+    "violations_b": 30,
+    "mean_drmin_by_source": 0.03020176260928174,
+    "qwk_cost_median": 2.6956078257311944e-05,
+    "qwk_cost_max": 0.19634895108477196
+   }
+  },
+  "m=10": {
+   "C1": {
+    "met": 0.957,
+    "not_testable": 0.018
+   },
+   "C2": {
+    "met": 1.0,
+    "not_testable": 0.0
+   },
+   "C3": {
+    "met": 0.46,
+    "not_testable": 0.0
+   },
+   "all": {
+    "met": 0.43,
+    "not_testable": 0.0
+   },
+   "observed_3a": {
+    "C1": true,
+    "C2": true,
+    "C3": false,
+    "all": false
+   },
+   "observed_values": {
+    "V_a": 0.019138755980861243,
+    "V_b": 0.11811023622047244,
+    "violations_b": 30,
+    "mean_drmin_by_source": 0.03020176260928174,
+    "qwk_cost_median": 2.6956078257311944e-05,
+    "qwk_cost_max": 0.19634895108477196
+   }
+  }
+ }
+}

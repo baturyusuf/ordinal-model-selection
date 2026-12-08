@@ -1,0 +1,519 @@
+{
+ "prepared_utc": "2026-12-07T20:31:54.233549+00:00",
+ "fits": 0,
+ "tasks": {
+  "stats19_sev": {
+   "rows_labelled": 127883,
+   "rows_analysed": 5000,
+   "groups": 4014,
+   "class_counts": [
+    3870,
+    1068,
+    62
+   ],
+   "endpoint_groups": [
+    3132,
+    57
+   ],
+   "reduced": {
+    "rows": 1000,
+    "class_counts": [
+     767,
+     218,
+     15
+    ],
+    "endpoint_groups": [
+     616,
+     15
+    ]
+   },
+   "missing_share": {
+    "age_of_casualty": 0.0244,
+    "age_of_driver": 0.0654,
+    "engine_capacity_cc": 0.2532,
+    "age_of_vehicle": 0.2258,
+    "speed_limit": 0.0,
+    "number_of_vehicles": 0.0,
+    "number_of_casualties": 0.0,
+    "hour": 0.0,
+    "casualty_class": 0.0,
+    "sex_of_casualty": 0.0124,
+    "casualty_type": 0.0,
+    "casualty_imd_decile": 0.1132,
+    "pedestrian_location": 0.0004,
+    "pedestrian_movement": 0.0004,
+    "car_passenger": 0.0032,
+    "bus_or_coach_passenger": 0.0034,
+    "vehicle_type": 0.0,
+    "vehicle_manoeuvre": 0.0264,
+    "first_point_of_impact": 0.0142,
+    "skidding_and_overturning": 0.0198,
+    "hit_object_off_carriageway": 0.0088,
+    "vehicle_leaving_carriageway": 0.0196,
+    "sex_of_driver": 0.0038,
+    "propulsion_code": 0.2252,
+    "road_type": 0.0,
+    "light_conditions": 0.0,
+    "weather_conditions": 0.0,
+    "road_surface_conditions": 0.0064,
+    "urban_or_rural_area": 0.0,
+    "junction_detail": 0.0644,
+    "first_road_class": 0.0,
+    "day_of_week": 0.0
+   }
+  },
+  "acs_eng": {
+   "rows_labelled": 136778,
+   "rows_analysed": 4999,
+   "groups": 2258,
+   "class_counts": [
+    2960,
+    994,
+    722,
+    323
+   ],
+   "endpoint_groups": [
+    1683,
+    241
+   ],
+   "reduced": {
+    "rows": 995,
+    "class_counts": [
+     594,
+     177,
+     152,
+     72
+    ],
+    "endpoint_groups": [
+     346,
+     50
+    ]
+   },
+   "missing_share": {
+    "AGEP": 0.0,
+    "SCHL": 0.0,
+    "WKHP": 0.4183,
+    "PINCP": 0.093,
+    "POVPIP": 0.0326,
+    "YOEP": 0.4007,
+    "SEX": 0.0,
+    "MAR": 0.0,
+    "CIT": 0.0,
+    "NATIVITY": 0.0,
+    "WAOB": 0.0,
+    "RAC1P": 0.0,
+    "HISP": 0.0,
+    "ESR": 0.1052,
+    "DIS": 0.0,
+    "HICOV": 0.0
+   }
+  },
+  "meps_mh": {
+   "rows_labelled": 22064,
+   "rows_analysed": 5000,
+   "groups": 2383,
+   "class_counts": [
+    1428,
+    1625,
+    1443,
+    430,
+    74
+   ],
+   "endpoint_groups": [
+    860,
+    70
+   ],
+   "reduced": {
+    "rows": 999,
+    "class_counts": [
+     305,
+     270,
+     314,
+     102,
+     8
+    ],
+    "endpoint_groups": [
+     188,
+     8
+    ]
+   },
+   "missing_share": {
+    "AGE22X": 0.0,
+    "POVLEV22": 0.0014,
+    "FAMINC22": 0.0014,
+    "OBTOTV22": 0.0,
+    "ERTOT22": 0.0,
+    "IPDIS22": 0.0,
+    "RXTOT22": 0.0,
+    "SEX": 0.0,
+    "RACETHX": 0.0,
+    "MARRY22X": 0.0,
+    "HIDEG": 0.0,
+    "REGION22": 0.0,
+    "INSCOV22": 0.0,
+    "EMPST53": 0.0,
+    "HIBPDX": 0.0,
+    "CHDDX": 0.0,
+    "ANGIDX": 0.0,
+    "MIDX": 0.0,
+    "OHRTDX": 0.0,
+    "STRKDX": 0.0,
+    "EMPHDX": 0.0,
+    "CHOLDX": 0.0,
+    "CANCERDX": 0.0,
+    "DIABDX_M18": 0.0,
+    "ARTHDX": 0.0,
+    "ASTHDX": 0.0,
+    "ADHDADDX": 0.0,
+    "WLKLIM31": 0.0,
+    "ACTLIM31": 0.0,
+    "COGLIM31": 0.0,
+    "SOCLIM31": 0.0
+   }
+  },
+  "ces_econ": {
+   "rows_labelled": 58076,
+   "rows_analysed": 5000,
+   "groups": 5000,
+   "class_counts": [
+    196,
+    572,
+    613,
+    1474,
+    2145
+   ],
+   "endpoint_groups": [
+    196,
+    2145
+   ],
+   "reduced": {
+    "rows": 1000,
+    "class_counts": [
+     44,
+     118,
+     110,
+     299,
+     429
+    ],
+    "endpoint_groups": [
+     44,
+     429
+    ]
+   },
+   "missing_share": {
+    "birthyr": 0.0,
+    "gender4": 0.0,
+    "race": 0.0,
+    "hispanic": 0.046,
+    "educ": 0.0,
+    "marstat": 0.0004,
+    "employ": 0.0008,
+    "faminc_new": 0.0002,
+    "pid7": 0.0,
+    "ideo5": 0.0004,
+    "newsint": 0.0022,
+    "religpew": 0.0006,
+    "pew_religimp": 0.0002,
+    "urbancity": 0.0,
+    "region": 0.0,
+    "union": 0.0004,
+    "ownhome": 0.0006,
+    "investor": 0.0006,
+    "child18": 0.001,
+    "presvote20post": 0.0106
+   }
+  },
+  "so_jobsat": {
+   "rows_labelled": 29126,
+   "rows_analysed": 5000,
+   "groups": 5000,
+   "class_counts": [
+    56,
+    50,
+    135,
+    193,
+    182,
+    351,
+    618,
+    1068,
+    1310,
+    640,
+    397
+   ],
+   "endpoint_groups": [
+    56,
+    397
+   ],
+   "reduced": {
+    "rows": 1000,
+    "class_counts": [
+     10,
+     5,
+     30,
+     29,
+     41,
+     67,
+     119,
+     198,
+     280,
+     133,
+     88
+    ],
+    "endpoint_groups": [
+     10,
+     88
+    ]
+   },
+   "missing_share": {
+    "YearsCode": 0.0014,
+    "YearsCodePro": 0.0224,
+    "WorkExp": 0.0062,
+    "ConvertedCompYearly": 0.457,
+    "MainBranch": 0.0,
+    "Age": 0.0,
+    "RemoteWork": 0.0002,
+    "EdLevel": 0.0,
+    "DevType": 0.0016,
+    "OrgSize": 0.03,
+    "PurchaseInfluence": 0.0298,
+    "Country": 0.0,
+    "ICorPM": 0.0036,
+    "Industry": 0.0136,
+    "AISelect": 0.0,
+    "AISent": 0.2388,
+    "AIThreat": 0.239,
+    "TimeSearching": 0.018,
+    "TimeAnswering": 0.0174,
+    "SOVisitFreq": 0.0036,
+    "SOAccount": 0.0034,
+    "SOComm": 0.0042
+   }
+  },
+  "afro_econ": {
+   "rows_labelled": 50442,
+   "rows_analysed": 5000,
+   "groups": 5000,
+   "class_counts": [
+    1673,
+    1330,
+    584,
+    1034,
+    379
+   ],
+   "endpoint_groups": [
+    1673,
+    379
+   ],
+   "reduced": {
+    "rows": 1000,
+    "class_counts": [
+     320,
+     280,
+     123,
+     201,
+     76
+    ],
+    "endpoint_groups": [
+     320,
+     76
+    ]
+   },
+   "missing_share": {
+    "Q1": 0.0002,
+    "Q7A": 0.001,
+    "Q7B": 0.0008,
+    "Q7C": 0.0042,
+    "Q7D": 0.003,
+    "Q7E": 0.0044,
+    "COUNTRY": 0.0,
+    "URBRUR": 0.0,
+    "Q101": 0.0,
+    "Q96": 0.0,
+    "Q94A": 0.0,
+    "Q97": 0.0,
+    "Q90A": 0.0,
+    "Q90B": 0.0,
+    "Q90C": 0.0,
+    "Q90D": 0.0,
+    "Q90E": 0.0,
+    "Q90F": 0.0,
+    "Q90G": 0.0,
+    "Q93A": 0.0,
+    "Q89A": 0.0
+   }
+  },
+  "nhamcs_triage": {
+   "rows_labelled": 10207,
+   "rows_analysed": 5000,
+   "groups": 4997,
+   "class_counts": [
+    69,
+    766,
+    2607,
+    1403,
+    155
+   ],
+   "endpoint_groups": [
+    69,
+    155
+   ],
+   "reduced": {
+    "rows": 1000,
+    "class_counts": [
+     13,
+     161,
+     502,
+     289,
+     35
+    ],
+    "endpoint_groups": [
+     13,
+     35
+    ]
+   },
+   "missing_share": {
+    "AGE": 0.0,
+    "TEMPF": 0.026,
+    "PULSE": 0.0184,
+    "RESPR": 0.0226,
+    "BPSYS": 0.0782,
+    "BPDIAS": 0.0804,
+    "POPCT": 0.02,
+    "PAINSCALE": 0.2886,
+    "TOTCHRON": 0.0104,
+    "HOUR": 0.0082,
+    "VMONTH": 0.0,
+    "VDAYR": 0.0,
+    "RESIDNCE": 0.0,
+    "SEX": 0.0,
+    "RACERETH": 0.0,
+    "ARREMS": 0.0,
+    "PAYTYPER": 0.0,
+    "SEEN72": 0.0,
+    "EPISODE": 0.0,
+    "INJURY": 0.0,
+    "REGION": 0.0,
+    "MSA": 0.0
+   }
+  },
+  "nsch_health": {
+   "rows_labelled": 53591,
+   "rows_analysed": 5000,
+   "target_variable": "K2Q01_D",
+   "targets_tried": {
+    "K2Q01": [
+     3314,
+     6
+    ],
+    "K2Q01_D": [
+     2578,
+     28
+    ]
+   },
+   "groups": 5000,
+   "class_counts": [
+    2578,
+    1561,
+    655,
+    178,
+    28
+   ],
+   "endpoint_groups": [
+    2578,
+    28
+   ],
+   "reduced": {
+    "rows": 1000,
+    "class_counts": [
+     515,
+     309,
+     142,
+     28,
+     6
+    ],
+    "endpoint_groups": [
+     515,
+     6
+    ]
+   },
+   "missing_share": {
+    "SC_AGE_YEARS": 0.0,
+    "FPL_I1": 0.0,
+    "FAMCOUNT": 0.0316,
+    "SC_SEX": 0.0,
+    "SC_RACE_R": 0.0,
+    "SC_HISPANIC_R": 0.0,
+    "HIGRADE": 0.0,
+    "FIPSST": 0.0,
+    "CURRCOV": 0.0056,
+    "K4Q01": 0.0026,
+    "BIRTHWT": 0.037,
+    "HOUSE_GEN": 0.0116,
+    "K2Q31A": 0.0054,
+    "K2Q32A": 0.003,
+    "K2Q33A": 0.0042,
+    "K2Q35A": 0.005,
+    "K2Q40A": 0.0062,
+    "K2Q42A": 0.0042,
+    "K10Q40_R": 0.0296,
+    "K8Q30": 0.0142,
+    "A1_PHYSHEALTH": 0.034,
+    "A1_MENTHEALTH": 0.0332
+   }
+  },
+  "recs_hardship": {
+   "rows_labelled": 18167,
+   "rows_analysed": 5000,
+   "groups": 5000,
+   "class_counts": [
+    4118,
+    244,
+    403,
+    235
+   ],
+   "endpoint_groups": [
+    4118,
+    235
+   ],
+   "reduced": {
+    "rows": 1000,
+    "class_counts": [
+     829,
+     38,
+     82,
+     51
+    ],
+    "endpoint_groups": [
+     829,
+     51
+    ]
+   },
+   "missing_share": {
+    "TOTROOMS": 0.0,
+    "SQFTEST": 0.0,
+    "NHSLDMEM": 0.0,
+    "NUMCHILD": 0.0,
+    "HHAGE": 0.0,
+    "MONEYPY": 0.0,
+    "EDUCATION": 0.0,
+    "YEARMADERANGE": 0.0,
+    "ATHOME": 0.0,
+    "HDD65": 0.0,
+    "CDD65": 0.0,
+    "TOTALDOL": 0.0,
+    "REGIONC": 0.0,
+    "DIVISION": 0.0,
+    "BA_climate": 0.0,
+    "UATYP10": 0.0,
+    "TYPEHUQ": 0.0,
+    "KOWNRENT": 0.0,
+    "HHSEX": 0.0,
+    "EMPLOYHH": 0.0,
+    "SDESCENT": 0.0,
+    "HOUSEHOLDER_RACE": 0.0,
+    "TELLWORK": 0.0,
+    "FUELHEAT": 0.0
+   }
+  }
+ }
+}

@@ -1,0 +1,182 @@
+{
+ "acs/PUMS_Data_Dictionary_2023.txt": {
+  "url": "https://www2.census.gov/programs-surveys/acs/tech_docs/pums/data_dict/PUMS_Data_Dictionary_2023.txt",
+  "kind": "docs",
+  "bytes": 303015,
+  "sha256": "0e58d8edd725d44035c32ee2697acb3963eb39c36caf4096e0ce494c64bb6dc6",
+  "retrieved_utc": "2026-12-07T20:21:30Z"
+ },
+ "acs/csv_pca.zip": {
+  "url": "https://www2.census.gov/programs-surveys/acs/data/pums/2023/1-Year/csv_pca.zip",
+  "kind": "data",
+  "bytes": 69791730,
+  "sha256": "b46811cca68b8df7019ab7ce6ef86ba82397ea30507231b6e2df25a8d06dcd76",
+  "retrieved_utc": "2026-12-07T20:27:24Z"
+ },
+ "afro/AB_R10.Merge-Dataset_25Feb26.38ctry.release.sav.zip": {
+  "url": "https://www.afrobarometer.org/wp-content/uploads/2026/10/AB_R10.Merge-Dataset_25Feb26.38ctry.release.sav.zip",
+  "kind": "data",
+  "bytes": 12474723,
+  "sha256": "f32dfd5ea432bef427f01a2484a01adf3936f295a4a32dcc0abb8da2e7ae42a7",
+  "retrieved_utc": "2026-12-07T20:29:07Z"
+ },
+ "afro/Merge_Round_10_Codebook_09.09.26.pdf": {
+  "url": "https://www.afrobarometer.org/wp-content/uploads/2026/10/Merge_Round_10_Codebook_09.09.26.pdf",
+  "kind": "docs",
+  "bytes": 3621229,
+  "sha256": "18453f022ba38379436f453520d59b9e8587aa3b1c06438595fed6506de3d667",
+  "retrieved_utc": "2026-12-07T20:21:41Z"
+ },
+ "ces/CCES22_Common_OUTPUT_vv_topost.csv": {
+  "url": "https://dataverse.harvard.edu/api/access/datafile/10140882",
+  "kind": "data",
+  "bytes": 192995406,
+  "sha256": "dcdaeba631e0bdf50f3d7dcf4dcde7cc980e4281ff5dab87efcaa7353ca089bc",
+  "retrieved_utc": "2026-12-07T20:28:40Z"
+ },
+ "ces/CES_Guide_2022.pdf": {
+  "url": "https://dataverse.harvard.edu/api/access/datafile/7359254",
+  "kind": "docs",
+  "bytes": 1050643,
+  "sha256": "4ee48162508bfa5a53017a4f87373f53e83a206934ff9755de890e37595a3460",
+  "retrieved_utc": "2026-12-07T20:21:35Z"
+ },
+ "ces/ces22_common_post_qx.pdf": {
+  "url": "https://dataverse.harvard.edu/api/access/datafile/6987031",
+  "kind": "docs",
+  "bytes": 189547,
+  "sha256": "6b6fd33261136c28d05066c74a3463dfae73aff6462e42783177bd32fca7a784",
+  "retrieved_utc": "2026-12-07T20:21:38Z"
+ },
+ "ces/ces22_common_pre_qx.pdf": {
+  "url": "https://dataverse.harvard.edu/api/access/datafile/6987030",
+  "kind": "docs",
+  "bytes": 321807,
+  "sha256": "0e01ab38d1dd2ee9a9c4a4529032ab96c34c5f4661d3be61389ac8701f20cfbf",
+  "retrieved_utc": "2026-12-07T20:21:36Z"
+ },
+ "meps/h243doc.shtml": {
+  "url": "https://meps.ahrq.gov/data_stats/download_data/pufs/h243/h243doc.shtml",
+  "kind": "docs",
+  "bytes": 704187,
+  "sha256": "653d4119c8409110c391ac060668bbe4ca3779ef3e52472e60518ee3d9b0e3dd",
+  "retrieved_utc": "2026-12-07T20:21:32Z"
+ },
+ "meps/h243dta.zip": {
+  "url": "https://meps.ahrq.gov/mepsweb/data_files/pufs/h243/h243dta.zip",
+  "kind": "data",
+  "bytes": 5789896,
+  "sha256": "7fc534de09eff5fd81facb74d61511d322ebe8bc45af7b75441204fcaf9fb454",
+  "retrieved_utc": "2026-12-07T20:27:27Z"
+ },
+ "nhamcs/doc22-ed-508.pdf": {
+  "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Dataset_Documentation/NHAMCS/doc22-ed-508.pdf",
+  "kind": "docs",
+  "bytes": 2646922,
+  "sha256": "2f79b33f790eb26e7d737ddb49169af66df047503f07e3ba2da07e92f6661490",
+  "retrieved_utc": "2026-12-07T20:21:43Z"
+ },
+ "nhamcs/ed2022.zip": {
+  "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NHAMCS/ed2022.zip",
+  "kind": "data",
+  "bytes": 1666841,
+  "sha256": "a513693ed05b98bf94d2ff48b50de85afe48dd63cd7d43fb0930f914b18a9f25",
+  "retrieved_utc": "2026-12-07T20:29:10Z"
+ },
+ "nhamcs/readme2022.txt": {
+  "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NHAMCS/readme2022.txt",
+  "kind": "docs",
+  "bytes": 5164,
+  "sha256": "5cc1269b3dd4b8aa77cfac6e5c7d22da442956cc2032739743a4067aa2b1d7cc",
+  "retrieved_utc": "2026-12-07T20:21:44Z"
+ },
+ "nsch/2023-NSCH-Topical-Variable-List.pdf": {
+  "url": "https://www2.census.gov/programs-surveys/nsch/technical-documentation/codebook/2023-NSCH-Topical-Variable-List.pdf",
+  "kind": "docs",
+  "bytes": 3023675,
+  "sha256": "47c27bea39c099f9eaaafd33d3ed1c7460ac8f6fdbed0430225b306336a3d7c6",
+  "retrieved_utc": "2026-12-07T20:21:45Z"
+ },
+ "nsch/nsch_2023e_topical_Stata.zip": {
+  "url": "https://www2.census.gov/programs-surveys/nsch/datasets/2023/nsch_2023e_topical_Stata.zip",
+  "kind": "data",
+  "bytes": 6583004,
+  "sha256": "61c8cc0366e7ef07e934dba290b99895b86e39c493d06ab09081a42948d5be1a",
+  "retrieved_utc": "2026-12-07T20:29:12Z"
+ },
+ "recs/RECS_2020_Codebook_v7.xlsx": {
+  "url": "https://www.eia.gov/consumption/residential/data/2020/xls/RECS%202020%20Codebook%20for%20Public%20File%20-%20v7.xlsx",
+  "kind": "docs",
+  "bytes": 58382,
+  "sha256": "747f5a3d39a1f3b34c4f5041a388c556664497bb4c74c5cac71a97f157f0ad07",
+  "retrieved_utc": "2026-12-07T20:21:49Z"
+ },
+ "recs/recs2020_public_v7.csv": {
+  "url": "https://www.eia.gov/consumption/residential/data/2020/csv/recs2020_public_v7.csv",
+  "kind": "data",
+  "bytes": 56044261,
+  "sha256": "8d5f6d3120d2cbc2535151c7d455e7a536ca9768f773e15edd45932ec38b3592",
+  "retrieved_utc": "2026-12-07T20:29:23Z"
+ },
+ "so/results.csv": {
+  "url": "https://media.githubusercontent.com/media/StackExchange/Survey/ff9aef06f3eb182b4b3767a8ad4da1a5bd63abb0/packages/archive/2024/results.csv",
+  "kind": "data",
+  "bytes": 159525875,
+  "sha256": "7f2c2dbf6989d00b80a7351de4bb3af4b52b21cc52d5c947891bbc4f4e5cbe49",
+  "retrieved_utc": "2026-12-07T20:29:05Z"
+ },
+ "so/schema.csv": {
+  "url": "https://media.githubusercontent.com/media/StackExchange/Survey/ff9aef06f3eb182b4b3767a8ad4da1a5bd63abb0/packages/archive/2024/schema.csv",
+  "kind": "docs",
+  "bytes": 12503,
+  "sha256": "d9c03fd43949dd9b0fea4847894c4011a6fe3c4390d5d8c48e078a8bfe623833",
+  "retrieved_utc": "2026-12-07T20:21:39Z"
+ },
+ "so/survey.pdf": {
+  "url": "https://media.githubusercontent.com/media/StackExchange/Survey/ff9aef06f3eb182b4b3767a8ad4da1a5bd63abb0/packages/archive/2024/survey.pdf",
+  "kind": "docs",
+  "bytes": 1497191,
+  "sha256": "b677f148ea7b42670a11b219299a0d5ec2ad1114e56d11e1d2e9d4a0f5b29e26",
+  "retrieved_utc": "2026-12-07T20:21:40Z"
+ },
+ "stats19/casualty_2025.csv": {
+  "url": "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-casualty-2025.csv",
+  "kind": "data",
+  "bytes": 10318523,
+  "sha256": "b343039991f63f526bbcac0a5e6102e3a6e4c0b65d077e3ae37dbd53d1a7319a",
+  "retrieved_utc": "2026-12-07T20:27:14Z"
+ },
+ "stats19/collision_2025.csv": {
+  "url": "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-collision-2025.csv",
+  "kind": "data",
+  "bytes": 19349153,
+  "sha256": "e699c19bdb82e47e449b6f3381ac87631865f6a31cef118c9955ba80ca870e2b",
+  "retrieved_utc": "2026-12-07T20:27:08Z"
+ },
+ "stats19/data_guide_2025.xlsx": {
+  "url": "https://assets.publishing.service.gov.uk/media/6ab2a71d997a4b2950cced58/dft-road-casualty-statistics-road-safety-open-dataset-data-guide-2025.xlsx",
+  "kind": "docs",
+  "bytes": 85112,
+  "sha256": "51b08606ef3dad1ae5d4c8726241b022fc8e4bbdc910ef0e5cc2fb92b054fc12",
+  "retrieved_utc": "2026-12-07T20:21:29Z"
+ },
+ "stats19/vehicle_2025.csv": {
+  "url": "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-vehicle-2025.csv",
+  "kind": "data",
+  "bytes": 20607615,
+  "sha256": "f1c14a413db6e6aee839d98b5d910535a0654119cdc9f9bbccfc6e408542e498",
+  "retrieved_utc": "2026-12-07T20:27:12Z"
+ },
+ "yrbs/2023_National_YRBS_Data_Users_Guide508.pdf": {
+  "url": "https://www.cdc.gov/yrbs/media/pdf/2023/2023_National_YRBS_Data_Users_Guide508.pdf",
+  "kind": "docs",
+  "error": "HTTPError: HTTP Error 403: Forbidden",
+  "attempted_utc": "2026-12-07T20:21:49Z"
+ },
+ "yrbs/XXH2023_YRBS_Data.zip": {
+  "url": "https://www.cdc.gov/yrbs/files/2023/XXH2023_YRBS_Data.zip",
+  "kind": "data",
+  "error": "HTTPError: HTTP Error 403: Forbidden",
+  "attempted_utc": "2026-12-07T20:29:24Z"
+ }
+}

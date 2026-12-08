@@ -1,0 +1,1194 @@
+{
+ "prepared_utc": "2026-12-07T20:32:17.732593+00:00",
+ "fits": 0,
+ "datasets": {
+  "stats19_sev": {
+   "status": "ELIGIBLE",
+   "rows": 5000,
+   "groups": 4014,
+   "k": 3,
+   "class_counts": [
+    3870,
+    1068,
+    62
+   ],
+   "class_groups": [
+    3132,
+    1001,
+    57
+   ],
+   "k_pi_endpoints": [
+    2.322,
+    0.0372
+   ],
+   "features": [
+    "age_of_casualty",
+    "age_of_driver",
+    "engine_capacity_cc",
+    "age_of_vehicle",
+    "speed_limit",
+    "number_of_vehicles",
+    "number_of_casualties",
+    "hour",
+    "casualty_class",
+    "sex_of_casualty",
+    "casualty_type",
+    "casualty_imd_decile",
+    "pedestrian_location",
+    "pedestrian_movement",
+    "car_passenger",
+    "bus_or_coach_passenger",
+    "vehicle_type",
+    "vehicle_manoeuvre",
+    "first_point_of_impact",
+    "skidding_and_overturning",
+    "hit_object_off_carriageway",
+    "vehicle_leaving_carriageway",
+    "sex_of_driver",
+    "propulsion_code",
+    "road_type",
+    "light_conditions",
+    "weather_conditions",
+    "road_surface_conditions",
+    "urban_or_rural_area",
+    "junction_detail",
+    "first_road_class",
+    "day_of_week"
+   ],
+   "labels": {
+    "raw": [
+     "3",
+     "2",
+     "1"
+    ],
+    "direction": "casualty_severity: 3 slight < 2 serious < 1 fatal"
+   },
+   "table_sha256": "68938315bbe9b4d69355be1e4e87c280d8fb84d2a9eef3fec46fd6d5cfd06954",
+   "splits_sha256": "83a598c6685ed90d6ac62dfa28636a41410e6c0af4a692ff73572cfe82017095",
+   "effective_split_seeds": [
+    20261208,
+    20261209
+   ]
+  },
+  "acs_eng": {
+   "status": "ELIGIBLE",
+   "rows": 4999,
+   "groups": 2258,
+   "k": 4,
+   "class_counts": [
+    2960,
+    994,
+    722,
+    323
+   ],
+   "class_groups": [
+    1683,
+    738,
+    546,
+    241
+   ],
+   "k_pi_endpoints": [
+    2.368473694738948,
+    0.25845169033806764
+   ],
+   "features": [
+    "AGEP",
+    "SCHL",
+    "WKHP",
+    "PINCP",
+    "POVPIP",
+    "YOEP",
+    "SEX",
+    "MAR",
+    "CIT",
+    "NATIVITY",
+    "WAOB",
+    "RAC1P",
+    "HISP",
+    "ESR",
+    "DIS",
+    "HICOV"
+   ],
+   "labels": {
+    "raw": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "direction": "ENG ability to speak English: 1 very well < 2 well < 3 not well < 4 not at all; persons aged 5+ who speak another language at home; allocated values (FENGP=1) excluded"
+   },
+   "table_sha256": "8534227df84ffb5e88a7b8f28af91a948045855ce69e828a1fe1b2d128a92e89",
+   "splits_sha256": "58674eaeb099f71d9023a94a80a5a0b42d510e30c2125ab78bae2424c587b0cc",
+   "effective_split_seeds": [
+    20261208,
+    20261209
+   ]
+  },
+  "meps_mh": {
+   "status": "ELIGIBLE",
+   "rows": 5000,
+   "groups": 2383,
+   "k": 5,
+   "class_counts": [
+    1428,
+    1625,
+    1443,
+    430,
+    74
+   ],
+   "class_groups": [
+    860,
+    1050,
+    978,
+    350,
+    70
+   ],
+   "k_pi_endpoints": [
+    1.4280000000000002,
+    0.07400000000000001
+   ],
+   "features": [
+    "AGE22X",
+    "POVLEV22",
+    "FAMINC22",
+    "OBTOTV22",
+    "ERTOT22",
+    "IPDIS22",
+    "RXTOT22",
+    "SEX",
+    "RACETHX",
+    "MARRY22X",
+    "HIDEG",
+    "REGION22",
+    "INSCOV22",
+    "EMPST53",
+    "HIBPDX",
+    "CHDDX",
+    "ANGIDX",
+    "MIDX",
+    "OHRTDX",
+    "STRKDX",
+    "EMPHDX",
+    "CHOLDX",
+    "CANCERDX",
+    "DIABDX_M18",
+    "ARTHDX",
+    "ASTHDX",
+    "ADHDADDX",
+    "WLKLIM31",
+    "ACTLIM31",
+    "COGLIM31",
+    "SOCLIM31"
+   ],
+   "labels": {
+    "raw": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "direction": "MNHLTH53 perceived mental health, round 5/3: 1 excellent < ... < 5 poor; negative codes excluded"
+   },
+   "table_sha256": "0b3f48e42651dbf650a5d59b79531962eef77205ef19089f5c4246eb70b87771",
+   "splits_sha256": "0ae540d1209aeaead0e6c8b21d7a03bbe04012b36bb5f4678784c03adda1dfe9",
+   "effective_split_seeds": [
+    20261208,
+    20261209
+   ]
+  },
+  "ces_econ": {
+   "status": "ELIGIBLE",
+   "rows": 5000,
+   "groups": 5000,
+   "k": 5,
+   "class_counts": [
+    196,
+    572,
+    613,
+    1474,
+    2145
+   ],
+   "class_groups": [
+    196,
+    572,
+    613,
+    1474,
+    2145
+   ],
+   "k_pi_endpoints": [
+    0.196,
+    2.145
+   ],
+   "features": [
+    "birthyr",
+    "gender4",
+    "race",
+    "hispanic",
+    "educ",
+    "marstat",
+    "employ",
+    "faminc_new",
+    "pid7",
+    "ideo5",
+    "newsint",
+    "religpew",
+    "pew_religimp",
+    "urbancity",
+    "region",
+    "union",
+    "ownhome",
+    "investor",
+    "child18",
+    "presvote20post"
+   ],
+   "labels": {
+    "raw": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "direction": "CC22_302 nation's economy over the past year: 1 gotten much better < ... < 5 gotten much worse; 6 not sure excluded"
+   },
+   "table_sha256": "0df26cdcf6b4416f294002ad5d1a14a11cc467f7044a225d76fc199a92101aae",
+   "splits_sha256": "36daf89ee8f65a8d9e8627ba378342897020b9a610065f09c6dfea61c8f64246",
+   "effective_split_seeds": [
+    20261208,
+    20261209
+   ]
+  },
+  "so_jobsat": {
+   "status": "ELIGIBLE",
+   "rows": 5000,
+   "groups": 5000,
+   "k": 11,
+   "class_counts": [
+    56,
+    50,
+    135,
+    193,
+    182,
+    351,
+    618,
+    1068,
+    1310,
+    640,
+    397
+   ],
+   "class_groups": [
+    56,
+    50,
+    135,
+    193,
+    182,
+    351,
+    618,
+    1068,
+    1310,
+    640,
+    397
+   ],
+   "k_pi_endpoints": [
+    0.1232,
+    0.8734
+   ],
+   "features": [
+    "YearsCode",
+    "YearsCodePro",
+    "WorkExp",
+    "ConvertedCompYearly",
+    "MainBranch",
+    "Age",
+    "RemoteWork",
+    "EdLevel",
+    "DevType",
+    "OrgSize",
+    "PurchaseInfluence",
+    "Country",
+    "ICorPM",
+    "Industry",
+    "AISelect",
+    "AISent",
+    "AIThreat",
+    "TimeSearching",
+    "TimeAnswering",
+    "SOVisitFreq",
+    "SOAccount",
+    "SOComm"
+   ],
+   "labels": {
+    "raw": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10"
+    ],
+    "direction": "JobSat 0 (not at all satisfied) < ... < 10"
+   },
+   "table_sha256": "104363f8f7694d8543921be2ff718e885fa3d55a8bd1e074f9b076847736bd5c",
+   "splits_sha256": "66409bc2f64010786c44f29615f80d49360ce108e1734760d32a5ddaad14f499",
+   "effective_split_seeds": [
+    20261208,
+    20261209
+   ]
+  },
+  "afro_econ": {
+   "status": "ELIGIBLE",
+   "rows": 5000,
+   "groups": 5000,
+   "k": 5,
+   "class_counts": [
+    1673,
+    1330,
+    584,
+    1034,
+    379
+   ],
+   "class_groups": [
+    1673,
+    1330,
+    584,
+    1034,
+    379
+   ],
+   "k_pi_endpoints": [
+    1.673,
+    0.379
+   ],
+   "features": [
+    "Q1",
+    "Q7A",
+    "Q7B",
+    "Q7C",
+    "Q7D",
+    "Q7E",
+    "COUNTRY",
+    "URBRUR",
+    "Q101",
+    "Q96",
+    "Q94A",
+    "Q97",
+    "Q90A",
+    "Q90B",
+    "Q90C",
+    "Q90D",
+    "Q90E",
+    "Q90F",
+    "Q90G",
+    "Q93A",
+    "Q89A"
+   ],
+   "labels": {
+    "raw": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "direction": "Q4A country's present economic condition: 1 very bad < ... < 5 very good; 8/9/-1 excluded"
+   },
+   "table_sha256": "8203d0b3a2ddc12a4b29f48ab1f0618ff7dc34624cebe55ea6f6c646c7668c02",
+   "splits_sha256": "0acbc9990b49598b7998af659bae48112983b364325dafb8ab4e6ac58c2fccdb",
+   "effective_split_seeds": [
+    20261208,
+    20261209
+   ]
+  },
+  "nhamcs_triage": {
+   "status": "ELIGIBLE",
+   "rows": 5000,
+   "groups": 4997,
+   "k": 5,
+   "class_counts": [
+    69,
+    766,
+    2607,
+    1403,
+    155
+   ],
+   "class_groups": [
+    69,
+    766,
+    2604,
+    1403,
+    155
+   ],
+   "k_pi_endpoints": [
+    0.069,
+    0.155
+   ],
+   "features": [
+    "AGE",
+    "TEMPF",
+    "PULSE",
+    "RESPR",
+    "BPSYS",
+    "BPDIAS",
+    "POPCT",
+    "PAINSCALE",
+    "TOTCHRON",
+    "HOUR",
+    "VMONTH",
+    "VDAYR",
+    "RESIDNCE",
+    "SEX",
+    "RACERETH",
+    "ARREMS",
+    "PAYTYPER",
+    "SEEN72",
+    "EPISODE",
+    "INJURY",
+    "REGION",
+    "MSA"
+   ],
+   "labels": {
+    "raw": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "direction": "IMMEDR: 1 immediate < 2 emergent < 3 urgent < 4 semi-urgent < 5 nonurgent; 0, 7, -8, -9 excluded"
+   },
+   "table_sha256": "1b049a257761f5b55db39434c4c6baa6b385487dfed2fd4d1d7679c60165ffa7",
+   "splits_sha256": "97b6e8a3c5079cb9603493e96ce8efaaced081b69b5f8dcff9af3735a07fbb2a",
+   "effective_split_seeds": [
+    20261208,
+    20261209
+   ]
+  },
+  "nsch_health": {
+   "status": "ELIGIBLE",
+   "rows": 5000,
+   "groups": 5000,
+   "k": 5,
+   "class_counts": [
+    2578,
+    1561,
+    655,
+    178,
+    28
+   ],
+   "class_groups": [
+    2578,
+    1561,
+    655,
+    178,
+    28
+   ],
+   "k_pi_endpoints": [
+    2.578,
+    0.028
+   ],
+   "features": [
+    "SC_AGE_YEARS",
+    "FPL_I1",
+    "FAMCOUNT",
+    "SC_SEX",
+    "SC_RACE_R",
+    "SC_HISPANIC_R",
+    "HIGRADE",
+    "FIPSST",
+    "CURRCOV",
+    "K4Q01",
+    "BIRTHWT",
+    "HOUSE_GEN",
+    "K2Q31A",
+    "K2Q32A",
+    "K2Q33A",
+    "K2Q35A",
+    "K2Q40A",
+    "K2Q42A",
+    "K10Q40_R",
+    "K8Q30",
+    "A1_PHYSHEALTH",
+    "A1_MENTHEALTH"
+   ],
+   "labels": {
+    "raw": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "direction": "K2Q01 general health (or K2Q01_D condition of teeth): 1 excellent < ... < 5 poor"
+   },
+   "table_sha256": "9796a82e4e99038113b0ccdf8812dea3137448ba633ff308efe133888bbfcdfc",
+   "splits_sha256": "0117a155c2b351f382f498e7b1812e2c1c34bc29a08c4725423eb2eaabb28253",
+   "effective_split_seeds": [
+    20261208,
+    20261209
+   ]
+  },
+  "recs_hardship": {
+   "status": "ELIGIBLE",
+   "rows": 5000,
+   "groups": 5000,
+   "k": 4,
+   "class_counts": [
+    4118,
+    244,
+    403,
+    235
+   ],
+   "class_groups": [
+    4118,
+    244,
+    403,
+    235
+   ],
+   "k_pi_endpoints": [
+    3.2944,
+    0.188
+   ],
+   "features": [
+    "TOTROOMS",
+    "SQFTEST",
+    "NHSLDMEM",
+    "NUMCHILD",
+    "HHAGE",
+    "MONEYPY",
+    "EDUCATION",
+    "YEARMADERANGE",
+    "ATHOME",
+    "HDD65",
+    "CDD65",
+    "TOTALDOL",
+    "REGIONC",
+    "DIVISION",
+    "BA_climate",
+    "UATYP10",
+    "TYPEHUQ",
+    "KOWNRENT",
+    "HHSEX",
+    "EMPLOYHH",
+    "SDESCENT",
+    "HOUSEHOLDER_RACE",
+    "TELLWORK",
+    "FUELHEAT"
+   ],
+   "labels": {
+    "raw": [
+     "0",
+     "3",
+     "2",
+     "1"
+    ],
+    "direction": "SCALEB: 0 never < 3 one or two months < 2 some months < 1 almost every month; imputed values (ZSCALEB=1) excluded"
+   },
+   "table_sha256": "9f2aa78cb82aa9adf9fba32ba0b6b1d77c7898fd212f02acefb52fe710bd5155",
+   "splits_sha256": "25584ca5d8274fb7d8fd0bc90c0c047ec4266aa7c6c4c8c0565ae3b87a2e0c7f",
+   "effective_split_seeds": [
+    20261208,
+    20261209
+   ]
+  },
+  "stats19_sev_n1000": {
+   "status": "ELIGIBLE",
+   "rows": 1000,
+   "groups": 803,
+   "k": 3,
+   "class_counts": [
+    767,
+    218,
+    15
+   ],
+   "class_groups": [
+    616,
+    207,
+    15
+   ],
+   "k_pi_endpoints": [
+    2.301,
+    0.045
+   ],
+   "features": [
+    "age_of_casualty",
+    "age_of_driver",
+    "engine_capacity_cc",
+    "age_of_vehicle",
+    "speed_limit",
+    "number_of_vehicles",
+    "number_of_casualties",
+    "hour",
+    "casualty_class",
+    "sex_of_casualty",
+    "casualty_type",
+    "casualty_imd_decile",
+    "pedestrian_location",
+    "pedestrian_movement",
+    "car_passenger",
+    "bus_or_coach_passenger",
+    "vehicle_type",
+    "vehicle_manoeuvre",
+    "first_point_of_impact",
+    "skidding_and_overturning",
+    "hit_object_off_carriageway",
+    "vehicle_leaving_carriageway",
+    "sex_of_driver",
+    "propulsion_code",
+    "road_type",
+    "light_conditions",
+    "weather_conditions",
+    "road_surface_conditions",
+    "urban_or_rural_area",
+    "junction_detail",
+    "first_road_class",
+    "day_of_week"
+   ],
+   "labels": {
+    "raw": [
+     "3",
+     "2",
+     "1"
+    ],
+    "direction": "casualty_severity: 3 slight < 2 serious < 1 fatal"
+   },
+   "table_sha256": "7eff4b22fa34a37b574eba27d011d3fb04690a79ca23f7809332b743cd269215",
+   "splits_sha256": "0abe0b170a8fd7720e51b830bf4e27d6d5b7e6d82f13aa8ce460a8d64da201a3",
+   "effective_split_seeds": [
+    20261208,
+    20261209
+   ]
+  },
+  "acs_eng_n1000": {
+   "status": "ELIGIBLE",
+   "rows": 995,
+   "groups": 452,
+   "k": 4,
+   "class_counts": [
+    594,
+    177,
+    152,
+    72
+   ],
+   "class_groups": [
+    346,
+    135,
+    118,
+    50
+   ],
+   "k_pi_endpoints": [
+    2.3879396984924623,
+    0.2894472361809045
+   ],
+   "features": [
+    "AGEP",
+    "SCHL",
+    "WKHP",
+    "PINCP",
+    "POVPIP",
+    "YOEP",
+    "SEX",
+    "MAR",
+    "CIT",
+    "NATIVITY",
+    "WAOB",
+    "RAC1P",
+    "HISP",
+    "ESR",
+    "DIS",
+    "HICOV"
+   ],
+   "labels": {
+    "raw": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "direction": "ENG ability to speak English: 1 very well < 2 well < 3 not well < 4 not at all; persons aged 5+ who speak another language at home; allocated values (FENGP=1) excluded"
+   },
+   "table_sha256": "1b41533070d9cfedc4b88c25d3aed8ca21f7f79fdb05464f9f09e742e89bb44b",
+   "splits_sha256": "c330a33b939ef774134a685de6cbe69f610d9e43550a21017a4ea57702583492",
+   "effective_split_seeds": [
+    20261208,
+    20261209
+   ]
+  },
+  "meps_mh_n1000": {
+   "status": "ELIGIBLE",
+   "rows": 999,
+   "groups": 491,
+   "k": 5,
+   "class_counts": [
+    305,
+    270,
+    314,
+    102,
+    8
+   ],
+   "class_groups": [
+    188,
+    179,
+    211,
+    82,
+    8
+   ],
+   "k_pi_endpoints": [
+    1.5265265265265264,
+    0.04004004004004004
+   ],
+   "features": [
+    "AGE22X",
+    "POVLEV22",
+    "FAMINC22",
+    "OBTOTV22",
+    "ERTOT22",
+    "IPDIS22",
+    "RXTOT22",
+    "SEX",
+    "RACETHX",
+    "MARRY22X",
+    "HIDEG",
+    "REGION22",
+    "INSCOV22",
+    "EMPST53",
+    "HIBPDX",
+    "CHDDX",
+    "ANGIDX",
+    "MIDX",
+    "OHRTDX",
+    "STRKDX",
+    "EMPHDX",
+    "CHOLDX",
+    "CANCERDX",
+    "DIABDX_M18",
+    "ARTHDX",
+    "ASTHDX",
+    "ADHDADDX",
+    "WLKLIM31",
+    "ACTLIM31",
+    "COGLIM31",
+    "SOCLIM31"
+   ],
+   "labels": {
+    "raw": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "direction": "MNHLTH53 perceived mental health, round 5/3: 1 excellent < ... < 5 poor; negative codes excluded"
+   },
+   "table_sha256": "65f3775cb8814ed182dc93d4963c4721870f9f638151287a2cf4afc5202fca53",
+   "splits_sha256": "7fb6705ec89ae6c4d14351e4d9cd64ab10fdd160677a23b37602fa35d7057d30",
+   "effective_split_seeds": [
+    20261208,
+    20261209
+   ]
+  },
+  "ces_econ_n1000": {
+   "status": "ELIGIBLE",
+   "rows": 1000,
+   "groups": 1000,
+   "k": 5,
+   "class_counts": [
+    44,
+    118,
+    110,
+    299,
+    429
+   ],
+   "class_groups": [
+    44,
+    118,
+    110,
+    299,
+    429
+   ],
+   "k_pi_endpoints": [
+    0.21999999999999997,
+    2.145
+   ],
+   "features": [
+    "birthyr",
+    "gender4",
+    "race",
+    "hispanic",
+    "educ",
+    "marstat",
+    "employ",
+    "faminc_new",
+    "pid7",
+    "ideo5",
+    "newsint",
+    "religpew",
+    "pew_religimp",
+    "urbancity",
+    "region",
+    "union",
+    "ownhome",
+    "investor",
+    "child18",
+    "presvote20post"
+   ],
+   "labels": {
+    "raw": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "direction": "CC22_302 nation's economy over the past year: 1 gotten much better < ... < 5 gotten much worse; 6 not sure excluded"
+   },
+   "table_sha256": "9baba66feb95c1a4a11eb49de98c4ad5930273038d81c7dd3fc15155eea94d8f",
+   "splits_sha256": "841f5f64fcdc7023479c8a56c69065e5952729a7359944cfce222cdd4975f0ad",
+   "effective_split_seeds": [
+    20261208,
+    20261209
+   ]
+  },
+  "so_jobsat_n1000": {
+   "status": "ELIGIBLE",
+   "rows": 1000,
+   "groups": 1000,
+   "k": 11,
+   "class_counts": [
+    10,
+    5,
+    30,
+    29,
+    41,
+    67,
+    119,
+    198,
+    280,
+    133,
+    88
+   ],
+   "class_groups": [
+    10,
+    5,
+    30,
+    29,
+    41,
+    67,
+    119,
+    198,
+    280,
+    133,
+    88
+   ],
+   "k_pi_endpoints": [
+    0.11,
+    0.968
+   ],
+   "features": [
+    "YearsCode",
+    "YearsCodePro",
+    "WorkExp",
+    "ConvertedCompYearly",
+    "MainBranch",
+    "Age",
+    "RemoteWork",
+    "EdLevel",
+    "DevType",
+    "OrgSize",
+    "PurchaseInfluence",
+    "Country",
+    "ICorPM",
+    "Industry",
+    "AISelect",
+    "AISent",
+    "AIThreat",
+    "TimeSearching",
+    "TimeAnswering",
+    "SOVisitFreq",
+    "SOAccount",
+    "SOComm"
+   ],
+   "labels": {
+    "raw": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10"
+    ],
+    "direction": "JobSat 0 (not at all satisfied) < ... < 10"
+   },
+   "table_sha256": "26e74b0ce5a79e45cacee40a7f8e3815fff8a8366eb7ff90eed1c14b07a0c49f",
+   "splits_sha256": "2c1ffd29958bddd47105c08faaecf497f294ac671200f1590731e7efa214d79a",
+   "effective_split_seeds": [
+    20261208,
+    20261209
+   ]
+  },
+  "afro_econ_n1000": {
+   "status": "ELIGIBLE",
+   "rows": 1000,
+   "groups": 1000,
+   "k": 5,
+   "class_counts": [
+    320,
+    280,
+    123,
+    201,
+    76
+   ],
+   "class_groups": [
+    320,
+    280,
+    123,
+    201,
+    76
+   ],
+   "k_pi_endpoints": [
+    1.6,
+    0.38
+   ],
+   "features": [
+    "Q1",
+    "Q7A",
+    "Q7B",
+    "Q7C",
+    "Q7D",
+    "Q7E",
+    "COUNTRY",
+    "URBRUR",
+    "Q101",
+    "Q96",
+    "Q94A",
+    "Q97",
+    "Q90A",
+    "Q90B",
+    "Q90C",
+    "Q90D",
+    "Q90E",
+    "Q90F",
+    "Q90G",
+    "Q93A",
+    "Q89A"
+   ],
+   "labels": {
+    "raw": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "direction": "Q4A country's present economic condition: 1 very bad < ... < 5 very good; 8/9/-1 excluded"
+   },
+   "table_sha256": "57506cd77c1e7a9029a1215224b19d4d96ee48f7e73e5feb223c63461fb1d492",
+   "splits_sha256": "2256ef1e0ea5bcc431fec6b51f636b49dd5adac083750fc5856666baea9f1ce2",
+   "effective_split_seeds": [
+    20261208,
+    20261209
+   ]
+  },
+  "nhamcs_triage_n1000": {
+   "status": "ELIGIBLE",
+   "rows": 1000,
+   "groups": 999,
+   "k": 5,
+   "class_counts": [
+    13,
+    161,
+    502,
+    289,
+    35
+   ],
+   "class_groups": [
+    13,
+    161,
+    501,
+    289,
+    35
+   ],
+   "k_pi_endpoints": [
+    0.065,
+    0.17500000000000002
+   ],
+   "features": [
+    "AGE",
+    "TEMPF",
+    "PULSE",
+    "RESPR",
+    "BPSYS",
+    "BPDIAS",
+    "POPCT",
+    "PAINSCALE",
+    "TOTCHRON",
+    "HOUR",
+    "VMONTH",
+    "VDAYR",
+    "RESIDNCE",
+    "SEX",
+    "RACERETH",
+    "ARREMS",
+    "PAYTYPER",
+    "SEEN72",
+    "EPISODE",
+    "INJURY",
+    "REGION",
+    "MSA"
+   ],
+   "labels": {
+    "raw": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "direction": "IMMEDR: 1 immediate < 2 emergent < 3 urgent < 4 semi-urgent < 5 nonurgent; 0, 7, -8, -9 excluded"
+   },
+   "table_sha256": "99075cd257112197ed3fe041f624379b6c3a27f2c704a3838bafd15caa5c34d4",
+   "splits_sha256": "fa8fb8432ca55c87da8468487f82e1475ac4e94a8eb329059dc89c54157a4ccc",
+   "effective_split_seeds": [
+    20261208,
+    20261209
+   ]
+  },
+  "nsch_health_n1000": {
+   "status": "ELIGIBLE",
+   "rows": 1000,
+   "groups": 1000,
+   "k": 5,
+   "class_counts": [
+    515,
+    309,
+    142,
+    28,
+    6
+   ],
+   "class_groups": [
+    515,
+    309,
+    142,
+    28,
+    6
+   ],
+   "k_pi_endpoints": [
+    2.575,
+    0.03
+   ],
+   "features": [
+    "SC_AGE_YEARS",
+    "FPL_I1",
+    "FAMCOUNT",
+    "SC_SEX",
+    "SC_RACE_R",
+    "SC_HISPANIC_R",
+    "HIGRADE",
+    "FIPSST",
+    "CURRCOV",
+    "K4Q01",
+    "BIRTHWT",
+    "HOUSE_GEN",
+    "K2Q31A",
+    "K2Q32A",
+    "K2Q33A",
+    "K2Q35A",
+    "K2Q40A",
+    "K2Q42A",
+    "K10Q40_R",
+    "K8Q30",
+    "A1_PHYSHEALTH",
+    "A1_MENTHEALTH"
+   ],
+   "labels": {
+    "raw": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "direction": "K2Q01 general health (or K2Q01_D condition of teeth): 1 excellent < ... < 5 poor"
+   },
+   "table_sha256": "63c83f8545cfcb331031563bbe13d197217a3f2c5f734aeeeffc36a80ddcc0a2",
+   "splits_sha256": "dc05172bba9c04ed76db0f7bdb32f0ee2838bdd43dbf2df5979559bb750e6db3",
+   "effective_split_seeds": [
+    20261208,
+    20261209
+   ]
+  },
+  "recs_hardship_n1000": {
+   "status": "ELIGIBLE",
+   "rows": 1000,
+   "groups": 1000,
+   "k": 4,
+   "class_counts": [
+    829,
+    38,
+    82,
+    51
+   ],
+   "class_groups": [
+    829,
+    38,
+    82,
+    51
+   ],
+   "k_pi_endpoints": [
+    3.316,
+    0.204
+   ],
+   "features": [
+    "TOTROOMS",
+    "SQFTEST",
+    "NHSLDMEM",
+    "NUMCHILD",
+    "HHAGE",
+    "MONEYPY",
+    "EDUCATION",
+    "YEARMADERANGE",
+    "ATHOME",
+    "HDD65",
+    "CDD65",
+    "TOTALDOL",
+    "REGIONC",
+    "DIVISION",
+    "BA_climate",
+    "UATYP10",
+    "TYPEHUQ",
+    "KOWNRENT",
+    "HHSEX",
+    "EMPLOYHH",
+    "SDESCENT",
+    "HOUSEHOLDER_RACE",
+    "TELLWORK",
+    "FUELHEAT"
+   ],
+   "labels": {
+    "raw": [
+     "0",
+     "3",
+     "2",
+     "1"
+    ],
+    "direction": "SCALEB: 0 never < 3 one or two months < 2 some months < 1 almost every month; imputed values (ZSCALEB=1) excluded"
+   },
+   "table_sha256": "37ecbafda236f7f0af3aa5c635309093e6a80aec71ae774a280c635abc60662d",
+   "splits_sha256": "42f0007bf50c877fe9a217c538581a5ec9a774e11231ffe7616aac3a47e5fcb6",
+   "effective_split_seeds": [
+    20261208,
+    20261209
+   ]
+  }
+ }
+}
