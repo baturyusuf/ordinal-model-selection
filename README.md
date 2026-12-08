@@ -1,0 +1,132 @@
+# Ordinal model selection with certified endpoint recall: code and results
+
+Code, sealed protocols and derived results for a study of model selection in tabular ordinal
+classification: which criterion should choose the model, what class weighting does to the endpoint
+categories, and how to certify a floor on the recall of the two endpoint categories.
+
+The repository holds no data. Every source is public; the scripts download or read the original files
+and record their SHA-256 hashes, and the derived tables, splits and stored predictions stay outside the
+repository (`local/`, see `.gitignore`).
+
+## Relation to the original study
+
+Stages 1–5 of the study (criteria, weighting, robustness and validation on new sources) were run with
+the code in `research/ordinal_selection_y1/` of
+[baturyusuf/XAI-thesis-work-1](https://github.com/baturyusuf/XAI-thesis-work-1) at commit `8fd8fe5`.
+The stage-5 protocol was pushed there in commit `66e426e` before any stage-5 model was fitted. This
+repository reads the outputs of that code and never changes them. In the commands below:
+
+- `<study dir>` is `research/ordinal_selection_y1/` at that commit;
+- `<y1 dir>` is the same folder and `<validation_m5 dir>` its `validation_m5/` subfolder;
+- `<runs dir>` holds the stored stage-5 predictions (`<study dir>/local/validation_m5/runs`), which
+  `validation_m5/run.py` of the original study regenerates from the data;
+- `<PO source dir>` is the source snapshot of the proportional-odds model listed with its hashes in
+  `SOURCE_MANIFEST.json` of the original study (not redistributed).
+
+## Contents
+
+Folder names follow the order in which the analyses were run, not the stage numbers of the paper.
+
+| Folder | Analysis | Status |
+|---|---|---|
+| `stage1/analysis/` | Why MMAE selects class-balanced candidates; brute-force check of the AMAE decision rule | Exploratory |
+| `stage2/analysis/` | Numerical checks of the propositions on weighting and prior correction; weighting versus prior correction on the stored stage-5 predictions; random forests at small n; ties under a strong penalty | Exploratory |
+| `stage3/` | Selection rules R1–R9 (`ecs.py`), including the certified floor R7; the rules on the stored stage-5 predictions (`run_3a.py`, the development data) and in simulation (`run_3b.py`); `preview/` is the analysis of floor failures that motivated the rules | Exploratory; protocol `PROTOCOL_3AB.md` sealed locally by hash (`FREEZE_3AB.json`) before the rules were evaluated |
+| `stage3c/` | Stage 6 of the paper: confirmatory test of the certified rules on nine new sources | Registered before any fit in [baturyusuf/ordinal-selection-confirmatory-test](https://github.com/baturyusuf/ordinal-selection-confirmatory-test) (tag `prereg-v1`) |
+| `novelty/` | The certified threshold shift R10 and its plug-in counterpart R11 (rules in `stage3c/shift_rule.py`); sensitivity, simulation, refitting gap, operating curve; comparison with per-endpoint Neyman–Pearson thresholds; fixed models with a separate calibration set | Exploratory; the fixed-model analysis was sealed by hash (`FIXEDCAL_FREEZE.json`) before its fits |
+| `tools/` | `verify_freeze.py`: checks the files against the hash records | |
+
+Every `out/` folder holds derived results only: decisions and metrics per task, fold and rule, and
+simulation output. The paper's numbers, tables and figures are generated from these files by the
+`make_numbers_*.py` and `make_figure_*.py` scripts; none is typed by hand.
+
+### Sealed and registered files
+
+- `stage3/PROTOCOL_3AB.md` and `stage3/FREEZE_3AB.json`: protocol of the development analyses, sealed
+  locally before any rule was evaluated. The rules were motivated by known results, so every result of
+  these analyses is exploratory.
+- `stage3c/PROTOCOL_3C.md`, `config_3c.json`, the loaders, runner and analysis, and `FREEZE_3C.json`:
+  identical to the registered files of the confirmatory repository. `PROTOCOL_3C_DRAFT.md` is the draft
+  that preceded it; the changes are listed in Section 9 of the protocol. The one deviation is described
+  in `DEVIATIONS_3C.md`, and every hypothesis is reported in `RESULTS_3C.md`.
+- `novelty/FIXED_CALIBRATION.md` and `novelty/FIXEDCAL_FREEZE.json`: design and hash record of the
+  analysis with fixed models and a separate calibration set (record created 2026-12-08 15:21 UTC, before
+  its fits). The analysis was designed after the stage-6 results were known and is exploratory.
+
+Check the files against the records:
+
+    python tools/verify_freeze.py [--y1 <y1 dir> --m5 <validation_m5 dir>]
+
+Files under `local/` (tables, splits) are reported as absent unless they have been regenerated.
+
+## Reproducing the results
+
+Python 3.13 with NumPy, pandas, SciPy, scikit-learn and joblib (versions in `stage3c/FREEZE_3C.json`);
+pyreadstat for the source loaders and matplotlib for the figures.
+
+Weighting, MMAE and the propositions:
+
+    python stage1/analysis/mmae_mechanism.py <study dir> stage1/analysis/out
+    python stage1/analysis/check_amae_bayes.py 200000
+    python stage2/analysis/theory_checks.py stage2/analysis/out
+    python stage2/analysis/multi_arm.py <study dir> stage2/analysis/out
+    python stage2/analysis/rf_small_n.py stage2/analysis/out
+    python stage2/analysis/ties_check.py <study dir> stage2/analysis/out
+
+Selection rules on the development data and in simulation:
+
+    python stage3/check_ecs.py
+    python stage3/preview/floor_failure_preview.py <study dir> stage3/preview/out
+    python stage3/run_3a.py <study dir> stage3/out3a
+    python stage3/run_3b.py stage3/out3b <PO source dir> all
+    python stage3/summarize_3a.py stage3/out3a
+    python stage3/summarize_3b.py stage3/out3b
+    python stage3/compare_rules.py stage3/out3a
+
+Confirmatory stage (stage 6):
+
+    python stage3c/fetch_3c.py local/stage3c/raw stage3c/RAW_MANIFEST_3C.json docs
+    python stage3c/fetch_3c.py local/stage3c/raw stage3c/RAW_MANIFEST_3C.json data
+    python stage3c/run_3c.py build
+    python stage3c/run_3c.py split  --y1 <y1 dir> --m5 <validation_m5 dir>
+    python stage3c/run_3c.py verify --y1 <y1 dir> --m5 <validation_m5 dir>
+    python stage3c/run_3c.py fit    --y1 <y1 dir> --m5 <validation_m5 dir> --workers 14
+    python stage3c/assemble_3c.py   --y1 <y1 dir> --m5 <validation_m5 dir>
+    python stage3c/analyze_3c.py local/stage3c/runs local/stage3c/tables stage3c/out
+    python stage3c/write_results_summary.py stage3c/out/results_3c.json stage3c/RESULTS_3C.md
+
+Certified threshold shift and comparisons (on the stage-5 runs with `novelty/out/tasks_3a.csv`, and on
+the stage-6 runs `local/stage3c/runs` with `stage3c/out/tasks_3c.csv`):
+
+    python novelty/shift_dev_3a.py <runs dir> stage3/out3a novelty/out
+    python novelty/shift_sens_3a.py <runs dir> novelty/out/tasks_3a.csv novelty/out/shift_sens_3a.csv
+    python novelty/operating_curve.py <runs dir> <tasks csv> novelty/out/operating_curve_<3a|3c>.csv
+    python novelty/refit_gap.py <runs dir> novelty/out/refit_gap_<3a|3c>.csv
+    python novelty/shift_variants.py <runs dir> <tasks csv> novelty/out/shift_variants_<3a|3c>.csv
+    python novelty/shift_directions.py <runs dir> <tasks csv> novelty/out/shift_directions_<3a|3c>.csv
+    python novelty/compare_baselines.py <runs dir> <tasks csv> novelty/out/baselines_<3a|3c>.csv
+    python novelty/sim_shift.py novelty/out/sim_shift.json 2000
+    python novelty/sim_shift_3b.py novelty/out <PO source dir> all
+    python novelty/check_prop6.py 20000
+
+Fixed models and a separate calibration set (`split` and `freeze` were run once, before the fits; the
+`freeze` action rewrites the hash record):
+
+    python novelty/fixedcal_build.py
+    python novelty/fixed_calibration.py verify  --y1 <y1 dir> --m5 <validation_m5 dir>
+    python novelty/fixed_calibration.py fit     --y1 <y1 dir> --m5 <validation_m5 dir> --workers 14
+    python novelty/fixed_calibration.py analyze
+
+Numbers, tables and figures of the paper (written into a manuscript folder):
+
+    python stage2/analysis/make_numbers_stage2.py stage2/analysis/out <manuscript dir>/numbers_stage2.tex
+    python stage3/make_numbers_stage3.py stage3 <manuscript dir>
+    python stage3c/make_numbers_3c.py stage3c/out <manuscript dir>
+    python stage3c/make_figure_confirm.py novelty/out stage3c/out <manuscript dir>
+    python novelty/make_numbers_novelty.py novelty/out <manuscript dir>
+    python novelty/make_numbers_fixedcal.py novelty/out <manuscript dir>
+
+## Licence
+
+Code: MIT (see `LICENSE`). The data sources have their own terms, listed in Section 1.2 of
+`stage3c/PROTOCOL_3C.md` and in the original study.
