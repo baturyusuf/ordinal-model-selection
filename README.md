@@ -33,7 +33,7 @@ Folder names follow the order in which the analyses were run, not the stage numb
 | `stage2/analysis/` | Numerical checks of the propositions on weighting and prior correction; weighting versus prior correction on the stored stage-5 predictions; random forests at small n; ties under a strong penalty | Exploratory |
 | `stage3/` | Selection rules R1–R9 (`ecs.py`), including the certified floor R7; the rules on the stored stage-5 predictions (`run_3a.py`, the development data) and in simulation (`run_3b.py`); `preview/` is the analysis of floor failures that motivated the rules | Exploratory; protocol `PROTOCOL_3AB.md` sealed locally by hash (`FREEZE_3AB.json`) before the rules were evaluated |
 | `stage3c/` | Stage 6 of the paper: confirmatory test of the certified rules on nine new sources | Registered before any fit in [baturyusuf/ordinal-selection-confirmatory-test](https://github.com/baturyusuf/ordinal-selection-confirmatory-test) (tag `prereg-v1`) |
-| `novelty/` | The certified threshold shift R10 and its plug-in counterpart R11 (rules in `stage3c/shift_rule.py`); sensitivity, simulation, refitting gap, operating curve; comparison with per-endpoint Neyman–Pearson thresholds, with and without the cluster adjustment of the certified rules; fixed models with a separate calibration set | Exploratory; the fixed-model analysis was sealed by hash (`FIXEDCAL_FREEZE.json`) before its fits |
+| `novelty/` | The certified threshold shift R10 and its plug-in counterpart R11 (rules in `stage3c/shift_rule.py`); sensitivity, simulation, refitting gap, operating curve; comparison with per-endpoint Neyman–Pearson thresholds, with and without the cluster adjustment of the certified rules, with per-endpoint multipliers and a QWK-tuned shift; the rules at floors from 0.1 to 0.5; a simulation of the effect of refitting; fixed models with a separate calibration set | Exploratory; the fixed-model analysis was sealed by hash (`FIXEDCAL_FREEZE.json`) before its fits |
 | `tools/` | `verify_freeze.py`: checks the files against the hash records | |
 
 Every `out/` folder holds derived results only: decisions and metrics per task, fold and rule, and
@@ -106,6 +106,10 @@ the stage-6 runs `local/stage3c/runs` with `stage3c/out/tasks_3c.csv`):
     python novelty/shift_directions.py <runs dir> <tasks csv> novelty/out/shift_directions_<3a|3c>.csv
     python novelty/compare_baselines.py <runs dir> <tasks csv> novelty/out/baselines_<3a|3c>.csv
     python novelty/np_cluster.py <runs dir> <tasks csv> novelty/out/np_cluster_<3a|3c>.csv
+    python novelty/extra_baselines.py <runs dir> <tasks csv> novelty/out/extra_baselines_<3a|3c>.csv
+    python novelty/floor_curve.py <runs dir> <tasks csv> novelty/out/floor_curve_<3a|3c>.csv
+    python novelty/sim_np_refit.py novelty/out/sim_np_refit.csv <PO source dir> 150
+    python novelty/np_conflict.py <runs dir> <tasks csv> novelty/out/np_conflict_<3a|3c>.csv
     python novelty/sim_shift.py novelty/out/sim_shift.json 2000
     python novelty/sim_shift_3b.py novelty/out <PO source dir> all
     python novelty/check_prop6.py 20000
@@ -127,6 +131,7 @@ Numbers, tables and figures of the paper (written into a manuscript folder):
     python novelty/make_numbers_novelty.py novelty/out <manuscript dir>
     python novelty/make_numbers_fixedcal.py novelty/out <manuscript dir>
     python novelty/make_numbers_npc.py novelty/out <manuscript dir>         (after make_numbers_novelty.py)
+    python novelty/make_numbers_rev.py novelty/out <manuscript dir>         (after make_numbers_npc.py)
 
 ## Licence
 

@@ -234,7 +234,7 @@ for key, (rid, lab, mk, off) in pts.items():
     r = ru[rid]
     ax[1].scatter(r['qwk'] - q0, r['r_min'] - r0_, marker=mk, s=110 if mk == '*' else 45,
                   color='#1f4e79' if key in ('R10', 'R7', 'R9') else '0.45', zorder=3)
-    lbl = lab + (f" ({100 * r['V']:.1f}% viol.)" if r['claims'] else '')
+    lbl = lab + (f" ({100 * r['V']:.1f}% failed)" if r['claims'] else '')
     ax[1].annotate(lbl, (r['qwk'] - q0, r['r_min'] - r0_), textcoords='offset points', xytext=off, fontsize=7.5,
                    ha='right' if off[0] < 0 else 'left')
 ax[1].plot(p.d_qwk, p.d_rmin, color='0.6', lw=1, ls='--', zorder=1)
