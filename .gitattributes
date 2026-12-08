@@ -1,0 +1,2 @@
+# Text files are stored and checked out with LF so that the SHA-256 records verify on every platform
+* text=auto eol=lf

@@ -1,0 +1,13 @@
+# Data, analysed tables, splits and stored predictions are never committed
+local/
+data/
+*.npz
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# IDE settings
+.idea/
+.vscode/
