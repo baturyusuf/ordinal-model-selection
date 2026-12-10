@@ -9,6 +9,32 @@ The repository holds no data. Every source is public; the scripts download or re
 and record their SHA-256 hashes, and the derived tables, splits and stored predictions stay outside the
 repository (`local/`, see `.gitignore`).
 
+## Quick start
+
+    python -m venv .venv
+    .venv/bin/pip install -r requirements.txt        (Windows: .venv\Scripts\pip install -r requirements.txt)
+    .venv/bin/python tools/make_paper_numbers.py paper_numbers
+    .venv/bin/python tools/verify_freeze.py
+
+The first script regenerates every number, table and figure of the paper that comes from this
+repository (stage 6, the certified rules and their comparisons) from the derived results in the `out/`
+folders, without data or model fits; its output is identical to the files of the submitted manuscript.
+The second checks the sealed and registered files against their hash records. Rerunning the analyses
+from the original data is described under *Reproducing the results*.
+
+## Data
+
+No data are stored here. The sources are public and are obtained from their distributors:
+
+- stage 6 (nine sources): `stage3c/fetch_3c.py` downloads the files listed with their URLs and SHA-256
+  hashes in `stage3c/RAW_MANIFEST_3C.json` (terms in Section 1.2 of `stage3c/PROTOCOL_3C.md`); the
+  MEPS and NHAMCS files are used under the data use agreements of their distributors;
+- stages 1–5: the loaders of the original study (below) read the UCI files, the NCHS files of NHANES and NHIS and the Vanderbilt copy of SUPPORT2; the
+  Sushi and MovieLens-100k data permit research use but not redistribution and must be requested from
+  their providers.
+
+Online Resource 1 of the paper lists every source with its licence, target, predictors and grouping.
+
 ## Terms used in the paper
 
 The code names the selection rules by codes; the paper names them in words.
