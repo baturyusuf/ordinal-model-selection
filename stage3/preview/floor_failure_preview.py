@@ -22,7 +22,17 @@ from scipy.stats import binom
 STUDY, OUT = Path(sys.argv[1]), Path(sys.argv[2])
 OUT.mkdir(parents=True, exist_ok=True)
 RUNS = STUDY / 'local/validation_m5/runs'
-tasks = pd.read_csv(STUDY / 'manuscript_compstat/analysis/out/m5_tasks.csv').set_index('task')
+
+
+def analysis_out(study):
+    """Analysis outputs of stages 1-5: the single manuscript_*/analysis/out folder of the study."""
+    found = sorted(study.glob('manuscript_*/analysis/out'))
+    if len(found) != 1:
+        sys.exit(f'expected one manuscript_*/analysis/out folder in {study}, found {len(found)}')
+    return found[0]
+
+
+tasks = pd.read_csv(analysis_out(STUDY) / 'm5_tasks.csv').set_index('task')
 FAMS = ['po', 'rf', 'hgb', 'fh']
 FLOORS = [0.10, 0.15, 0.20, 0.25, 0.30]
 TOL = 1e-12

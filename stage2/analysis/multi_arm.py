@@ -15,7 +15,8 @@ balanced} (as in the study; reproduces the runner's choices) and PCP = {unweight
 For PCP the inner out-of-fold probabilities are corrected with the outer-training priors, an
 approximation to the priors of the inner training parts (stratified grouped splits).
 
-Metric and selection code follows manuscript_compstat/analysis/m5_validation.py of the study.
+Metric and selection code follows the stage-5 analysis script of the study (analysis/m5_validation.py
+in its manuscript_* folder).
 
 Usage: python multi_arm.py <study dir> <output dir> [<numbers_stage2.tex>]
 """
@@ -29,7 +30,17 @@ import pandas as pd
 STUDY, OUT = Path(sys.argv[1]), Path(sys.argv[2])
 OUT.mkdir(parents=True, exist_ok=True)
 RUNS = STUDY / 'local/validation_m5/runs'
-AOUT = STUDY / 'manuscript_compstat/analysis/out'
+
+
+def analysis_out(study):
+    """Analysis outputs of stages 1-5: the single manuscript_*/analysis/out folder of the study."""
+    found = sorted(study.glob('manuscript_*/analysis/out'))
+    if len(found) != 1:
+        sys.exit(f'expected one manuscript_*/analysis/out folder in {study}, found {len(found)}')
+    return found[0]
+
+
+AOUT = analysis_out(STUDY)
 FAMS = ['po', 'rf', 'hgb', 'fh']
 POL = ['qwk', 'mae', 'amae', 'mmae', 'macro_f1', 'rps', 'qwk_recall', 'floor_star']
 FLOOR, TOL = 0.2, 1e-12

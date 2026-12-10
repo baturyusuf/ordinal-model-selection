@@ -11,3 +11,6 @@ __pycache__/
 # IDE settings
 .idea/
 .vscode/
+
+# Submission documents of the paper (kept locally, never committed)
+submission/

@@ -1,12 +1,13 @@
 """Stage 1, exploratory: why does MMAE select class-balanced candidates, and how far does the
-Proposition 2 implication hold in weighted training?
+implication of Proposition 3 (re-weighting a fixed classifier) hold in weighted training?
 
 Read-only analysis of results that already exist; no model is fitted.
 
 Inputs (from the original study, baturyusuf/XAI-thesis-work-1 at commit 8fd8fe5):
   <study>/local/validation_m5/runs/<task>/{inner.npz, predictions.npz, schedule.json, run.json}
       stage-5 inner out-of-fold probabilities (all 18 tasks, 32 candidates, 2 repeats x 3 outer folds)
-  <study>/manuscript_compstat/analysis/out/{m5_prop2_comparisons.csv, prior_correction.csv}
+  {m5_prop2_comparisons.csv, prior_correction.csv} in the analysis output folder of stages 1-5
+      (the single manuscript_*/analysis/out folder of the study at that commit)
 
 Hypothesis H-MMAE (formulated after seeing the 96% figure, hence exploratory): MMAE adopts balanced
 weights because, for the best unweighted candidate, the class with the largest class-wise MAE is a
@@ -24,7 +25,17 @@ import pandas as pd
 STUDY, OUT = Path(sys.argv[1]), Path(sys.argv[2])
 OUT.mkdir(parents=True, exist_ok=True)
 RUNS = STUDY / 'local/validation_m5/runs'
-AOUT = STUDY / 'manuscript_compstat/analysis/out'
+
+
+def analysis_out(study):
+    """Analysis outputs of stages 1-5: the single manuscript_*/analysis/out folder of the study."""
+    found = sorted(study.glob('manuscript_*/analysis/out'))
+    if len(found) != 1:
+        sys.exit(f'expected one manuscript_*/analysis/out folder in {study}, found {len(found)}')
+    return found[0]
+
+
+AOUT = analysis_out(STUDY)
 FAMILIES = ['po', 'rf', 'hgb', 'fh']
 TIE = 1e-12
 
@@ -134,7 +145,7 @@ summary = {
     'freeze_sha256_by_task': run_meta,
 }
 
-# Proposition 2: how far does the "rarest category" implication hold in weighted training?
+# Proposition 3: how far does the "rarest category" implication hold in weighted training?
 p2 = pd.read_csv(AOUT / 'm5_prop2_comparisons.csv')
 pc = pd.read_csv(AOUT / 'prior_correction.csv')
 rar = p2[p2.rarest]

@@ -1,4 +1,5 @@
-"""Stage 2: numerical checks of the weighting/prior-correction results (Proposition 4, Lemma 1).
+"""Stage 2: numerical checks of the weighting/prior-correction results (Proposition 4 of the paper and the
+remark after it that the proportional-odds model is not closed under a change of priors, called Lemma 1 here).
 
 1. Lemma 1 (PO not closed under prior shift). For a proportional-odds model with linear predictor t,
    the prior-shifted posterior q_c(t) ~ m_c eta_c(t) has cumulative logits whose difference

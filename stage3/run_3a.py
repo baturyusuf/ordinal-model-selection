@@ -18,7 +18,17 @@ from ecs import RULES, candidate_stats, select  # noqa: E402
 STUDY, OUT = Path(sys.argv[1]), Path(sys.argv[2])
 OUT.mkdir(parents=True, exist_ok=True)
 RUNS = STUDY / 'local/validation_m5/runs'
-TASKS = pd.read_csv(STUDY / 'manuscript_compstat/analysis/out/m5_tasks.csv').set_index('task')
+
+
+def analysis_out(study):
+    """Analysis outputs of stages 1-5: the single manuscript_*/analysis/out folder of the study."""
+    found = sorted(study.glob('manuscript_*/analysis/out'))
+    if len(found) != 1:
+        sys.exit(f'expected one manuscript_*/analysis/out folder in {study}, found {len(found)}')
+    return found[0]
+
+
+TASKS = pd.read_csv(analysis_out(STUDY) / 'm5_tasks.csv').set_index('task')
 FAMS = ['po', 'rf', 'hgb', 'fh']
 R0, DELTA = 0.2, 0.10
 SENS = {'S_R4_r0.1': ('floor_maxmin', 'aug', False, 0.1, DELTA), 'S_R4_r0.3': ('floor_maxmin', 'aug', False, 0.3, DELTA),
